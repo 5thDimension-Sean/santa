@@ -1,0 +1,17 @@
+{
+ "jobs": 194,
+ "secs": 180.0,
+ "stat": {
+  "runs": 194,
+  "lineage_or_best_gain": 46
+ },
+ "puzzles_improved": 1,
+ "saved": 1,
+ "wins": {
+  "scored_0054": [
+   181,
+   180
+  ]
+ },
+ "wall_s": 362
+}

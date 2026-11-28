@@ -1,0 +1,17 @@
+{
+ "baseline": 126822,
+ "sources": [
+  {
+   "path": "/home/zha76451/.tmp/tw-extra.csv",
+   "licence": "own run of goodpjw2008 triwalk.cpp (Apache-2.0 per its data) on our programs",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126821,
+   "wins": 1,
+   "saved": 1
+  }
+ ],
+ "merged": 126821,
+ "saved_vs_baseline": 1
+}
