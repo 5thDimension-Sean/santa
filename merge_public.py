@@ -71,7 +71,7 @@ def kaggle(*args, timeout=600):
     return r.returncode, r.stdout, r.stderr
 
 
-def fetch(cache, max_kernels):
+def fetch(cache, max_kernels, max_datasets=40):
     """Download new santa-2026 notebook outputs and their datasets. Returns {csv path: license note}."""
     cache.mkdir(parents=True, exist_ok=True)
     state_path = cache / "state.json"
@@ -116,6 +116,26 @@ def fetch(cache, max_kernels):
                 for c in dd.rglob("*.csv"): licences[str(c)] = f"dataset {ds}: {dlic}"
         for c in d.rglob("*.csv"): licences[str(c)] = f"notebook {ref}: {lic}"
         state_path.write_text(json.dumps(state, indent=1))
+    rc, out, err = kaggle("datasets", "list", "--search", "santa-2026", "--sort-by", "updated", "--page-size", "50", "--csv")
+    if rc: print("datasets list failed", err[-200:]); out = ""
+    lines = out.splitlines(); lines = lines[next((i for i, l in enumerate(lines) if l.startswith("ref,")), 0):]
+    for n, row in enumerate(csv.DictReader(lines)):
+        if n >= max_datasets: break
+        ds, key = row["ref"], "d:" + row["ref"]; dd = cache / "datasets" / ds.replace("/", "__")
+        if state.get(key) != row["lastUpdated"]:
+            dd.mkdir(parents=True, exist_ok=True)
+            rc, _, err = kaggle("datasets", "download", ds, "-p", str(dd), "--unzip")
+            kaggle("datasets", "metadata", ds, "-p", str(dd))
+            if rc: print("  dataset failed", ds, err[-120:]); continue
+            state[key] = row["lastUpdated"]; state_path.write_text(json.dumps(state, indent=1))
+        dlic = "unknown"; dm = dd / "dataset-metadata.json"
+        if dm.exists():
+            try:
+                j = json.loads(dm.read_text()); j = j.get("info", j)
+                dlic = ",".join(x.get("name", "?") for x in j.get("licenses", [])) or "unknown"
+            except Exception: pass
+        for c in dd.rglob("*.csv"):
+            if c.name != "sources.csv": licences[str(c)] = f"dataset {ds}: {dlic}"
     return licences
 
 

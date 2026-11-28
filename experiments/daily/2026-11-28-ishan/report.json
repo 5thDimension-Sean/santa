@@ -1,0 +1,17 @@
+{
+ "baseline": 126834,
+ "sources": [
+  {
+   "path": "/home/zha76451/.tmp/ishan/submission.csv",
+   "licence": "notebook ishankarnick/santa-2026-frontier-programs-126-823 (Apache-2.0 default; dataset licence see metadata)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126823,
+   "wins": 10,
+   "saved": 11
+  }
+ ],
+ "merged": 126823,
+ "saved_vs_baseline": 11
+}
