@@ -19,3 +19,13 @@
 Both versions fail the positive control. Total 10.5 CPU-hours, no 108 from 109 unseeded.
 Not yet tested (would need a decision): calibrating the move set by seeding it with part of the known answer,
 to separate a move-set/temperature problem from a search-space problem.
+
+## Calibration (diagnostic only, not a result): partial knowledge of the known 108, 2 seeds x 30 min each
+Given values are pinned as extra dead values (anneal2.py give=). Outputs in experiments/anneal/calib/.
+- All 11 new values given, unconnected: 108 within 1 s on both seeds. The move set can express the path; scoring is fine.
+- 787994 given: 109 on both seeds (about 3.9M moves each).
+- 787994 and 11827 both given: 109 on both seeds (about 4.0M moves each).
+- Sanity, start from the 108 at normal temperatures: stays at 108/109, cold replica keeps returning to 108.
+Reading: even with both hubs given, the annealer does not find the other 9 values (948, 11408, 1707449, 1712137,
+92822711, 93610705, 747018312, 168556463376, 1421827970697) or the reroutes through them. So hub discovery is not the
+only barrier; the remaining values are also not found by this move set at these temperatures.

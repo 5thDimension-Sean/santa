@@ -75,7 +75,7 @@ class Annealer:
         self.p, self.rng, self.maxdead = p, rng, maxdead
         self.starts = set(p.starts); self.limit = p.limit
         self.targets = set(p.targets) - self.starts
-        self.stats = Counter()
+        self.stats = Counter(); self.pinned = set()
 
     def live(self, rec):
         need, st = set(), list(self.targets)
@@ -191,7 +191,7 @@ class Annealer:
     def hub_insert(self, rec, st):
         if st.hubs is None or st.age > 1500:
             self.hub_scores(st); st.age = 0
-        if sum(1 for u in rec if u not in self.live_set) >= self.maxdead or not st.hubs: return None
+        if sum(1 for u in rec if u not in self.live_set and u not in self.pinned) >= self.maxdead or not st.hubs: return None
         hs = [h for h in st.hubs if h not in self.Hset]
         if not hs: return None
         h = self.rng.choices(hs, weights=[st.hubs[h] ** 2 for h in hs])[0]
@@ -201,7 +201,7 @@ class Annealer:
         return new, True
 
     def closure_insert(self, rec):
-        if sum(1 for u in rec if u not in self.live_set) >= self.maxdead: return None
+        if sum(1 for u in rec if u not in self.live_set and u not in self.pinned) >= self.maxdead: return None
         for _ in range(20):
             v = int(self.idx.V[self.rng.randrange(len(self.idx.V))])
             if v not in self.Hset:
@@ -211,14 +211,14 @@ class Annealer:
 
     def delete_dead(self, rec):
         used = {x for _, a, b in rec.values() for x in (a, b)}
-        dead = [v for v in rec if v not in self.live_set and v not in used]
+        dead = [v for v in rec if v not in self.live_set and v not in used and v not in self.pinned]
         if not dead: return None
         new = dict(rec); del new[self.rng.choice(dead)]
         return new, True
 
     def remove_live(self, rec):
         rng = self.rng
-        cands = [v for v in self.live_set if v not in self.targets]
+        cands = [v for v in self.live_set if v not in self.targets and v not in self.pinned]
         if not cands: return None
         v = rng.choice(cands)
         new = dict(rec); del new[v]
@@ -273,11 +273,16 @@ def main():
     g0, order = prog_graph(p, prog0); g0 = dce(p, g0)
     rank = {v: i for i, v in enumerate(order)}
     rng = random.Random(seed); A = Annealer(p, rng, int(opts.get("maxdead", 4)))
+    if opts.get("give"):  # calibration only: pin known-108 values (recipes from GIVE_CSV) as extra dead values
+        pg, _ = prog_graph(p, L.read_progs(opts.get("givecsv", str(L.ROOT / "submission.csv")), puzzles)[pid]); pg = dce(p, pg)
+        for v in map(int, opts["give"].split(",")):
+            g0[v] = pg[v]; A.pinned.add(v)
+    tag = opts.get("tag", "v2")
     temps = [tmin * (tmax / tmin) ** (i / max(1, reps - 1)) for i in range(reps)]
     states = [State(dict(g0)) for _ in temps]
     best_len, tried = len(prog0), set()
     t0 = time.time(); sweeps = moves = swaps = 0; last = t0
-    print(f"{pid} v2 start {best_len} seed {seed} temps {[round(t,2) for t in temps]}", flush=True)
+    print(f"{pid} {tag} give={opts.get('give')} start {best_len} seed {seed} temps {[round(t,2) for t in temps]}", flush=True)
     while time.time() - t0 < secs:
         for st, T in zip(states, temps):
             for _ in range(100):
@@ -294,7 +299,7 @@ def main():
                             if prog is not None and len(prog) < best_len:
                                 replay(p, prog); best_len = len(prog)
                                 print(f"[{time.time()-t0:.0f}s moves={moves}] NEW BEST {best_len}", flush=True)
-                                (out / f"{pid}-v2-seed{seed}-{best_len}.json").write_text(json.dumps(prog))
+                                (out / f"{pid}-{tag}-seed{seed}-{best_len}.json").write_text(json.dumps(prog))
         sweeps += 1
         for i in range(sweeps % 2, reps - 1, 2):
             a, b = states[i], states[i + 1]
