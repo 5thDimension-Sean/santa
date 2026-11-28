@@ -10,4 +10,12 @@
 - One-step index over held values; reroutes, compound insert+reroute (depth 1 and 2) and hub inserts
   (scored against the current program, no oracle information) come from the index.
 - Fixed during development: remove_live could create cycles; hub scoring was recomputed on every change.
-- Budget: 5 seeds x 60 min = 5 CPU-hours, pass = 108 unseeded. Result below.
+- Budget: 5 seeds x 60 min = 5 CPU-hours, pass = 108 unseeded. 
+- RESULT: FAILED. 5 seeds x 60 min (about 7.5M moves each; roughly 3x fewer moves than v1, but reroute proposals
+  were valid ~100% and compound ~37% of the time), best 109 on every seed, no 108. Meets the kill condition
+  (no 108 after about 5 CPU-hours across several seeds).
+
+## Conclusion
+Both versions fail the positive control. Total 10.5 CPU-hours, no 108 from 109 unseeded.
+Not yet tested (would need a decision): calibrating the move set by seeding it with part of the known answer,
+to separate a move-set/temperature problem from a search-space problem.
