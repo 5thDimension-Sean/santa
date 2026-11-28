@@ -1,0 +1,127 @@
+{
+ "baseline": 127311,
+ "sources": [
+  {
+   "path": "/home/zha76451/.tmp/ozertuu/submission.csv",
+   "licence": "notebook ozertuu/santa-2026-verified-frontier-lb-126-836 (Apache-2.0 declared); dataset ozertuu/santa-2026-verified-programs licence: unknown",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126836,
+   "wins": 216,
+   "saved": 475
+  },
+  {
+   "path": "public/alexchilton/rudolph_programs.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127442,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/asterios/best_programs.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127540,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/asterios/public_day_ago.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 128097,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/b05204047elias/submission.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127311,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/basin-lineage-v10/submission.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127250,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/bounds-triage-v10/submission.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127280,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/farshid/submission.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127693,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/frontier-nov27/submission.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127316,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/goodpjw2008/frontier_20nov.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 135916,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/goodpjw2008/frontier_22nov.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 132236,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "public/goodpjw2008/our_programs.csv",
+   "licence": "repo bank",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127441,
+   "wins": 0,
+   "saved": 0
+  }
+ ],
+ "merged": 126836,
+ "saved_vs_baseline": 475
+}

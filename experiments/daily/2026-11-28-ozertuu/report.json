@@ -1,0 +1,17 @@
+{
+ "baseline": 127311,
+ "sources": [
+  {
+   "path": "/home/zha76451/.tmp/ozertuu/submission.csv",
+   "licence": "notebook ozertuu/santa-2026-verified-frontier-lb-126-836 (Apache-2.0 declared); dataset ozertuu/santa-2026-verified-programs licence: unknown",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126836,
+   "wins": 216,
+   "saved": 475
+  }
+ ],
+ "merged": 126836,
+ "saved_vs_baseline": 475
+}
