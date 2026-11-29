@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":9.066608975,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.066659753,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.066666205,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.06667041,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.827406524,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.827448995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.827455242,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.827469884,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.492433738999999,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":12.492473743,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":12.492478425,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":12.492482032,"data":"/kaggle/input/datasets/chaitanyajamble/santa-2026/final_submission.csv\n"}
+,{"stream_name":"stderr","time":62.685348231,"data":"INFO: EDA: 200 puzzles; targets/puzzle min=1 median=30 max=32; max target bits min=2 median=49 max=60\n"}
+,{"stream_name":"stderr","time":62.685392015,"data":"\n"}
+,{"stream_name":"stderr","time":62.685398758,"data":"INFO: EDA: 200 puzzles; targets/puzzle min=1 median=30 max=32; max target bits min=2 median=49 max=60\n"}
+,{"stream_name":"stderr","time":63.030202365,"data":"INFO: EDA chart saved to eda/puzzle_eda.png\n"}
+,{"stream_name":"stderr","time":63.030248348,"data":"\n"}
+,{"stream_name":"stderr","time":63.030255313,"data":"INFO: EDA chart saved to eda/puzzle_eda.png\n"}
+,{"stream_name":"stderr","time":63.031252563,"data":"INFO: Validated 1000 programs; selected instructions=480680; raw sample=1490379; trimmed sample=1490379; maximum per program=2463\n"}
+,{"stream_name":"stderr","time":63.031289361,"data":"\n"}
+,{"stream_name":"stderr","time":63.03129604,"data":"INFO: Validated 1000 programs; selected instructions=480680; raw sample=1490379; trimmed sample=1490379; maximum per program=2463\n"}
+,{"stream_name":"stderr","time":63.032287334,"data":"INFO: Improved 969 puzzles versus the raw sample; trimmed sample tails on 0 puzzles; radix bases used: {3: 1, 5: 2, 8: 20, 10: 15, 11: 2, 12: 19, 13: 5, 14: 23, 15: 170, 16: 245, 17: 132, 18: 168, 19: 112, 28: 1, 29: 2, 30: 6, 31: 6, 32: 16, 33: 15, 34: 4, 35: 3, 37: 2}\n"}
+,{"stream_name":"stderr","time":63.032311642,"data":"\n"}
+,{"stream_name":"stderr","time":63.032317176,"data":"INFO: Improved 969 puzzles versus the raw sample; trimmed sample tails on 0 puzzles; radix bases used: {3: 1, 5: 2, 8: 20, 10: 15, 11: 2, 12: 19, 13: 5, 14: 23, 15: 170, 16: 245, 17: 132, 18: 168, 19: 112, 28: 1, 29: 2, 30: 6, 31: 6, 32: 16, 33: 15, 34: 4, 35: 3, 37: 2}\n"}
+,{"stream_name":"stderr","time":63.033190322,"data":"INFO: Submission written: /kaggle/working/submission.csv (7912834 bytes)\n"}
+,{"stream_name":"stderr","time":63.03321758,"data":"\n"}
+,{"stream_name":"stderr","time":63.033223577,"data":"INFO: Submission written: /kaggle/working/submission.csv (7912834 bytes)\n"}
+,{"stream_name":"stderr","time":63.034067975,"data":"INFO: Optimization report written: /kaggle/working/optimization_report.json\n"}
+,{"stream_name":"stderr","time":63.034109419,"data":"\n"}
+,{"stream_name":"stderr","time":63.034114987,"data":"INFO: Optimization report written: /kaggle/working/optimization_report.json\n"}
+,{"stream_name":"stderr","time":63.061493205,"data":"INFO: All generated programs were replay-validated before writing.\n"}
+,{"stream_name":"stderr","time":63.061557415,"data":"\n"}
+,{"stream_name":"stderr","time":63.061566939,"data":"INFO: All generated programs were replay-validated before writing.\n"}
+,{"stream_name":"stderr","time":66.406065962,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":66.406110994,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":66.582227848,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":66.582255071,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":67.482346816,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":67.569298825,"data":"[NbConvertApp] Writing 34653 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":70.679995626,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":71.415017112,"data":"[NbConvertApp] Writing 393655 bytes to __results__.html\n"}
+]

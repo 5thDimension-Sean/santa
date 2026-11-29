@@ -1,0 +1,21 @@
+[{"stream_name":"stderr","time":10.405394181,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.405525852,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.405533669,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.405538069,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.290925056,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.290964542,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.290970759,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.290975232,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.428938419,"data":"jiaobinliu/santa-2026-verified-merge v16: matching input hash\n"}
+,{"stream_name":"stdout","time":13.671745774,"data":"goodpjw2008/santa-2026-dag-lns-programs v175: matching input hash\n"}
+,{"stream_name":"stdout","time":13.860809638,"data":"1000 replays, 22 shorter programs, 130,945 → 130,909, longest 277\n"}
+,{"stream_name":"stdout","time":13.860848826,"data":"submission.csv SHA-256 8a22a31869f062c84ab461c2c068ab7bf79da318c8b96752073886ea2843a95a\n"}
+,{"stream_name":"stderr","time":17.189140781,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":17.18917968,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":17.401027703,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":17.401058606,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18.376879737,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":18.465881378,"data":"[NbConvertApp] Writing 21115 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":21.732299388,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.417317009,"data":"[NbConvertApp] Writing 333166 bytes to __results__.html\n"}
+]

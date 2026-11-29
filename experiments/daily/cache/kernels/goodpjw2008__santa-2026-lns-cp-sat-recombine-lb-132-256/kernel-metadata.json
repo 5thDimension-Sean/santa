@@ -1,0 +1,28 @@
+{
+  "id": "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256",
+  "id_no": 146085937,
+  "title": "Santa 2026 | LNS + CP-SAT Recombine | LB 132,256",
+  "code_file": "santa-2026-lns-cp-sat-recombine-lb-132-256.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "goodpjw2008/santa-2026-dag-lns-programs"
+  ],
+  "kernel_sources": [
+    "pardheev/132-354-best-public-score-santa-2026",
+    "asteriospanoras/santa-2026-1-gift-per-run-best-public-score",
+    "arsen123/elf-calculator-diverse-programs-exact-replay",
+    "asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

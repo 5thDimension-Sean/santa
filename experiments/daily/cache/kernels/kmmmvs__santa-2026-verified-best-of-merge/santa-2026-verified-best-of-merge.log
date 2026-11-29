@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":2.352907981,"data":"1000 puzzles from /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":2.715916023,"data":"bank /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv: 1000 valid programs, total 128,523\n"}
+,{"stream_name":"stdout","time":3.152282402,"data":"bank /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/public_day_ago.csv: 1000 valid programs, total 132,029\n"}
+,{"stream_name":"stdout","time":3.494968566,"data":"bank /kaggle/input/elf-calculator-best-of-public-merge-polish/submission.csv: 1000 valid programs, total 132,505\n"}
+,{"stream_name":"stdout","time":3.783509784,"data":"bank /kaggle/input/notebooks/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-203/submission.csv: 1000 valid programs, total 132,256\n"}
+,{"stream_name":"stdout","time":4.079753251,"data":"bank /kaggle/input/notebooks/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-203/submission_live_merge.csv: 1000 valid programs, total 132,256\n"}
+,{"stream_name":"stdout","time":4.3997632620000005,"data":"bank /kaggle/input/notebooks/ishankarnick/santa-2026-frontier-programs-128-516/submission.csv: 1000 valid programs, total 128,516\n"}
+,{"stream_name":"stdout","time":4.711344173,"data":"bank /kaggle/input/notebooks/kindasomethin/santa-2026-exact-portfolio-frontier-133813/submission.csv: 1000 valid programs, total 132,018\n"}
+,{"stream_name":"stdout","time":5.097360651,"data":"bank /kaggle/input/notebooks/ozertuu/santa-2026-starter-notebook/submission.csv: 1000 valid programs, total 128,518\n"}
+,{"stream_name":"stdout","time":5.381593527,"data":"bank /kaggle/input/notebooks/royalacecat/santa-2026-public-frontier-score-133-841/submission.csv: 1000 valid programs, total 130,129\n"}
+,{"stream_name":"stdout","time":5.683827549,"data":"bank /kaggle/input/santa-2026-arithmetic-recipe-pool-and-milp/submission.csv: 1000 valid programs, total 133,811\n"}
+,{"stream_name":"stdout","time":5.98647297,"data":"bank /kaggle/input/santa-2026-fast-validator-eda-sota-baseline/submission.csv: 1000 valid programs, total 130,844\n"}
+,{"stream_name":"stdout","time":6.301846596,"data":"bank /kaggle/input/santa-2026-icefire-strong-start/submission.csv: 1000 valid programs, total 133,998\n"}
+,{"stream_name":"stdout","time":6.609167757,"data":"bank /kaggle/input/santa-2026-improver-programs/improved_programs.csv: 1000 valid programs, total 136,057\n"}
+,{"stream_name":"stdout","time":6.906294489,"data":"bank /kaggle/input/santa-2026-improver-programs/royalacecat_submission.csv: 1000 valid programs, total 134,465\n"}
+,{"stream_name":"stdout","time":7.184410368,"data":"submission.csv written: 128,516 instructions over 1000 puzzles\n"}
+,{"stream_name":"stdout","time":7.18444935,"data":"shortest program per puzzle came from:\n"}
+,{"stream_name":"stdout","time":7.184916306,"data":"   994  datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv\n"}
+,{"stream_name":"stdout","time":7.184935434,"data":"     6  notebooks/ishankarnick/santa-2026-frontier-programs-128-516/submission.csv\n"}
+,{"stream_name":"stderr","time":9.910509674,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9.910557,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10.228293293,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10.228332908,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11.378530964,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12.577757969,"data":"[NbConvertApp] Writing 295379 bytes to __results__.html\n"}
+]

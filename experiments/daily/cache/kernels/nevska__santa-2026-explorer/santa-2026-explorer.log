@@ -1,0 +1,28 @@
+[{"stream_name":"stderr","time":9.148071213,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.148141155,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.14814908,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.148154935,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.919116586,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.919152408,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.919159365,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.919165219,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":14.30029574,"data":"/tmp/ipykernel_16/3112928240.py:3: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":14.300333793,"data":"  pd.DataFrame(steps, dtype=object).set_index(\"step\").fillna(\"\")\n"}
+,{"stream_name":"stderr","time":14.300340291,"data":"\n"}
+,{"stream_name":"stderr","time":14.300345453,"data":"/tmp/ipykernel_16/3112928240.py:3: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":14.300351555,"data":"  pd.DataFrame(steps, dtype=object).set_index(\"step\").fillna(\"\")\n"}
+,{"stream_name":"stdout","time":15.855733001,"data":"Reference submission, programs of 2026-11-22: 1,000 puzzles, 133,157 instructions in total.\n"}
+,{"stream_name":"stdout","time":15.855790936,"data":"  986 puzzles with a program by the author, 14 puzzles with solve_baseline.\n"}
+,{"stream_name":"stdout","time":15.855799095,"data":"  0 programs rejected by verify and replaced by solve_baseline.\n"}
+,{"stream_name":"stdout","time":16.504614158,"data":"submission.csv: 1000 programs, all valid, 133,157 instructions in total, sha256 6a4d7a9e33458b670cd962ef4e6d07ea053b18d3b9e0c22134b1f6eb2b648a2d\n"}
+,{"stream_name":"stdout","time":17.39968086,"data":"Your submission: none attached, so the workshop shows no file of yours. To open yours here, attach it to your copy of this notebook (section Your submission in the workshop and in Output).\n"}
+,{"stream_name":"stdout","time":17.445683905,"data":"EDITED_LINES is empty: paste the lines of the workshop Your edits box, then run this cell again.\n"}
+,{"stream_name":"stderr","time":20.884094794,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.884128608,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21.067238466,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21.067265577,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":22.023412315,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":22.148161102,"data":"[NbConvertApp] Writing 1120085 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":25.290788895,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25.961031338,"data":"[NbConvertApp] Writing 1365582 bytes to __results__.html\n"}
+]

@@ -1,0 +1,18 @@
+[{"stream_name":"stderr","time":7.849574734,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.849621994,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.849626264,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.849628594,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.468164187,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.468197288,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.468201538,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.468205068,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.954294903,"data":"{\"score\": 128521, \"puzzles\": 1000, \"sha256\": \"1f3a2b82570068233d85704bd81fb8c8a7c6d884dd71cd8b5ded483b0fcee2f2\", \"longest\": 273, \"replay_checks\": 2, \"submission\": 58776723}\n"}
+,{"stream_name":"stderr","time":15.472083948,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15.472116998,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.618603668,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.618627278,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.356516744,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16.419519691,"data":"[NbConvertApp] Writing 68290 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":18.85549405,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.322937599,"data":"[NbConvertApp] Writing 379270 bytes to __results__.html\n"}
+]

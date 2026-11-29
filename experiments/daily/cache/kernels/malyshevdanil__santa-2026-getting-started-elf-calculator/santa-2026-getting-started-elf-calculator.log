@@ -1,0 +1,83 @@
+[{"stream_name":"stderr","time":7.136384698,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.136434029,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.136439599,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.136443169,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.7263023749999995,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.726335135,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.726338505,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.726340715,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.838352673,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv (1000, 11) | practice: (200, 14)\n"}
+,{"stream_name":"stdout","time":10.029641866,"data":"scored puzzles     : 1000\n"}
+,{"stream_name":"stdout","time":10.029675366,"data":"targets (new)      : 26898  \u003c- trivial lower bound on the score\n"}
+,{"stream_name":"stdout","time":10.029680175,"data":"targets / puzzle   : {'min': 1.0, '50%': 30.0, 'max': 32.0}\n"}
+,{"stream_name":"stdout","time":10.029683946,"data":"starting values    : {'min': 1.0, '50%': 3.0, 'max': 8.0}\n"}
+,{"stream_name":"stdout","time":10.029687706,"data":"max value_limit    : 1e+18\n"}
+,{"stream_name":"stdout","time":10.385679861,"data":"--- independent: practice_0005  start=[776, 1324, 1429]  limit=1.26e+12\n"}
+,{"stream_name":"stdout","time":10.385716651,"data":"    first targets: [146607961507, 216294434497, 271402506729, 306550480001, 353625841148, 355807667938]\n"}
+,{"stream_name":"stdout","time":10.385721461,"data":"    gaps         : [69686472990, 55108072232, 35147973272, 47075361147, 2181826790]\n"}
+,{"stream_name":"stdout","time":10.385724861,"data":"--- shared: practice_0004  start=[5, 9, 22, 30, 32]  limit=7.1e+12\n"}
+,{"stream_name":"stdout","time":10.385728811,"data":"    first targets: [1867940, 1868647, 10049962, 10050468, 10973744, 10974352]\n"}
+,{"stream_name":"stdout","time":10.385732081,"data":"    gaps         : [707, 8181315, 506, 923276, 608]\n"}
+,{"stream_name":"stdout","time":10.385735231,"data":"--- mixed: practice_0002  start=[7, 18, 19]  limit=9.75e+17\n"}
+,{"stream_name":"stdout","time":10.385738981,"data":"    first targets: [8516318529, 10874959773, 184874317979, 233599606480, 754319359057, 1574501644522]\n"}
+,{"stream_name":"stdout","time":10.385742661,"data":"    gaps         : [2358641244, 173999358206, 48725288501, 520719752577, 820182285465]\n"}
+,{"stream_name":"stdout","time":10.385745721,"data":"--- multiplicative: practice_0001  start=[3, 5, 12, 15]  limit=1.02e+15\n"}
+,{"stream_name":"stdout","time":10.385748361,"data":"    first targets: [879299, 1976630, 2250653, 2657284, 2668286, 5243979]\n"}
+,{"stream_name":"stdout","time":10.385751131,"data":"    gaps         : [1097331, 274023, 406631, 11002, 2575693]\n"}
+,{"stream_name":"stdout","time":10.385754071,"data":"--- tiny: practice_0039  start=[6]  limit=16\n"}
+,{"stream_name":"stdout","time":10.385757451,"data":"    first targets: [7, 9, 12, 13]\n"}
+,{"stream_name":"stdout","time":10.385761871,"data":"    gaps         : [2, 3, 1]\n"}
+,{"stream_name":"stdout","time":10.607307749,"data":"toy example: 4\n"}
+,{"stream_name":"stdout","time":11.777887904,"data":"sample_submission score: 1490379\n"}
+,{"stream_name":"stdout","time":11.803145431,"data":"total target bits      : 995,267\n"}
+,{"stream_name":"stdout","time":11.803176061,"data":"bits / 13.2 per instr  : 75,571   (rough info bound)\n"}
+,{"stream_name":"stdout","time":11.803179491,"data":"one instr per target   : 26,898\n"}
+,{"stream_name":"stdout","time":11.82974365,"data":"Writing solver.cpp\n"}
+,{"stream_name":"stdout","time":16.044449589,"data":"compiled OK\r\n"}
+,{"stream_name":"stdout","time":16.163393448,"data":"threads: 4\n"}
+,{"stream_name":"stdout","time":148.581622223,"data":"TOTAL 48348  (missing 0)  time 132.3s | wall 132s\n"}
+,{"stream_name":"stdout","time":148.583411842,"data":"practice total: 48348\n"}
+,{"stream_name":"stdout","time":773.21817551,"data":"TOTAL 233213  (missing 0)  time 624.4s | wall 624s\n"}
+,{"stream_name":"stdout","time":773.565717336,"data":"validated score: 233,213   (8.67 instructions per target)\n"}
+,{"stream_name":"stdout","time":773.586669348,"data":"scored_0855 start: [8, 12, 13, 23, 26] | targets: 28 | instructions: 73\n"}
+,{"stream_name":"stdout","time":773.586704339,"data":"  0: R5  = R4  * R4  =                    676\n"}
+,{"stream_name":"stdout","time":773.586710559,"data":"  1: R6  = R5  - R2  =                    663\n"}
+,{"stream_name":"stdout","time":773.586715548,"data":"  2: R7  = R6  - R1  =                    651   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586720428,"data":"  3: R8  = R2  * R2  =                    169\n"}
+,{"stream_name":"stdout","time":773.586724648,"data":"  4: R9  = R8  * R5  =                114,244\n"}
+,{"stream_name":"stdout","time":773.586728988,"data":"  5: R10 = R9  + R2  =                114,257   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586733688,"data":"  6: R11 = R5  + R0  =                    684\n"}
+,{"stream_name":"stdout","time":773.586738849,"data":"  7: R12 = R11 + R5  =                  1,360\n"}
+,{"stream_name":"stdout","time":773.586742818,"data":"  8: R13 = R12 * R0  =                 10,880   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586746978,"data":"  9: R14 = R12 + R3  =                  1,383\n"}
+,{"stream_name":"stdout","time":773.586751629,"data":" 10: R15 = R14 + R12 =                  2,743   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586756469,"data":" 11: R16 = R6  * R2  =                  8,619\n"}
+,{"stream_name":"stdout","time":773.586759849,"data":" 12: R17 = R13 - R16 =                  2,261   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586766238,"data":" 13: R18 = R4  + R1  =                     38\n"}
+,{"stream_name":"stdout","time":773.586769009,"data":" 14: R19 = R18 + R16 =                  8,657   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586771789,"data":" 15: R20 = R19 + R5  =                  9,333\n"}
+,{"stream_name":"stdout","time":773.586775298,"data":" 16: R21 = R20 + R20 =                 18,666   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586778249,"data":" 17: R22 = R15 + R7  =                  3,394\n"}
+,{"stream_name":"stdout","time":773.586781089,"data":" 18: R23 = R22 + R17 =                  5,655   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586783958,"data":" 19: R24 = R18 * R2  =                    494\n"}
+,{"stream_name":"stdout","time":773.586786729,"data":" 20: R25 = R24 + R14 =                  1,877   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586789569,"data":" 21: R26 = R1  + R0  =                     20\n"}
+,{"stream_name":"stdout","time":773.586792369,"data":" 22: R27 = R26 * R22 =                 67,880   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586795118,"data":" 23: R28 = R12 * R26 =                 27,200\n"}
+,{"stream_name":"stdout","time":773.586835649,"data":" 24: R29 = R28 - R23 =                 21,545   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586840338,"data":" 25: R30 = R25 * R2  =                 24,401\n"}
+,{"stream_name":"stdout","time":773.586842309,"data":" 26: R31 = R28 - R30 =                  2,799   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586844209,"data":" 27: R32 = R26 * R26 =                    400\n"}
+,{"stream_name":"stdout","time":773.586846109,"data":" 28: R33 = R32 + R16 =                  9,019   \u003c- target\n"}
+,{"stream_name":"stdout","time":773.586848189,"data":" 29: R34 = R6  + R32 =                  1,063\n"}
+,{"stream_name":"stderr","time":776.529289333,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":776.529326723,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":776.698591625,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":776.698631905,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":777.479633557,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":777.555682767,"data":"[NbConvertApp] Writing 117641 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":780.193981012,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":780.856384548,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":780.856422168,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":780.856643968,"data":"[NbConvertApp] Writing 582509 bytes to __results__.html\n"}
+]

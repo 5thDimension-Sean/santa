@@ -1,0 +1,18 @@
+[{"stream_name":"stderr","time":11.50667965,"data":"/usr/local/lib/python3.12/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.50674234,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.312606952,"data":"[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n"}
+,{"stream_name":"stdout","time":13.178243303,"data":"1000 puzzles from /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":13.628148978,"data":"all 1000 programs valid, total instructions: 130895\n"}
+,{"stream_name":"stdout","time":13.874493655,"data":"submission.csv written and re-read: 130895 instructions\n"}
+,{"stream_name":"stdout","time":16.578029767,"data":"traced 1000 programs; longest scored_0051 277 instructions\n"}
+,{"stream_name":"stderr","time":17.305405359,"data":"findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\n"}
+,{"stream_name":"stderr","time":17.305429379,"data":"\n"}
+,{"stream_name":"stderr","time":17.305434739,"data":"findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\n"}
+,{"stream_name":"stderr","time":27.994817066,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":28.081200555,"data":"[NbConvertApp] Writing 2048643 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":30.45520524,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.182954471,"data":"[NbConvertApp] WARNING | Alternative text is missing on 7 image(s).\n"}
+,{"stream_name":"stderr","time":32.32599637,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":32.32601469,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":32.32737207,"data":"[NbConvertApp] Writing 1022378 bytes to __results__.html\n"}
+]

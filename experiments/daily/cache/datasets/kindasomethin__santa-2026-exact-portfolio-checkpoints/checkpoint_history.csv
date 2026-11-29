@@ -1,0 +1,61 @@
+score,submission_ref,submitted_utc,sha256,note
+138749,58548820,2026-11-19 07:36:12,,public portfolio + MILP/CP-SAT
+138748,58549062,2026-11-19 07:42:06,902a60e82be3b5c5ce50ec83a3b80902387031bb84527e2a29841fc5d0170799,added CC0 Rudolph row
+138745,58549627,2026-11-19 07:55:42,,Rudolph ruin-and-recreate polish
+138744,58549696,2026-11-19 07:57:24,dddc2535fbb6b0e803ce40769ca8344faaaa9f7880f640f8b3e48d6955ebe876,random-topological MILP win
+138655,58549894,2026-11-19 08:02:19,01377f7183199cbb7e52a21849a6dd54ecaffb91543a7062de7f7eef4ec6b8f7,fresh public frontier + 12 independent portfolio wins
+138628,58550235,2026-11-19 08:10:17,8a4e7b87e13a3da3cfff462faab9c41a82d85115ccb1a0cbc7fb17490aed70d1,Bikram V9 frontier + 17 independent portfolio wins
+138460,58552759,2026-11-19 09:12:33,2b30bf3892db8a9d7e645d7beb3057ec75cd3ef6cfea246053d5ab456f010b21,Bikram V13 + Ozertuu/Hanif union + local exact wins
+138441,58554173,2026-11-19 09:50:13,3b154e88ef9d13d97c01076728edd6a42c179113bfe03a11537df26941477d3d,Atlas/depth-5/Avazaku/MILP/CP-SAT exact batch
+138084,58569107,2026-11-19 16:11:31.193,298fde92a0c585680d2a01585e0ef64b27ed08255d0c4e20db24a0e25c4aacfb,public wave + Hansen regrow + Atlas/depth-5 + Atakan V24 + Ozertuu V35
+138056,58570051,2026-11-19 16:33:39.430,52da648b0ddba0bd5e69a910f4fe8a3c2d8a68cdfb619376000b89c71c027486,Atlas/CP-SAT + Roman V35/Ozertuu V29 guard + Atakan V28 exact batch
+138033,58570192,2026-11-19 16:36:15.880,ca1002ccc091d1b2e13bdfaf6412f3ded65a13f68d65771721bc6b032b8cf001,138056 portfolio + complementary Ozertuu starter V32 exact gate
+137946,58570923,2026-11-19 16:53:40.330,10470b977807b5a57b65556c63ded3b9aba7b8dc3fa8db0ad2509cf3cbf4cabc,Hansen g3/g4 + Atlas fixed point + Atakan V29 interface closure + fresh public gates
+137923,58571639,2026-11-19 17:09:29.700,c75e92b4d1dcd35d401b5b0b823bae252dbecf4e208ae2df81306182e0c4c8a0,Prvsiyan/Roman/Asterios + Atakan interface + Hansen diversified-regrow checkpoint
+137898,58572030,2026-11-19 17:19:47.110,e50e5fb7a61d1e685d9377fbde4286a7dcdcbc0a601364ac108b44fb2cdfe165,fresh Ozertuu/public gates + Atakan interface fixed point + Hansen diversified-regrow union
+137887,58572389,2026-11-19 17:29:02.303,73c345909b50613b9b7818a9b7cbfd3dbfcd4e8a04daff60e38fd84f18152ed6,fresh Prvsiyan/Asterios gates + Hansen diversified-regrow continuation
+137877,58572712,2026-11-19 17:38:45.380,dcff60d759b7fcb2f89256ddce5913df17769063fe5492b8c55f35aef5961c7f,Asterios refreshed public gate + Hansen diversified-regrow wave 2
+137870,58573146,2026-11-19 17:51:06.850,5e39673631b9753234a9b3f6935ffbba5c9d6f4bac50b25e4d7546359a018ae3,fresh Prvsiyan/Roman gates + Hansen diversified-regrow wave 2 continuation
+137861,58573610,2026-11-19 18:03:11.397,35c1c6e8339e1d13d0d3f0407f5ad122fe8d292cfefd619d642f5f1d08230cd7,fresh Asterios/Prvsiyan gates + Hansen diversified-regrow wave 2 continuation
+137844,58574017,2026-11-19 18:13:45.427,95e4f5ff4dc99e452cd4a257f2f7ee411af99c7b1fc4c0160eef2fe7f508bb7d,Hansen diversified regrow + reopened Atakan V29 interface closure
+137822,58574409,2026-11-19 18:24:25.040,5e79564c20665d1265b69a079e210679efbe59c3fccc65bfc07c7732c69b4afb,fresh public gates + diversified/deep regrow + equal-donor V29 closure
+137798,58574671,2026-11-19 18:31:59.410,80c062eb551485a39eb5a5d1695ed4bee9c20c02a66ecadc560ec5db1993cf8e,RoyalAce graph/residual search + public gates + regrow + V29 fixed point
+137787,58575034,2026-11-19 18:41:44.680,b13885f68fbed5b7c1ba7b0100d26f89c53c675b1ade3e5520eb094f7a0d2847,broadened Royal graph search + deep regrow + fresh public gates
+137782,58575367,2026-11-19 18:51:46.187,c59d14f2f970fa6cbeee3896e6da71cfb3f610bfe3873b04ecffba145157cd1b,deep regrow + Ozertuu/Roman public-frontier guard
+137770,58575688,2026-11-19 19:01:10.717,5a377a822a32e0c66157576c147bf4e08a67f221b46dda70dc16960280cf9e0b,deep regrow + Royal donor rebase + Asterios public guard
+137759,58575943,2026-11-19 19:09:32.797,a8f7669b08deb11ddf3541085b0d666aab97ce5993958877cca814144dc76357,deep regrow follow-on + graph-dependent Atakan V29 closure
+137738,58576551,2026-11-19 19:29:11.350,8b3a892e2ee7a9024b0abd1e802b1d70349f99154b336b8b3eb0f71b90b6cd92,resumed deep-regrow cache + Atakan V28/V29 fixed point
+137710,58594892,2026-11-20 04:28:22.900,f10d60b076e7cbad9babb17657949693fd26a7bc967f0797a9f024a96787097c,fresh public union + diversified regrow + Royal/Atakan closure
+135867,58595166,2026-11-20 04:34:55.057,21baae530aa90b107151b149bc68c8dfc15235e461d5afefaeb52f113c4108ce,RoyalAce 135895 frontier + V28/V29 closure + fresh regrow union
+135826,58596918,2026-11-20 05:17:21.890,c51ecda76d9597ddb73c93f2821e7997717c3931801c61044f47c6e949b8c9e8,fresh public complements + whole-DAG LNS + novel helper-bridge CP-SAT
+135812,58597846,2026-11-20 05:41:02.287,a49f8942fe6762181dad20fa83b78dc2e7634ba129800512bccbcb69363ed148,fresh Roman/Ozertuu defense + paired group-8 joint-helper DAG rewrites
+135806,58598337,2026-11-20 05:53:28.177,2b1fe83468d89dbe55907b9c84fed8b0b335c82fe67b5b40d7a5e67fc129b65e,group-10/12 paired-network DAG rewrites + fresh Roman defense
+134091,58620926,2026-11-20 15:56:45.297,0972a8cc3097acca6259d032501d5e25200a6f487571630617233e583c08a77d,RoyalAce 134124 frontier + GoodPJW 134092 strict complementary union
+134051,58622783,2026-11-20 16:46:33.540,0412d2fca5699287f5c0982554576b2a1b264b96a6ca3e5ebdb1ed2a5ea997f0,Hansen/Royal public complements + diversified graph-pool exact search
+134018,58623861,2026-11-20 17:15:32.580,23ffb0e2ab68f4a5e6bd0fb0df5f76757f40554ba14b9a0badeb2e3c961ccd8e,GoodPJW/Alex/Royal strict union + expanded graph search
+133990,58625369,2026-11-20 17:36:32.520,e3689781635919ce48f419c229d1bfe767203d156f46e88e8b6dfeb480095581,cap-16 graph search + Royal retained/public exact complements
+133813,58644349,2026-11-21 01:28:16.203,963471e8347e5827d62a8422315f900bf82effe432ec601e576cd38a0595868c,fresh public complements + expanded graph search + strict exact union
+132176,58702938,2026-11-22 04:54:23.393,e2f253b95cad18f48bfb28a779f8a8997a932e013a2a64646c5537a33ff55eb4,live public union + retained private 0016/0283 complements
+132022,58717223,2026-11-22 10:51:57.367,21245a53eaa1877a915bbb125526ee83903ca4402d9651c7bdb5a9ef1d95b646,fresh public union + two private CPU graph wins
+132018,58717272,2026-11-22 10:53:15.923,b5f4b4b26878dae6ab8cdc8f59ab6252cf20f419661aa60410a846da9d7438d4,Pard 0335 public gift + two private CPU graph wins
+128481,58836187,2026-11-24 15:09:00.087,d4c0fb154500f01c0e3e6a121141d1828471fe390f4199924f7ec239494c4b15,verified public frontier wave
+128325,58836207,2026-11-24 15:09:30.210,9410c1cea4a3669db55d2da415a4135adccbb410959370899f43d3dcddf8913b,Ozertuu major exact frontier wave
+128324,58836982,2026-11-24 15:26:41.793,3bc5604dc10fb098a895cbf9c30ae94c62ff5a7e42cf4533007250d2b93a4059,Ozertuu/GoodPJW scored_0150 strict complement
+128323,58837638,2026-11-24 15:39:46.510,a480cf4d86e0fedc8f4bd3a5943bd90e2c0915b12da68956fcade10d3d5aa3ee,GoodPJW scored_0576 strict complement
+128322,58838305,2026-11-24 15:54:02.067,0a9d40ff6962e757ff35d17ded1804fe00fe34e8694a6b03b30521b51bad6d31,Ozertuu scored_0207 strict complement
+128321,58838589,2026-11-24 15:59:48.117,46d6645ea886253e3f51e2c639cb733d23593650ee8862fa0f951cdd7278f92a,Ishan scored_0226 strict complement plus equal-length diversity
+128320,58838922,2026-11-24 16:07:17.360,2b86c7a8204d8c81d5de44e5a8799749b60247928bb0962001c6025bcaff50b3,GoodPJW scored_0634 strict complement plus equal-length diversity
+128319,58839555,2026-11-24 16:20:34.940,f5c05c8848604b04af2ac7301de3a8a12c9a58edafdba7d65348c4b2a280d332,GoodPJW scored_0979 strict complement plus equal-length diversity
+128318,58840100,2026-11-24 16:32:53.470,fd869e126d9ed1c699dda4086fe7754df1025e6a8d5791f6071b05f997547cde,Alex scored_0834 strict complement plus equal-length diversity
+128317,58840151,2026-11-24 16:34:05.610,bb4d3085aab13981905ba3e8a69a0caeefa9150961878846ac8ff898212881a4,GoodPJW scored_0834 strict re-search plus equal-length diversity
+128306,58845657,2026-11-24 18:43:50.323,3d91397afb7702c72781a95871ebf91bd9aa553875bb0c157a9898cecba52927,fresh exact public union plus local Ross SA scored_0587 143 to 142
+128302,58846363,2026-11-24 19:01:14.510,f27e7512735c9a98cc5753ed30724b7ae57bc7f0fd57c1a86a587739494a212a,"GoodPJW/Ozertuu/Ross strict union across scored_0150, scored_0328, scored_0678, and scored_0857"
+128179,58893436,2026-11-25 14:44:20.047,517bde8ff7146cf7ba3f9218d6aa4c6324c44c354c84365eff9458ae6012747f,major GoodPJW/Ozertuu exact frontier wave plus Avazaku scored_0486 strict complement
+128177,58893780,2026-11-25 14:52:41.417,e0715feacd3776ba5bc6d61db5681a1139cfd5298e7e4a2167a5edc0d8543e91,Ozertuu scored_0152 public complement plus private triwalk scored_0997 rewrite
+128176,58893971,2026-11-25 14:56:40.367,b6c3a59a250a98cecb0e7c97cb23df9aec6603c633dfef4fb98b3a34366c3d31,private CPU triwalk scored_0142 rewrite from 110 to 109
+128175,58894177,2026-11-25 15:01:01.953,2ae7bedf5886d60920e2b3c5ef945fab91d0c6af7e8d0868e2f834354130a418,private CPU triwalk scored_0486 rewrite from 97 to 96
+128174,58894417,2026-11-25 15:05:24.520,623b3f6616011a13cc05deb8dc0fbc37f9ffd2fb7712ca1db1f37e1e33198b81,private CPU triwalk scored_0141 rewrite from 120 to 119
+128173,58895269,2026-11-25 15:21:29.650,0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d,GoodPJW scored_0102 strict complement from 113 to 112
+126884,59042506,2026-11-28 07:59:51.723,d8385eb261a6d56aeb42b6d1beaa6f327d6e96c2f339fd55eea59ed010344bd3,fresh public scored_0805 wave plus private CPU triwalk scored_0071 rewrite
+126883,59042656,2026-11-28 08:02:59.200,8dda021d51304b8d585aa14df4e1ddd202d9d8c84b36bf3fc448d39526945914,Alex/Ozertuu scored_0762 strict complement from 262 to 261
+126871,59047607,2026-11-28 10:10:07.493,757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e,fresh exact public wave plus private CPU scored_0629 and GoodPJW scored_0933 strict complements

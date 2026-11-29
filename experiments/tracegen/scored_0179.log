@@ -1,0 +1,1 @@
+{"id": "scored_0179", "start": 202, "best_trace": 202, "traces": 336, "lens": {"202": 16, "203": 76, "204": 112, "205": 94, "206": 38}, "pool_values": 298, "pool_recipes": 412, "gen_s": 4002, "steps": 247, "new": 335, "better": 0, "union": {"status": "OPTIMAL", "obj": 202, "reason": null, "cands": 298, "recipes": 412}, "union_len": 202}

@@ -1,0 +1,8 @@
+Running as unit: run-r2826878dd45e4285ae3454663da3783e.scope; invocation ID: 065ef93f1cd94c5d8551a493305fec5b
+round 1: jobs 76/406 wall 900s saved_so_far 0 puzzles 0 lineage_gain 23 gaps [1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 8]
+round 2: jobs 152/406 wall 1800s saved_so_far 0 puzzles 0 lineage_gain 30 gaps [1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 7]
+round 3: jobs 228/406 wall 2700s saved_so_far 0 puzzles 0 lineage_gain 32 gaps [1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 7]
+round 4: jobs 304/406 wall 3600s saved_so_far 1 puzzles 1 lineage_gain 35 gaps [1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6]
+round 5: jobs 380/406 wall 4500s saved_so_far 1 puzzles 1 lineage_gain 40 gaps [1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6]
+round 6: jobs 406/406 wall 4860s saved_so_far 1 puzzles 1 lineage_gain 41 gaps [1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6]
+{"jobs": 406, "secs": 180.0, "stat": {"lineage_gain": 41}, "puzzles_improved": 1, "saved": 1, "wins": {"scored_0706": [178, 177]}, "rounds": 6, "wall_s": 4860}

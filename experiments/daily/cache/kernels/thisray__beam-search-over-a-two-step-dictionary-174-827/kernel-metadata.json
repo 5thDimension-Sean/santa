@@ -1,0 +1,23 @@
+{
+  "id": "thisray/beam-search-over-a-two-step-dictionary-174-827",
+  "id_no": 145718798,
+  "title": "Beam search over a two-step dictionary | 174,827",
+  "code_file": "beam-search-over-a-two-step-dictionary-174-827.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "thisray/santa-2026-two-step-dictionary-submission"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

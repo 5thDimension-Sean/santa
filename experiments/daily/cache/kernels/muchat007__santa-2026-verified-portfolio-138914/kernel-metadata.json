@@ -1,0 +1,21 @@
+{
+  "id": "muchat007/santa-2026-verified-portfolio-138914",
+  "id_no": 145930590,
+  "title": "Santa 2026 Verified Portfolio 138914",
+  "code_file": "santa-2026-verified-portfolio-138914.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

@@ -1,0 +1,30 @@
+{
+  "baseline": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134318_short_1616\\combined.csv",
+  "baseline_sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c",
+  "score": 134315,
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "engine_sha256": "16f12d4963acfe795f89f9632e941fb1aea9d8d8de55ac958a45b17a02881db2",
+  "binary_sha256": "20edd7356db64351f24dfed3aab4d4e78f24d34af631e46b7a371db1b5e5488d",
+  "recombine_sha256": "3bdc7fd9e8966a51d865c1db5a9f72b494c72d5c5c833bdda70cafb977ff2cef",
+  "ids": [
+    "scored_0011",
+    "scored_0477",
+    "scored_0989",
+    "scored_0651",
+    "scored_0713",
+    "scored_0284",
+    "scored_0631",
+    "scored_0886",
+    "scored_0772",
+    "scored_0259",
+    "scored_0740",
+    "scored_0433"
+  ],
+  "seed": 491100,
+  "lns_seconds": 5.0,
+  "cp_seconds": 8.0,
+  "jobs": 4,
+  "selection": "seeded random sample of 80-139 instruction programs",
+  "arms": "CP-SAT with baseline recipes versus baseline plus harvested LNS recipes",
+  "credit": "GoodPJW's public DAG LNS and free-order CP-SAT recombination; LNS design credits prvsiyan."
+}

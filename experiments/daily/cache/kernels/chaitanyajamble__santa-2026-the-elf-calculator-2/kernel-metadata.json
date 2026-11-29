@@ -1,0 +1,23 @@
+{
+  "id": "chaitanyajamble/santa-2026-the-elf-calculator-2",
+  "id_no": 146184009,
+  "title": "Santa 2026 - The Elf Calculator 2",
+  "code_file": "santa-2026-the-elf-calculator-2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "chaitanyajamble/santa-2026"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

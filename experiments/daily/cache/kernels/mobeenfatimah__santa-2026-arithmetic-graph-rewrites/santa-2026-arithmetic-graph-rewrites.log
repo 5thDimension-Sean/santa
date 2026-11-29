@@ -1,0 +1,21 @@
+[{"stream_name":"stderr","time":14.493126501,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":14.493200205,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":14.493207338,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":14.493211277,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":15.471130325,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":15.471182199,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":15.47118838,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":15.47119282,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.131183419,"data":"Reference: 142,940 instructions\n"}
+,{"stream_name":"stdout","time":19.067727493,"data":"Replayed 1,000 puzzles, 138,485 instructions\n"}
+,{"stream_name":"stdout","time":19.067782453,"data":"SHA-256: 822019236c3c1bdb90d30366f2fa8d2b578dbf9de35ae582dac2a96516d177ad\n"}
+,{"stream_name":"stdout","time":19.06778903,"data":"/kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":22.825081541,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":22.825127015,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23.043016787,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23.043057596,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":24.149508824,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":24.265652224,"data":"[NbConvertApp] Writing 626721 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":28.047229716,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.287009479,"data":"[NbConvertApp] Writing 1154011 bytes to __results__.html\n"}
+]

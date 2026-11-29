@@ -1,0 +1,27 @@
+{
+  "id": "royalacecat/elf-calculator-residual-cut-search",
+  "id_no": 146029641,
+  "title": "Elf Calculator | Residual Cut Search",
+  "code_file": "elf-calculator-residual-cut-search.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "asteriospanoras/santa-2026-elf-programs-and-experiments"
+  ],
+  "kernel_sources": [
+    "kindasomethin/santa-2026-exact-portfolio-frontier-128173",
+    "ozertuu/santa-2026-multi-engine-frontier-lb-127-305",
+    "romanrozen/santa-2026-icefire-strong-start"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

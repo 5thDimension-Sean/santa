@@ -1,0 +1,13 @@
+Santa 2026 Explorer Files
+Copyright 2026 Nevska
+
+This product includes software developed by Nevska: elf_tools.py, santa_explorer.py, the interactive workshop
+(elf_calculator_bench.html), the author's reference programs (nevska_programs.json), and facts.json.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+If you reuse the verifier, the workshop or the examples in a notebook or write-up, please credit Nevska
+with a link to the notebook "Santa 2026 Explorer".
+
+The Santa 2026 competition data is not included and is not redistributed. The workshop examples are puzzles
+written by the author.

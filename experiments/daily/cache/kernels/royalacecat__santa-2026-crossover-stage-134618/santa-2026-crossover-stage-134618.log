@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":9.710792431,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.710836714,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.710843356,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.710847499,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.524382926,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.524427778,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.524433235,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.524437551,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.935430119,"data":"Input bundle: /kaggle/input/datasets/royalacecat/santa-2026-graph-search-inputs-134618\n"}
+,{"stream_name":"stdout","time":12.935468885,"data":"Baseline SHA-256: 2e9be46a0eba88b1337dbcd831383a50a9176f44fbc999b532c835019564d035\n"}
+,{"stream_name":"stdout","time":12.935481661,"data":"Reference SHA-256: 05cbc8c3e33847f4ebfe1bcf0254434c619e676a0c602d79b4a5ec299f409944\n"}
+,{"stream_name":"stdout","time":13.679846535,"data":"Baseline: 134,630; validated local reference: 134,618\n"}
+,{"stream_name":"stdout","time":13.860171148,"data":"Latest attached Ozer snapshot: 134,634 · 2fc401057d437af3d1f42408af662fd19e2803727f80e85b24792cf3486ae1f7\n"}
+,{"stream_name":"stdout","time":14.838388793,"data":"Selected 32 puzzles and 71 validated archive tapes.\n"}
+,{"stream_name":"stdout","time":14.838423662,"data":"Using the replayed reference; set RUN_SEARCH = True to repeat the search.\n"}
+,{"stream_name":"stdout","time":14.867083887,"data":"Search skipped; the validated reference remains available.\n"}
+,{"stream_name":"stdout","time":15.079152375,"data":"Actual score: 134,618\n"}
+,{"stream_name":"stdout","time":15.079210484,"data":"Programs improved vs baseline: 6; instructions saved: 12\n"}
+,{"stream_name":"stdout","time":15.079218941,"data":"Programs improved vs local reference by search or Ozer: 0\n"}
+,{"stream_name":"stdout","time":15.079223072,"data":"Submission SHA-256: 05cbc8c3e33847f4ebfe1bcf0254434c619e676a0c602d79b4a5ec299f409944\n"}
+,{"stream_name":"stdout","time":15.079227724,"data":"Output: /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":15.079231893,"data":"scored_0270: 120 -\u003e 118\n"}
+,{"stream_name":"stdout","time":15.079236511,"data":"scored_0286: 118 -\u003e 117\n"}
+,{"stream_name":"stdout","time":15.079239876,"data":"scored_0392: 102 -\u003e 101\n"}
+,{"stream_name":"stdout","time":15.079243781,"data":"scored_0693: 118 -\u003e 117\n"}
+,{"stream_name":"stdout","time":15.079247808,"data":"scored_0807: 136 -\u003e 130\n"}
+,{"stream_name":"stdout","time":15.079251674,"data":"scored_0949: 87 -\u003e 86\n"}
+,{"stream_name":"stderr","time":18.388220656,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.388254932,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.591460281,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.591484784,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19.617177709,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19.713234773,"data":"[NbConvertApp] Writing 25362 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.042868655,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23.727954138,"data":"[NbConvertApp] Writing 346095 bytes to __results__.html\n"}
+]

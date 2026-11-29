@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":1.528305908,"data":"Public baseline (/kaggle/input/datasets/ishankarnick/santa-2026-frontier-programs/submission.csv): 1000 puzzles, score=130859\n"}
+,{"stream_name":"stdout","time":1.634500605,"data":"Exposed w21-w28 patch (258 candidates): improved 210 puzzles (-641 instr)\n"}
+,{"stream_name":"stdout","time":1.634534145,"data":"Final score on top of public baseline: 130859 -\u003e 130218\n"}
+,{"stream_name":"stdout","time":1.702925922,"data":"Wrote validated 1000 puzzles -\u003e /kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":4.203571388,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4.203601308,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.56628413,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.56633907,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6.717250967,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7.8691115289999995,"data":"[NbConvertApp] Writing 538159 bytes to __results__.html\n"}
+]

@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":8.003536972,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.003624808,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.003636471,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.003641623,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.728882832,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.728927832,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.728933655,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.728959201,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.266093158,"data":"puzzles : /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":10.266145713,"data":"programs: /kaggle/input/datasets/konbu17/santa-2026-elf-calculator-programs\n"}
+,{"stream_name":"stdout","time":10.266157364,"data":"1,000 puzzles\n"}
+,{"stream_name":"stdout","time":10.695224786,"data":"public programs: 1,000 valid, 163,413 instructions\n"}
+,{"stream_name":"stdout","time":238.460548094,"data":"graph of needed values: 163,090 | after peephole: 162,268 | 228s on 4 cores\n"}
+,{"stream_name":"stdout","time":243.132826423,"data":"allocator compiled\n"}
+,{"stream_name":"stdout","time":440.820124137,"data":"re-allocated programs: 162,597 instructions | 198s\n"}
+,{"stream_name":"stdout","time":440.842137637,"data":"public programs                     163,413\n"}
+,{"stream_name":"stdout","time":440.842186999,"data":"graph of needed values              163,090\n"}
+,{"stream_name":"stdout","time":440.84219389,"data":"after peephole pass                 162,268\n"}
+,{"stream_name":"stdout","time":440.842204428,"data":"after cost-aware allocation         162,597\n"}
+,{"stream_name":"stdout","time":440.842208127,"data":"best per puzzle                     162,520   (893 fewer instructions)\n"}
+,{"stream_name":"stdout","time":440.842211639,"data":"{'original': 479, 're-allocated': 521}\n"}
+,{"stream_name":"stdout","time":441.477331817,"data":"verified 1,000 programs | total 162,520 instructions | longest program 327\n"}
+,{"stream_name":"stdout","time":441.477367233,"data":"written: /kaggle/working/submission.csv and /kaggle/working/submission.zip\n"}
+,{"stream_name":"stderr","time":444.788331868,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":444.788376155,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":444.98853317,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":444.988562326,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":445.963263862,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":446.061184479,"data":"[NbConvertApp] Writing 37767 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":449.295499629,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":449.991489497,"data":"[NbConvertApp] Writing 374228 bytes to __results__.html\n"}
+]

@@ -1,0 +1,55 @@
+[{"stream_name":"stderr","time":11.993631763,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.99371504,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.993721022999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.993724948,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.703428752,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.703459265,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.703469858,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.7034725,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.809237122,"data":"Verified 1,000 puzzles and 133,811 instructions.\n"}
+,{"stream_name":"stdout","time":16.422284599,"data":"submission.csv | 1,000 verified programs | 133,811 instructions\n"}
+,{"stream_name":"stdout","time":16.422330019,"data":"Distance to target: 2,811\n"}
+,{"stream_name":"stdout","time":16.792035204,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":16.79206709,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":16.792071679,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":16.792075272,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv\n"}
+,{"stream_name":"stdout","time":16.792079099,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/dag4.py\n"}
+,{"stream_name":"stdout","time":16.792082948,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/dag5.py\n"}
+,{"stream_name":"stdout","time":16.792086317,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/dagpass.py\n"}
+,{"stream_name":"stdout","time":16.792090366,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/deep4.py\n"}
+,{"stream_name":"stdout","time":16.792093986,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/elf_pair.cpp\n"}
+,{"stream_name":"stdout","time":16.792097747,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/elf_suffix_ext.cpp\n"}
+,{"stream_name":"stdout","time":16.792101377,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/headroom.py\n"}
+,{"stream_name":"stdout","time":16.792104939,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/jointcut.py\n"}
+,{"stream_name":"stdout","time":16.792108507000002,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/resynth.py\n"}
+,{"stream_name":"stdout","time":16.792111942,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/structure.py\n"}
+,{"stream_name":"stdout","time":16.792115566,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/suffix.py\n"}
+,{"stream_name":"stdout","time":16.792119304,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/verify.py\n"}
+,{"stream_name":"stdout","time":16.792135779,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/experiments.csv\n"}
+,{"stream_name":"stdout","time":16.792139666,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/headroom_independent_build.csv\n"}
+,{"stream_name":"stdout","time":16.792143298,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/history.csv\n"}
+,{"stream_name":"stdout","time":16.792147007,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":16.792150431,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/practice_structure_costs.csv\n"}
+,{"stream_name":"stdout","time":16.792155159,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/public_lineage.csv\n"}
+,{"stream_name":"stdout","time":16.79215855,"data":"/kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/puzzles.csv\n"}
+,{"stream_name":"stdout","time":16.792162059,"data":"/kaggle/input/datasets/hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs/LICENSE.txt\n"}
+,{"stream_name":"stdout","time":16.792165219,"data":"/kaggle/input/datasets/hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs/NOTICE.md\n"}
+,{"stream_name":"stdout","time":16.792168274,"data":"/kaggle/input/datasets/hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":16.792172189,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__notebook__.ipynb\n"}
+,{"stream_name":"stdout","time":16.79217596,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__output__.json\n"}
+,{"stream_name":"stdout","time":16.792179851,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__results__.html\n"}
+,{"stream_name":"stdout","time":16.792183166,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__results___files/__results___11_0.png\n"}
+,{"stream_name":"stdout","time":16.792186781,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__results___files/__results___14_0.png\n"}
+,{"stream_name":"stdout","time":16.79219001,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__results___files/__results___21_0.png\n"}
+,{"stream_name":"stdout","time":16.792193324,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/__results___files/__results___7_0.png\n"}
+,{"stream_name":"stdout","time":16.792196835,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/custom.css\n"}
+,{"stream_name":"stdout","time":16.792200147,"data":"/kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/submission.csv\n"}
+,{"stream_name":"stderr","time":19.621016121,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.621045057,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.817849842,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.817889347,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.75374386,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":20.879370686,"data":"[NbConvertApp] Writing 1018217 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.589171443,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.538166351,"data":"[NbConvertApp] Writing 1573492 bytes to __results__.html\n"}
+]

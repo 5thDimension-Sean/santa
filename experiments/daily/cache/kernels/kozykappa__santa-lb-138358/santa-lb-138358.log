@@ -1,0 +1,39 @@
+[{"stream_name":"stderr","time":8.314831662,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.314905456,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.31491446,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.314919319,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.151022402,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.151061779,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.151067388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.151072423,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.768309818,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":10.768358254,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":10.768364528,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":10.768369715,"data":"/kaggle/input/datasets/kozykappa/dtst-santa/submission.csv\n"}
+,{"stream_name":"stdout","time":10.810877684,"data":"Writing elf_lns_v2.py\n"}
+,{"stream_name":"stdout","time":11.294466281,"data":"v2 LNS+MITM starting on 40/1000 puzzles | warm_total=137,830 | workers=4 rounds=2 beam=32 budget=8.0s\n"}
+,{"stream_name":"stdout","time":11.498825554,"data":"v2 LNS+MITM starting on 40/1000 puzzles | warm_total=137,830 | workers=4 rounds=2 beam=32 budget=8.0s\n"}
+,{"stream_name":"stdout","time":35.413937614,"data":"[  10/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=10/10 elapsed=24s ETA=1.2m\n"}
+,{"stream_name":"stdout","time":35.619241706,"data":"[  10/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=10/10 elapsed=24s ETA=1.2m\n"}
+,{"stream_name":"stdout","time":51.517399329,"data":"[  20/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=20/20 elapsed=41s ETA=0.7m\n"}
+,{"stream_name":"stdout","time":51.729248415,"data":"[  20/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=20/20 elapsed=41s ETA=0.7m\n"}
+,{"stream_name":"stdout","time":75.406462766,"data":"[  30/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=30/30 elapsed=64s ETA=0.4m\n"}
+,{"stream_name":"stdout","time":75.610868192,"data":"[  30/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=30/30 elapsed=64s ETA=0.4m\n"}
+,{"stream_name":"stdout","time":91.442705486,"data":"[  40/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=40/40 elapsed=80s ETA=0.0m\n"}
+,{"stream_name":"stdout","time":91.649876917,"data":"[  40/40] cur_score=137,830 saved=0 (cse=0, A=0, C=0) lifted=40/40 elapsed=80s ETA=0.0m\n"}
+,{"stream_name":"stdout","time":91.788559079,"data":"\n"}
+,{"stream_name":"stdout","time":91.788591122,"data":"DONE! Verified Total Score: 137,830 (Warm: 137,830 -\u003e Saved: 0 instructions!)\n"}
+,{"stream_name":"stdout","time":91.845270934,"data":"\n"}
+,{"stream_name":"stdout","time":91.845302139,"data":"DONE! Verified Total Score: 137,830 (Warm: 137,830 -\u003e Saved: 0 instructions!)\n"}
+,{"stream_name":"stdout","time":93.193516283,"data":"Rows: 1000\n"}
+,{"stream_name":"stdout","time":93.193564511,"data":"Columns: ['id', 'program']\n"}
+,{"stream_name":"stdout","time":93.193571796,"data":"Missing values: 0\n"}
+,{"stream_name":"stderr","time":96.777108138,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":96.777178445,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":96.973420995,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":96.973466113,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":97.953116892,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":98.055840389,"data":"[NbConvertApp] Writing 68089 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":101.553397353,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":102.451781655,"data":"[NbConvertApp] Writing 530522 bytes to __results__.html\n"}
+]

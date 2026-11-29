@@ -1,0 +1,424 @@
+{
+  "baseline_score": 126811,
+  "score": 126811,
+  "own_saved_operations": 0,
+  "validated_programs": 1000,
+  "ids": [
+    "scored_0004",
+    "scored_0073",
+    "scored_0114",
+    "scored_0183",
+    "scored_0252",
+    "scored_0329",
+    "scored_0367",
+    "scored_0467",
+    "scored_0469",
+    "scored_0545",
+    "scored_0593",
+    "scored_0599",
+    "scored_0601",
+    "scored_0641",
+    "scored_0670",
+    "scored_0765",
+    "scored_0813",
+    "scored_0844",
+    "scored_0865",
+    "scored_0889",
+    "scored_0907",
+    "scored_0967",
+    "scored_0774",
+    "scored_0729"
+  ],
+  "changes": [],
+  "runs": [
+    {
+      "id": "scored_0004",
+      "engine": "sol_tape",
+      "before": 202,
+      "after": 202,
+      "seconds": 0.0585,
+      "diagnostic": "scored_0004 attempts=865 missing=865 repairs=5037 cut=-1 seconds=0.0550407 -> 202"
+    },
+    {
+      "id": "scored_0004",
+      "engine": "window_exact",
+      "before": 202,
+      "after": 202,
+      "seconds": 0.0038,
+      "diagnostic": "scored_0004 windows=798 eligible=32 checks=128 l=-1 h=-1 seconds=0.00122846 -> 202"
+    },
+    {
+      "id": "scored_0073",
+      "engine": "sol_tape",
+      "before": 108,
+      "after": 108,
+      "seconds": 0.0179,
+      "diagnostic": "scored_0073 attempts=385 missing=385 repairs=1430 cut=-1 seconds=0.0152847 -> 108"
+    },
+    {
+      "id": "scored_0073",
+      "engine": "window_exact",
+      "before": 108,
+      "after": 108,
+      "seconds": 0.0054,
+      "diagnostic": "scored_0073 windows=422 eligible=73 checks=378 l=-1 h=-1 seconds=0.00248843 -> 108"
+    },
+    {
+      "id": "scored_0114",
+      "engine": "sol_tape",
+      "before": 158,
+      "after": 158,
+      "seconds": 0.0377,
+      "diagnostic": "scored_0114 attempts=640 missing=640 repairs=3648 cut=-1 seconds=0.0351806 -> 158"
+    },
+    {
+      "id": "scored_0114",
+      "engine": "window_exact",
+      "before": 158,
+      "after": 158,
+      "seconds": 0.0033,
+      "diagnostic": "scored_0114 windows=622 eligible=7 checks=44 l=-1 h=-1 seconds=0.000523666 -> 158"
+    },
+    {
+      "id": "scored_0183",
+      "engine": "sol_tape",
+      "before": 270,
+      "after": 270,
+      "seconds": 0.0777,
+      "diagnostic": "scored_0183 attempts=1190 missing=1190 repairs=5694 cut=-1 seconds=0.0750522 -> 270"
+    },
+    {
+      "id": "scored_0183",
+      "engine": "window_exact",
+      "before": 270,
+      "after": 270,
+      "seconds": 0.0061,
+      "diagnostic": "scored_0183 windows=1070 eligible=99 checks=87 l=-1 h=-1 seconds=0.00321085 -> 270"
+    },
+    {
+      "id": "scored_0252",
+      "engine": "sol_tape",
+      "before": 61,
+      "after": 61,
+      "seconds": 0.0085,
+      "diagnostic": "scored_0252 attempts=235 missing=235 repairs=992 cut=-1 seconds=0.0054219 -> 61"
+    },
+    {
+      "id": "scored_0252",
+      "engine": "window_exact",
+      "before": 61,
+      "after": 61,
+      "seconds": 0.0027,
+      "diagnostic": "scored_0252 windows=234 eligible=30 checks=130 l=-1 h=-1 seconds=0.000336246 -> 61"
+    },
+    {
+      "id": "scored_0329",
+      "engine": "sol_tape",
+      "before": 110,
+      "after": 110,
+      "seconds": 0.0204,
+      "diagnostic": "scored_0329 attempts=400 missing=400 repairs=1632 cut=-1 seconds=0.0175541 -> 110"
+    },
+    {
+      "id": "scored_0329",
+      "engine": "window_exact",
+      "before": 110,
+      "after": 110,
+      "seconds": 0.0066,
+      "diagnostic": "scored_0329 windows=430 eligible=105 checks=473 l=-1 h=-1 seconds=0.00409019 -> 110"
+    },
+    {
+      "id": "scored_0367",
+      "engine": "sol_tape",
+      "before": 107,
+      "after": 107,
+      "seconds": 0.0149,
+      "diagnostic": "scored_0367 attempts=385 missing=385 repairs=1637 cut=-1 seconds=0.0118772 -> 107"
+    },
+    {
+      "id": "scored_0367",
+      "engine": "window_exact",
+      "before": 107,
+      "after": 107,
+      "seconds": 0.0053,
+      "diagnostic": "scored_0367 windows=418 eligible=70 checks=365 l=-1 h=-1 seconds=0.0016134 -> 107"
+    },
+    {
+      "id": "scored_0467",
+      "engine": "sol_tape",
+      "before": 85,
+      "after": 85,
+      "seconds": 0.0137,
+      "diagnostic": "scored_0467 attempts=270 missing=270 repairs=1313 cut=-1 seconds=0.00958709 -> 85"
+    },
+    {
+      "id": "scored_0467",
+      "engine": "window_exact",
+      "before": 85,
+      "after": 85,
+      "seconds": 0.0034,
+      "diagnostic": "scored_0467 windows=330 eligible=31 checks=169 l=-1 h=-1 seconds=0.000809883 -> 85"
+    },
+    {
+      "id": "scored_0469",
+      "engine": "sol_tape",
+      "before": 78,
+      "after": 78,
+      "seconds": 0.0069,
+      "diagnostic": "scored_0469 attempts=250 missing=250 repairs=737 cut=-1 seconds=0.00415489 -> 78"
+    },
+    {
+      "id": "scored_0469",
+      "engine": "window_exact",
+      "before": 78,
+      "after": 78,
+      "seconds": 0.0049,
+      "diagnostic": "scored_0469 windows=302 eligible=30 checks=244 l=-1 h=-1 seconds=0.00127622 -> 78"
+    },
+    {
+      "id": "scored_0545",
+      "engine": "sol_tape",
+      "before": 99,
+      "after": 99,
+      "seconds": 0.0131,
+      "diagnostic": "scored_0545 attempts=345 missing=345 repairs=1715 cut=-1 seconds=0.0107679 -> 99"
+    },
+    {
+      "id": "scored_0545",
+      "engine": "window_exact",
+      "before": 99,
+      "after": 99,
+      "seconds": 0.0039,
+      "diagnostic": "scored_0545 windows=386 eligible=65 checks=336 l=-1 h=-1 seconds=0.0014482 -> 99"
+    },
+    {
+      "id": "scored_0593",
+      "engine": "sol_tape",
+      "before": 219,
+      "after": 219,
+      "seconds": 0.0579,
+      "diagnostic": "scored_0593 attempts=935 missing=935 repairs=5278 cut=-1 seconds=0.0552371 -> 219"
+    },
+    {
+      "id": "scored_0593",
+      "engine": "window_exact",
+      "before": 219,
+      "after": 219,
+      "seconds": 0.0154,
+      "diagnostic": "scored_0593 windows=866 eligible=208 checks=471 l=-1 h=-1 seconds=0.0114384 -> 219"
+    },
+    {
+      "id": "scored_0599",
+      "engine": "sol_tape",
+      "before": 115,
+      "after": 115,
+      "seconds": 0.0162,
+      "diagnostic": "scored_0599 attempts=415 missing=415 repairs=1885 cut=-1 seconds=0.0139077 -> 115"
+    },
+    {
+      "id": "scored_0599",
+      "engine": "window_exact",
+      "before": 115,
+      "after": 115,
+      "seconds": 0.0058,
+      "diagnostic": "scored_0599 windows=450 eligible=95 checks=444 l=-1 h=-1 seconds=0.00280575 -> 115"
+    },
+    {
+      "id": "scored_0601",
+      "engine": "sol_tape",
+      "before": 107,
+      "after": 107,
+      "seconds": 0.0163,
+      "diagnostic": "scored_0601 attempts=390 missing=390 repairs=1481 cut=-1 seconds=0.0137318 -> 107"
+    },
+    {
+      "id": "scored_0601",
+      "engine": "window_exact",
+      "before": 107,
+      "after": 107,
+      "seconds": 0.0048,
+      "diagnostic": "scored_0601 windows=418 eligible=77 checks=417 l=-1 h=-1 seconds=0.00210322 -> 107"
+    },
+    {
+      "id": "scored_0641",
+      "engine": "sol_tape",
+      "before": 103,
+      "after": 103,
+      "seconds": 0.0139,
+      "diagnostic": "scored_0641 attempts=360 missing=360 repairs=1167 cut=-1 seconds=0.0114046 -> 103"
+    },
+    {
+      "id": "scored_0641",
+      "engine": "window_exact",
+      "before": 103,
+      "after": 103,
+      "seconds": 0.0038,
+      "diagnostic": "scored_0641 windows=402 eligible=62 checks=254 l=-1 h=-1 seconds=0.00149021 -> 103"
+    },
+    {
+      "id": "scored_0670",
+      "engine": "sol_tape",
+      "before": 162,
+      "after": 162,
+      "seconds": 0.0443,
+      "diagnostic": "scored_0670 attempts=670 missing=670 repairs=3734 cut=-1 seconds=0.0415002 -> 162"
+    },
+    {
+      "id": "scored_0670",
+      "engine": "window_exact",
+      "before": 162,
+      "after": 162,
+      "seconds": 0.0138,
+      "diagnostic": "scored_0670 windows=638 eligible=163 checks=337 l=-1 h=-1 seconds=0.0111327 -> 162"
+    },
+    {
+      "id": "scored_0765",
+      "engine": "sol_tape",
+      "before": 176,
+      "after": 176,
+      "seconds": 0.0475,
+      "diagnostic": "scored_0765 attempts=720 missing=720 repairs=3912 cut=-1 seconds=0.0431153 -> 176"
+    },
+    {
+      "id": "scored_0765",
+      "engine": "window_exact",
+      "before": 176,
+      "after": 176,
+      "seconds": 0.0045,
+      "diagnostic": "scored_0765 windows=694 eligible=14 checks=38 l=-1 h=-1 seconds=0.00084161 -> 176"
+    },
+    {
+      "id": "scored_0813",
+      "engine": "sol_tape",
+      "before": 209,
+      "after": 209,
+      "seconds": 0.0524,
+      "diagnostic": "scored_0813 attempts=895 missing=895 repairs=5196 cut=-1 seconds=0.0492762 -> 209"
+    },
+    {
+      "id": "scored_0813",
+      "engine": "window_exact",
+      "before": 209,
+      "after": 209,
+      "seconds": 0.0034,
+      "diagnostic": "scored_0813 windows=826 eligible=25 checks=110 l=-1 h=-1 seconds=0.000831917 -> 209"
+    },
+    {
+      "id": "scored_0844",
+      "engine": "sol_tape",
+      "before": 242,
+      "after": 242,
+      "seconds": 0.0733,
+      "diagnostic": "scored_0844 attempts=1065 missing=1065 repairs=5146 cut=-1 seconds=0.0702727 -> 242"
+    },
+    {
+      "id": "scored_0844",
+      "engine": "window_exact",
+      "before": 242,
+      "after": 242,
+      "seconds": 0.0165,
+      "diagnostic": "scored_0844 windows=958 eligible=275 checks=462 l=-1 h=-1 seconds=0.0123464 -> 242"
+    },
+    {
+      "id": "scored_0865",
+      "engine": "sol_tape",
+      "before": 222,
+      "after": 222,
+      "seconds": 0.0747,
+      "diagnostic": "scored_0865 attempts=950 missing=950 repairs=3734 cut=-1 seconds=0.0712868 -> 222"
+    },
+    {
+      "id": "scored_0865",
+      "engine": "window_exact",
+      "before": 222,
+      "after": 222,
+      "seconds": 0.0199,
+      "diagnostic": "scored_0865 windows=878 eligible=220 checks=447 l=-1 h=-1 seconds=0.0163649 -> 222"
+    },
+    {
+      "id": "scored_0889",
+      "engine": "sol_tape",
+      "before": 97,
+      "after": 97,
+      "seconds": 0.0131,
+      "diagnostic": "scored_0889 attempts=335 missing=335 repairs=1246 cut=-1 seconds=0.0105968 -> 97"
+    },
+    {
+      "id": "scored_0889",
+      "engine": "window_exact",
+      "before": 97,
+      "after": 97,
+      "seconds": 0.0034,
+      "diagnostic": "scored_0889 windows=378 eligible=57 checks=213 l=-1 h=-1 seconds=0.00103382 -> 97"
+    },
+    {
+      "id": "scored_0907",
+      "engine": "sol_tape",
+      "before": 104,
+      "after": 104,
+      "seconds": 0.0168,
+      "diagnostic": "scored_0907 attempts=360 missing=360 repairs=1215 cut=-1 seconds=0.0144035 -> 104"
+    },
+    {
+      "id": "scored_0907",
+      "engine": "window_exact",
+      "before": 104,
+      "after": 104,
+      "seconds": 0.0053,
+      "diagnostic": "scored_0907 windows=406 eligible=78 checks=382 l=-1 h=-1 seconds=0.00263391 -> 104"
+    },
+    {
+      "id": "scored_0967",
+      "engine": "sol_tape",
+      "before": 96,
+      "after": 96,
+      "seconds": 0.0144,
+      "diagnostic": "scored_0967 attempts=340 missing=340 repairs=1447 cut=-1 seconds=0.0107863 -> 96"
+    },
+    {
+      "id": "scored_0967",
+      "engine": "window_exact",
+      "before": 96,
+      "after": 96,
+      "seconds": 0.0039,
+      "diagnostic": "scored_0967 windows=374 eligible=51 checks=260 l=-1 h=-1 seconds=0.00156713 -> 96"
+    },
+    {
+      "id": "scored_0774",
+      "engine": "sol_tape",
+      "before": 264,
+      "after": 264,
+      "seconds": 0.0908,
+      "diagnostic": "scored_0774 attempts=1160 missing=1160 repairs=5363 cut=-1 seconds=0.0883031 -> 264"
+    },
+    {
+      "id": "scored_0774",
+      "engine": "window_exact",
+      "before": 264,
+      "after": 264,
+      "seconds": 0.0101,
+      "diagnostic": "scored_0774 windows=1046 eligible=201 checks=320 l=-1 h=-1 seconds=0.00745877 -> 264"
+    },
+    {
+      "id": "scored_0729",
+      "engine": "sol_tape",
+      "before": 267,
+      "after": 267,
+      "seconds": 0.0984,
+      "diagnostic": "scored_0729 attempts=1175 missing=1175 repairs=7180 cut=-1 seconds=0.0953902 -> 267"
+    },
+    {
+      "id": "scored_0729",
+      "engine": "window_exact",
+      "before": 267,
+      "after": 267,
+      "seconds": 0.0169,
+      "diagnostic": "scored_0729 windows=1058 eligible=316 checks=465 l=-1 h=-1 seconds=0.0123649 -> 267"
+    }
+  ],
+  "elapsed_seconds": 11.829,
+  "submission_sha256": "60ab9f3ea426ebbf91de382fcdf2aff3e7450e190e993f9e7855dbe90bef7b4a",
+  "input_sha256": "60ab9f3ea426ebbf91de382fcdf2aff3e7450e190e993f9e7855dbe90bef7b4a",
+  "seconds_per_engine": 1.0,
+  "seed": 2811
+}

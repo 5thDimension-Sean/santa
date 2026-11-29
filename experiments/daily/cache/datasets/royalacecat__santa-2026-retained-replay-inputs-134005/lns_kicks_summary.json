@@ -1,0 +1,27 @@
+{
+  "baseline": 134323,
+  "cases": 32,
+  "failures": [],
+  "wall_seconds": 40.99379430001136,
+  "arms": {
+    "control": {
+      "score": 134323,
+      "gain": 0,
+      "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1",
+      "seconds_sum": 161.3434730997542,
+      "gains": []
+    },
+    "kicks": {
+      "score": 134323,
+      "gain": 0,
+      "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1",
+      "seconds_sum": 161.01476740004728,
+      "gains": []
+    }
+  },
+  "combined": {
+    "score": 134323,
+    "gain": 0,
+    "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1"
+  }
+}

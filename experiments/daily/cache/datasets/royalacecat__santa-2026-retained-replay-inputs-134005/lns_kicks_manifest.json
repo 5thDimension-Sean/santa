@@ -1,0 +1,60 @@
+{
+  "baseline": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1602.csv",
+  "baseline_sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1",
+  "score": 134323,
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "source": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1559\\goodpjw_dataset\\elfopt.cpp",
+  "source_sha256": "16f12d4963acfe795f89f9632e941fb1aea9d8d8de55ac958a45b17a02881db2",
+  "binary_sha256": "20edd7356db64351f24dfed3aab4d4e78f24d34af631e46b7a371db1b5e5488d",
+  "selection": "seeded random sample of 80-139 instruction programs",
+  "ids": [
+    "scored_0416",
+    "scored_0522",
+    "scored_0539",
+    "scored_0732",
+    "scored_0890",
+    "scored_0299",
+    "scored_0432",
+    "scored_0186",
+    "scored_0846",
+    "scored_0938",
+    "scored_0100",
+    "scored_0327",
+    "scored_0362",
+    "scored_0768",
+    "scored_0691",
+    "scored_0561",
+    "scored_0749",
+    "scored_0078",
+    "scored_0618",
+    "scored_0184",
+    "scored_0984",
+    "scored_0881",
+    "scored_0191",
+    "scored_0439",
+    "scored_0617",
+    "scored_0665",
+    "scored_0457",
+    "scored_0427",
+    "scored_0710",
+    "scored_0675",
+    "scored_0553",
+    "scored_0975"
+  ],
+  "seconds_per_case": 5.0,
+  "seed": 491001,
+  "jobs": 8,
+  "arms": {
+    "control": [
+      "--kicks",
+      "0"
+    ],
+    "kicks": [
+      "--kicks",
+      "1000",
+      "--kslack",
+      "2"
+    ]
+  },
+  "credit": "GoodPJW's public Santa 2026 DAG LNS, based on prvsiyan's LNS design."
+}

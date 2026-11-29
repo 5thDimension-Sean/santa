@@ -1,0 +1,26 @@
+[{"stream_name":"stderr","time":8.949170397,"data":"0.01s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.949279887,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.949286657,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.949290667,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.707031152,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.707079162,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.707084142,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.707088232,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.657512454,"data":"1000 scored puzzles\n"}
+,{"stream_name":"stdout","time":13.47566936,"data":"merged total: 131,010 instructions, 1000 valid programs\n"}
+,{"stream_name":"stdout","time":13.475703971,"data":"programs in the merge that are exactly the from-scratch solver's output (longer than 10 instructions): none\n"}
+,{"stream_name":"stdout","time":18.751418744,"data":"5-fold accuracy on the 200 practice puzzles: 91.0%\n"}
+,{"stream_name":"stdout","time":20.497270778,"data":"puzzles where the from-scratch program is as short as the best known one: scored_0892 (16)\n"}
+,{"stream_name":"stdout","time":20.949827251,"data":"submission.csv written: 1000 valid programs, 131,010 instructions\n"}
+,{"stream_name":"stderr","time":24.396956838,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24.396999628,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24.565809529,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24.565878109,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":25.425910352,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":25.502110123,"data":"[NbConvertApp] Writing 193352 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":28.302195328,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.901336831,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":28.901391901,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":28.901441861,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":28.901701411,"data":"[NbConvertApp] Writing 410538 bytes to __results__.html\n"}
+]

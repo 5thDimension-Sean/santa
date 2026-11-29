@@ -1,0 +1,61 @@
+[{"stream_name":"stderr","time":9.596068394,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.596149886,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.596157788,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.596162281,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.39165996,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.391718815,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.391725494,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.391739517,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.296398605,"data":"latest: goodpjw2008/santa-2026-dag-lns-programs\n"}
+,{"stream_name":"stdout","time":17.296442795,"data":"latest: alexchilton/santa-2026-rudolph-programs\n"}
+,{"stream_name":"stdout","time":17.610494201,"data":"latest: asteriospanoras/santa-2026-elf-programs-and-experiments\n"}
+,{"stream_name":"stdout","time":17.61053075,"data":"latest: ozertuu/santa-2026-verified-programs\n"}
+,{"stream_name":"stdout","time":17.92072526,"data":"latest: ishankarnick/santa-2026-frontier-programs\n"}
+,{"stream_name":"stdout","time":17.920772977,"data":"latest: pardheev/santa-2026-elf-calculator-132997\n"}
+,{"stream_name":"stdout","time":18.554651277,"data":"latest output: goodpjw2008/santa-2026-fresh-program-re-search-lb-128-504\n"}
+,{"stream_name":"stdout","time":18.554690684,"data":"latest output: ishankarnick/santa-2026-frontier-programs-128-504\n"}
+,{"stream_name":"stdout","time":18.885846678,"data":"using attached version for asteriospanoras/santa-2026-top-public-score-a-gift-per-run - BackendError\n"}
+,{"stream_name":"stdout","time":19.266085562,"data":"using attached version for asteriospanoras/santa-2026-best-score-find-your-lost-points - BackendError\n"}
+,{"stream_name":"stdout","time":19.637974518,"data":"using attached version for avazaku/elf-calc-backward-frontier-rewrite - BackendError\n"}
+,{"stream_name":"stdout","time":19.638027536,"data":"using attached version for denpugovkin/santa-2026-verified-submission-portfolio - BackendError\n"}
+,{"stream_name":"stdout","time":20.000873144,"data":"using attached version for wilanw/santa-2026-claude-coding-lb-128524 - BackendError\n"}
+,{"stream_name":"stdout","time":20.000925419,"data":"using attached version for ozertuu/santa-2026-starter-notebook - BackendError\n"}
+,{"stream_name":"stdout","time":20.317566754,"data":"using attached version for vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer - BackendError\n"}
+,{"stream_name":"stdout","time":20.317661605,"data":"using attached version for jiaobinliu/santa-2026-verified-merge-128521 - BackendError\n"}
+,{"stream_name":"stdout","time":20.597046485,"data":"using attached version for asteriospanoras/santa-2026-best-score-what-changed-today - BackendError\n"}
+,{"stream_name":"stdout","time":20.597096038,"data":"using attached version for kmmmvs/santa-2026-verified-best-of-merge - BackendError\n"}
+,{"stream_name":"stdout","time":27.166225041,"data":" 1,490,379  competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":27.166278381,"data":"   128,504  datasets/alexchilton/santa-2026-rudolph-programs/rudolph_programs.csv\n"}
+,{"stream_name":"stdout","time":27.166284281,"data":"   128,504  datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv\n"}
+,{"stream_name":"stdout","time":27.166308527,"data":"   128,504  datasets/ishankarnick/santa-2026-frontier-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":27.166312741,"data":"   128,504  notebooks/goodpjw2008/santa-2026-fresh-program-re-search-lb-130-122/submission_live_merge.csv\n"}
+,{"stream_name":"stdout","time":27.166316814,"data":"   128,508  datasets/ozertuu/santa-2026-verified-programs/best_programs.csv\n"}
+,{"stream_name":"stdout","time":27.16632089,"data":"   130,200  datasets/pardheev/santa-2026-elf-calculator-132997/base.csv\n"}
+,{"stream_name":"stdout","time":27.166324706,"data":"   130,941  datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/public_day_ago.csv\n"}
+,{"stream_name":"stdout","time":27.166328738,"data":"   132,236  datasets/goodpjw2008/santa-2026-dag-lns-programs/frontier_22nov.csv\n"}
+,{"stream_name":"stdout","time":27.166332789,"data":"   135,916  datasets/goodpjw2008/santa-2026-dag-lns-programs/frontier_20nov.csv\n"}
+,{"stream_name":"stdout","time":27.213023838,"data":"checker: all regression tests pass\n"}
+,{"stream_name":"stdout","time":27.365251439,"data":"1000 puzzles | starting values 1-8 (max value 1998) | targets per puzzle 1-32 | largest target up to 1e18.0\n"}
+,{"stream_name":"stdout","time":30.06072628,"data":"Writing elfopt.cpp\n"}
+,{"stream_name":"stdout","time":30.121537661,"data":"recorded full run (Version 2):\n"}
+,{"stream_name":"stdout","time":30.905565059,"data":"reopened from disk: total=128,504  valid=1000/1000  errors=0  max instructions=273  max cell bytes=3933\n"}
+,{"stream_name":"stdout","time":30.905618312,"data":"sha256: d3ae91e7380db7775798b465bd9d2311a7b6bdc822c67518796521d9159ec951\n"}
+,{"stream_name":"stdout","time":30.905663787,"data":"datasets/alexchilton/santa-2026-rudolph-programs/rudolph_programs.csv    1000\n"}
+,{"stream_name":"stderr","time":34.878815925,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":34.878886461,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":35.078477052,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":35.078534123,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36.118854186,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36.248090375,"data":"[NbConvertApp] Writing 487143 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":39.674662871,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":40.790262891,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":40.790301665,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.790742073,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.790968247,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.791155352,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.791493766,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.791682547,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.79190934,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.792090774,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":40.792415714,"data":"[NbConvertApp] Writing 778533 bytes to __results__.html\n"}
+]

@@ -1,0 +1,22 @@
+[{"stream_name":"stderr","time":8.644716915,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.644782698,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.644790108,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.644794509,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.420266029,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.420316413,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.420323609,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.420328182,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.938953924,"data":"Ozertuu: 130,975 instructions | /kaggle/input/datasets/ozertuu/santa-2026-verified-programs/best_programs.csv\n"}
+,{"stream_name":"stdout","time":11.939004266,"data":"  Different snapshot from the benchmark (SHA-256 d8f0f879653bc4eaae10718c3de900e3bcc30310e06ae0450fe836e58ae23831)\n"}
+,{"stream_name":"stdout","time":12.440411668,"data":"Torres: 131,015 instructions | /kaggle/input/datasets/sadamtorres/santa-2026-elf-calc/submission_131015.csv\n"}
+,{"stream_name":"stdout","time":12.442399288,"data":"Ozertuu: 1,000 selected\n"}
+,{"stream_name":"stdout","time":12.442443983,"data":"Verified 1,000 puzzles | 130,975 instructions | /kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":15.707253626,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15.70732605,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.887639591,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.887672241,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.824426084,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16.913823804,"data":"[NbConvertApp] Writing 18941 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":20.096397158,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20.748553646,"data":"[NbConvertApp] Writing 320609 bytes to __results__.html\n"}
+]

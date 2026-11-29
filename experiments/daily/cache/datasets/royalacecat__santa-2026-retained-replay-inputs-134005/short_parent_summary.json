@@ -1,0 +1,73 @@
+{
+  "baseline": 134016,
+  "cases": 40,
+  "failures": [],
+  "wall_seconds": 273.7733861999586,
+  "arms": {
+    "anneal_retained": {
+      "score": 134016,
+      "gain": 0,
+      "batch_seconds_sum": 591.6009673998342,
+      "sha256": "1dbf595ac9cc52855d81579169ff02729f7ed410cf45d440bdfb089434f30845",
+      "gains": []
+    },
+    "anneal_diverse": {
+      "score": 134013,
+      "gain": 3,
+      "batch_seconds_sum": 629.1088532999274,
+      "sha256": "8f18a304df2ff0723065731e57c38bc950881aa9a169e906e458f588cd994e7b",
+      "gains": [
+        {
+          "id": "scored_0697",
+          "before": 99,
+          "after": 98
+        },
+        {
+          "id": "scored_0555",
+          "before": 108,
+          "after": 107
+        },
+        {
+          "id": "scored_0378",
+          "before": 86,
+          "after": 85
+        }
+      ]
+    },
+    "incremental_retained": {
+      "score": 134016,
+      "gain": 0,
+      "batch_seconds_sum": 688.0035227999906,
+      "sha256": "1dbf595ac9cc52855d81579169ff02729f7ed410cf45d440bdfb089434f30845",
+      "gains": []
+    },
+    "incremental_diverse": {
+      "score": 134011,
+      "gain": 5,
+      "batch_seconds_sum": 595.3974944998627,
+      "sha256": "9ae43c2aed44e97330038173ce5c54b444e13415355418d2e68c04e3071c220f",
+      "gains": [
+        {
+          "id": "scored_0697",
+          "before": 99,
+          "after": 96
+        },
+        {
+          "id": "scored_0618",
+          "before": 105,
+          "after": 104
+        },
+        {
+          "id": "scored_0467",
+          "before": 95,
+          "after": 94
+        }
+      ]
+    }
+  },
+  "combined": {
+    "score": 134009,
+    "gain": 7,
+    "sha256": "58fcadcfe9d65ae8b37bf291ac50cf484c952247ee5e2d35fa2f6453f6345994"
+  }
+}

@@ -1,0 +1,707 @@
+{
+ "baseline": 126821,
+ "sources": [
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/chaitanyajamble__santa-2026/final_submission.csv",
+   "licence": "dataset chaitanyajamble/santa-2026: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1490379,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/sidhaarthshree__getting-started/submission.csv",
+   "licence": "notebook sidhaarthshree/getting-started: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1490376,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/shauryasingh0003__ideatiopn-1/submission.csv",
+   "licence": "notebook shauryasingh0003/ideatiopn-1: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1490333,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/saqibishtiaq699__santa-elf-calculator-version-2/submission.csv",
+   "licence": "notebook saqibishtiaq699/santa-elf-calculator-version-2: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1456788,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/mzishran__santa-2026-elf-calculator-explained-baseline/submission.csv",
+   "licence": "notebook mzishran/santa-2026-elf-calculator-explained-baseline: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1218514,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/avikdas567__straight-line-program-synthesis-via-w-naf-chains/submission.csv",
+   "licence": "notebook avikdas567/straight-line-program-synthesis-via-w-naf-chains: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 1034796,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/dedquoc__the-elf-calculator-deep-eda-multi-base-program/submission.csv",
+   "licence": "notebook dedquoc/the-elf-calculator-deep-eda-multi-base-program: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 707033,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/chaitanyajamble__santa-2026-the-elf-calculator-2/submission.csv",
+   "licence": "notebook chaitanyajamble/santa-2026-the-elf-calculator-2: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 480680,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/yuki16__santa2026-gapdescent-binaryladder/submission.csv",
+   "licence": "notebook yuki16/santa2026-gapdescent-binaryladder: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 408855,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/priyanshurajpgiit__notebookbb1a17cae0/submission.csv",
+   "licence": "notebook priyanshurajpgiit/notebookbb1a17cae0: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 363733,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/dariushafshar__santa-2026-sample-1-490-379-to-horner-312-293/submission.csv",
+   "licence": "notebook dariushafshar/santa-2026-sample-1-490-379-to-horner-312-293: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 312293,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/taker200__notebook06940c40c0/submission.csv",
+   "licence": "notebook taker200/notebook06940c40c0: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 310490,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/uki706__santa-2026-balanced-base-horner-baseline/submission.csv",
+   "licence": "notebook uki706/santa-2026-balanced-base-horner-baseline: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 301782,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/juna1013__santa-2026/submission.csv",
+   "licence": "notebook juna1013/santa-2026: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 288757,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/yuki16__santa2026-boscoster-gapdescent-portfolio/submission.csv",
+   "licence": "notebook yuki16/santa2026-boscoster-gapdescent-portfolio: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 251730,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/koushikkumardinda__santa-2026-verifier-eda-multi-stage-dag-solver/submission.csv",
+   "licence": "notebook koushikkumardinda/santa-2026-verifier-eda-multi-stage-dag-solver: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 234565,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/malyshevdanil__santa-2026-getting-started-elf-calculator/submission.csv",
+   "licence": "notebook malyshevdanil/santa-2026-getting-started-elf-calculator: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 233213,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/tonylica__elf-calculator-with-register-reuse/submission.csv",
+   "licence": "notebook tonylica/elf-calculator-with-register-reuse: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 191867,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/thisray__santa-2026-two-step-dictionary-submission/submission.csv",
+   "licence": "dataset thisray/santa-2026-two-step-dictionary-submission: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 174827,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/shauryasingh0003__dictionary-beam-search-portfolio/submission.csv",
+   "licence": "notebook shauryasingh0003/dictionary-beam-search-portfolio: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 173808,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/konbu17__santa-2026-elf-calculator-programs/submission.csv",
+   "licence": "dataset konbu17/santa-2026-elf-calculator-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 142940,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/mizeroluckygall__elf-calc-cost-aware-registers-peephole-pass/submission.csv",
+   "licence": "notebook mizeroluckygall/elf-calc-cost-aware-registers-peephole-pass: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 162520,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/sidhaarthshree__santa-2026-own-solver-programs/own_programs.csv",
+   "licence": "dataset sidhaarthshree/santa-2026-own-solver-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 153517,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/nevska__santa-2026-explorer/submission.csv",
+   "licence": "notebook nevska/santa-2026-explorer: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 133157,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/lightningv08__santa-2026-shared-intermediates-cuda-cofactors/submission.csv",
+   "licence": "notebook lightningv08/santa-2026-shared-intermediates-cuda-cofactors: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 141369,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/rishabhbafnaiiitd__santa-2026-optimal-programs/best_programs.csv",
+   "licence": "dataset rishabhbafnaiiitd/santa-2026-optimal-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127213,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/rishabhbafnaiiitd__combinatorial-arithmetic-synthesis-made-easy/submission.csv",
+   "licence": "notebook rishabhbafnaiiitd/combinatorial-arithmetic-synthesis-made-easy: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 141204,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/muchat007__santa-2026-verified-portfolio-138914/submission.csv",
+   "licence": "notebook muchat007/santa-2026-verified-portfolio-138914: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 138914,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/muchat007__santa-2026-verified-portfolio-138875/submission.csv",
+   "licence": "notebook muchat007/santa-2026-verified-portfolio-138875: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 138875,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/tamerlanomralinov__santa2026-merged-best-138870/submission.csv",
+   "licence": "notebook tamerlanomralinov/santa2026-merged-best-138870: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 138870,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/mobeenfatimah__santa-2026-arithmetic-graph-rewrites/submission.csv",
+   "licence": "notebook mobeenfatimah/santa-2026-arithmetic-graph-rewrites: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 138485,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/kozykappa__santa-lb-138358/submission.csv",
+   "licence": "notebook kozykappa/santa-lb-138358: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 137830,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/asteriospanoras__santa-2026-elf-programs-and-experiments/best_programs.csv",
+   "licence": "dataset asteriospanoras/santa-2026-elf-programs-and-experiments: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126722,
+   "wins": 67,
+   "saved": 99
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/asteriospanoras__santa-2026-elf-programs-and-experiments/public_day_ago.csv",
+   "licence": "dataset asteriospanoras/santa-2026-elf-programs-and-experiments: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 127169,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/hidsaito__santa2026-a005/submission.csv",
+   "licence": "notebook hidsaito/santa2026-a005: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 138290,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/royalacecat__elf-calculator-residual-cut-search/submission.csv",
+   "licence": "notebook royalacecat/elf-calculator-residual-cut-search: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 137719,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/atakanaldemir__santa-2026-joint-recipes-for-large-puzzles/submission.csv",
+   "licence": "notebook atakanaldemir/santa-2026-joint-recipes-for-large-puzzles: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 135492,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/delta_vs_checkpoint_138441.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 969,
+   "invalid_rows": 0,
+   "puzzles": 969,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/patch_vs_public_138485.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 28,
+   "invalid_rows": 0,
+   "puzzles": 28,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/patch_vs_public_138645.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 14,
+   "invalid_rows": 0,
+   "puzzles": 14,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/submission_126871.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126871,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/submission_126883.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126883,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/submission_126884.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126884,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/kindasomethin__santa-2026-exact-portfolio-checkpoints/submission_128173.csv",
+   "licence": "dataset kindasomethin/santa-2026-exact-portfolio-checkpoints: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 128173,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/nursrijan__santa-2026-frontier-milp-cost-alloc-v2/submission.csv",
+   "licence": "notebook nursrijan/santa-2026-frontier-milp-cost-alloc-v2: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 135885,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/b05204047elias__elf-calculator-verified-best-programs/submission.csv",
+   "licence": "dataset b05204047elias/elf-calculator-verified-best-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126820,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/nilanjansaha123__best-of-public-elf-optimizer/submission.csv",
+   "licence": "notebook nilanjansaha123/best-of-public-elf-optimizer: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 135808,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/royalacecat__santa-2026-graph-search-inputs-134618/baseline_134630.csv",
+   "licence": "dataset royalacecat/santa-2026-graph-search-inputs-134618: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 134630,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/royalacecat__santa-2026-graph-search-inputs-134618/ozer_snapshot_134634.csv",
+   "licence": "dataset royalacecat/santa-2026-graph-search-inputs-134618: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 134634,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/royalacecat__santa-2026-graph-search-inputs-134618/reference_134618.csv",
+   "licence": "dataset royalacecat/santa-2026-graph-search-inputs-134618: other",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 134618,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/royalacecat__santa-2026-graph-search-inputs-134618/search_archives.csv",
+   "licence": "dataset royalacecat/santa-2026-graph-search-inputs-134618: other",
+   "rows": 71,
+   "invalid_rows": 0,
+   "puzzles": 32,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/bikrambasnet1__santa-2026-arithmetic-graph-rewrites/submission.csv",
+   "licence": "notebook bikrambasnet1/santa-2026-arithmetic-graph-rewrites: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 134119,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/romanrozen__santa-2026-icefire-strong-start/submission.csv",
+   "licence": "notebook romanrozen/santa-2026-icefire-strong-start: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 133998,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/hanifnoerrofiq__santa-2026-elf-calculator-peephole-programs/submission.csv",
+   "licence": "dataset hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126898,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/kernels/wangjakie__santa-2026-gpu-recipe-fusion-and-dag-search/submission.csv",
+   "licence": "notebook wangjakie/santa-2026-gpu-recipe-fusion-and-dag-search: kaggle notebook default (Apache-2.0 unless stated)",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 133811,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_20nov.csv",
+   "licence": "dataset goodpjw2008/santa-2026-dag-lns-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 135916,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_22nov.csv",
+   "licence": "dataset goodpjw2008/santa-2026-dag-lns-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 132236,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/goodpjw2008__santa-2026-dag-lns-programs/public_frontier.csv",
+   "licence": "dataset goodpjw2008/santa-2026-dag-lns-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126723,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv",
+   "licence": "dataset alexchilton/santa-2026-rudolph-programs: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126724,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/hillsidecollective__hillside-santa-2026-frontier/submission.csv",
+   "licence": "dataset hillsidecollective/hillside-santa-2026-frontier: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126725,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/vibekaggler__santa-2026-v216-frontier-126756/v21_126756.csv",
+   "licence": "dataset vibekaggler/santa-2026-v216-frontier-126756: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126756,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/asteriospanoras__santa-2026-elf-programs-and-experiments/puzzle_versions.csv",
+   "licence": "dataset asteriospanoras/santa-2026-elf-programs-and-experiments: apache-2.0",
+   "rows": 105,
+   "invalid_rows": 0,
+   "puzzles": 8,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/evgendvorkin__santa-2026-arithmetic-program-atlas/submission (41).csv",
+   "licence": "dataset evgendvorkin/santa-2026-arithmetic-program-atlas: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126839,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/evgendvorkin__santa-2026-arithmetic-program-atlas/submission (43).csv",
+   "licence": "dataset evgendvorkin/santa-2026-arithmetic-program-atlas: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126811,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/georgymamarin__santa-2026-two-program-lineages/bank.csv",
+   "licence": "dataset georgymamarin/santa-2026-two-program-lineages: apache-2.0",
+   "rows": 2366,
+   "invalid_rows": 0,
+   "puzzles": 940,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/georgymamarin__santa-2026-two-program-lineages/best_programs.csv",
+   "licence": "dataset georgymamarin/santa-2026-two-program-lineages: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126814,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/viktorbarbarich__santa-2026-best-programs-explained/best_programs.csv",
+   "licence": "dataset viktorbarbarich/santa-2026-best-programs-explained: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126815,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/pablodiegoo__santa-2026-puzzle-structure-atlas/verified_programs_seed.csv",
+   "licence": "dataset pablodiegoo/santa-2026-puzzle-structure-atlas: CC0-1.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 131946,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/royalacecat__santa-2026-local-search-patches-126887/row_deltas.csv",
+   "licence": "dataset royalacecat/santa-2026-local-search-patches-126887: apache-2.0",
+   "rows": 5,
+   "invalid_rows": 0,
+   "puzzles": 5,
+   "total_if_complete": null,
+   "wins": 0,
+   "saved": 0
+  },
+  {
+   "path": "/home/zha76451/Projects/santa-main/experiments/daily/cache/datasets/b05204047elias__santa-2026-basin-lineage-programs/submission.csv",
+   "licence": "dataset b05204047elias/santa-2026-basin-lineage-programs: apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126944,
+   "wins": 0,
+   "saved": 0
+  }
+ ],
+ "merged": 126722,
+ "saved_vs_baseline": 99
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vigneshsankar1962/santa-2026-128k-sota-frontier-synthesis-portfolio",
+  "id_no": 146356023,
+  "title": "Santa 2026 128k SOTA Frontier Synthesis Portfolio",
+  "code_file": "santa-2026-128k-sota-frontier-synthesis-portfolio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "evgendvorkin/santa-2026-arithmetic-program-atlas",
+    "goodpjw2008/santa-2026-dag-lns-programs",
+    "omprakashpy/santa-2026-elf-calculator-127841",
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "hillsidecollective/santa-2026-elf-r27-frontier",
+    "ishankarnick/santa-2026-frontier-programs",
+    "sefacicek46/santa-2026-hyperwalk-programs-127988",
+    "alexchilton/santa-2026-rudolph-programs",
+    "viktorbarbarich/santa-2026-value-graph-lns-programs",
+    "ozertuu/santa-2026-verified-programs",
+    "aadigupta7686/santa-2026-verified-programs-127360",
+    "b05204047elias/santa-2026-basin-lineage-programs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

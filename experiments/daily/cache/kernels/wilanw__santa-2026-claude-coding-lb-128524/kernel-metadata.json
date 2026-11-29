@@ -1,0 +1,21 @@
+{
+  "id": "wilanw/santa-2026-claude-coding-lb-128524",
+  "id_no": 146866828,
+  "title": "Santa 2026: Claude Coding | LB: 128524",
+  "code_file": "santa-2026-claude-coding-lb-128524.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

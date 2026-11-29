@@ -1,0 +1,1 @@
+{"id": "scored_0764", "start": 185, "best_trace": 185, "traces": 135, "lens": {"185": 12, "186": 34, "187": 43, "188": 37, "189": 9}, "pool_values": 253, "pool_recipes": 326, "gen_s": 4018, "steps": 221, "new": 134, "better": 0, "union": {"status": "OPTIMAL", "obj": 185, "reason": null, "cands": 253, "recipes": 326}, "union_len": 185}

@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":10.500793945,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.500990959,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.501000476,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.501005257,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.424741226,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.424810166,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.424817721,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.424822226,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.922828487,"data":"loaded 1000 puzzles\n"}
+,{"stream_name":"stderr","time":13.379940836,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":13.380853652,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":13.380901663,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":13.380911034,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":13.380917043,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":13.380922908,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":13.380928689,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":13.380934443,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":13.380939848,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":13.38094488,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":13.380949865,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":13.380954891,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":13.380959879,"data":"  File \"/tmp/ipykernel_16/3443016494.py\", line 358\n"}
+,{"stream_name":"stderr","time":13.380978231,"data":"    f\" {limit} {nregs}\n"}
+,{"stream_name":"stderr","time":13.380983994,"data":"    ^\n"}
+,{"stream_name":"stderr","time":13.380989779,"data":"SyntaxError: unterminated f-string literal (detected at line 358)\n"}
+,{"stream_name":"stderr","time":13.380994864,"data":"\n"}
+,{"stream_name":"stderr","time":13.381000301,"data":"\n"}
+,{"stream_name":"stderr","time":16.387612308,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16.387678921,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16.580466027,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16.580571647,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":17.606072083,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":17.706328745,"data":"[NbConvertApp] Writing 37340 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":21.567385126,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.35806391,"data":"[NbConvertApp] Writing 372190 bytes to __results__.html\n"}
+]

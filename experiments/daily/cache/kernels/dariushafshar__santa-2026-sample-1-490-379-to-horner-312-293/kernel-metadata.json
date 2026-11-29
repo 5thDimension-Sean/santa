@@ -1,0 +1,21 @@
+{
+  "id": "dariushafshar/santa-2026-sample-1-490-379-to-horner-312-293",
+  "id_no": 146049697,
+  "title": "Santa 2026: Sample 1,490,379 to Horner 312,293",
+  "code_file": "santa-2026-sample-1-490-379-to-horner-312-293.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

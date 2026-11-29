@@ -1,0 +1,5 @@
+team_id,team_name,total_duration_formatted,total_days,total_hours,total_seconds,pct_elapsed_time,pct_total_window,reign_count,best_score_at_rank1,first_became_rank1,last_observed_rank1,is_current_leader,status,rudolph_standing_rank
+17395013,Amin Eb,2d 15h 22m,2.6409,63.38,228178,24.01,3.67,2,123805,2026-11-25 17:58:03 UTC,2026-11-28 09:41:59 UTC,False,Challenger,1
+17409261,ghostmaxxx,1d 19h 41m,1.8207,43.7,157305,16.55,2.53,4,123648,2026-11-24 11:07:34 UTC,2026-11-29 00:00:42 UTC,True,👑 Current #1,2
+17386183,ryan,0d 11h 22m,0.4738,11.37,40937,4.31,0.66,1,125498,2026-11-23 23:45:17 UTC,2026-11-24 11:07:34 UTC,False,Challenger,3
+17386277,wata,0d 01h 48m,0.0753,1.81,6505,0.68,0.1,1,124905,2026-11-25 13:59:40 UTC,2026-11-25 15:48:05 UTC,False,Challenger,4

@@ -1,0 +1,26 @@
+[{"stream_name":"stderr","time":9.104752626,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.104839474,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.104845647,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.104848948,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.937453828,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.937491738,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.93749833,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.93750342,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.941244113,"data":"(1000, 5) (200, 8) (1000, 2)\n"}
+,{"stream_name":"stdout","time":13.183681763,"data":"toy: (True, 'ok')\n"}
+,{"stream_name":"stdout","time":16.155259775,"data":"sample total instructions: 1490379 | invalid: 0\n"}
+,{"stream_name":"stdout","time":128.00206394,"data":"solved 200/200 in 111.6s, errors=0\n"}
+,{"stream_name":"stdout","time":128.003854212,"data":"practice total: 50555 lower bound total: 5288\n"}
+,{"stream_name":"stdout","time":648.476449057,"data":"solved 1000/1000 in 520.5s, errors=0\n"}
+,{"stream_name":"stdout","time":650.933839417,"data":"re-validation: total = 251730 | failures = 0\n"}
+,{"stream_name":"stdout","time":650.933915529,"data":"rows=1000, max cell bytes=10262 (limit 131072)\n"}
+,{"stream_name":"stdout","time":650.933933655,"data":"SCORE (lower is better): 251730  vs sample 1490379  (16.9%)\n"}
+,{"stream_name":"stderr","time":654.8949705,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":654.895023472,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":655.135187388,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":655.135230691,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":656.183511399,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":656.295121503,"data":"[NbConvertApp] Writing 40506 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":659.951982888,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":660.786974956,"data":"[NbConvertApp] Writing 386566 bytes to __results__.html\n"}
+]

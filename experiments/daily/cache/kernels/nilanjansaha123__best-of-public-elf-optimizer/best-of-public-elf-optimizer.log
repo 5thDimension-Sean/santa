@@ -1,0 +1,44 @@
+[{"stream_name":"stderr","time":9.277447201,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.27751944,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.277526569,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.277530999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.083741862,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.083801276,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.083816076,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.08381935,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.708826471,"data":"Loaded 1000 puzzles from /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":15.708898386,"data":"Candidate files found:\n"}
+,{"stream_name":"stdout","time":15.708904975,"data":"  - /kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":15.708910161,"data":"  - /kaggle/input/datasets/b05204047elias/elf-calculator-verified-best-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708913953,"data":"  - /kaggle/input/datasets/konbu17/santa-2026-elf-calculator-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708917938,"data":"  - /kaggle/input/notebooks/alexchilton/rudolph-the-red-nosed-register-allocator/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708921755,"data":"  - /kaggle/input/notebooks/hanifnoerrofiq/santa-2026-elf-calculator-verified-portfolio/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708925651,"data":"  - /kaggle/input/notebooks/kindasomethin/santa-2026-exact-portfolio-frontier-135867/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708930314,"data":"  - /kaggle/input/notebooks/ozertuu/santa-2026-starter-notebook/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708934164,"data":"  - /kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/submission.csv\n"}
+,{"stream_name":"stdout","time":15.708938033999999,"data":"  - /kaggle/input/notebooks/royalacecat/santa-2026-public-frontier-score-135-817/submission.csv\n"}
+,{"stream_name":"stdout","time":15.951212647,"data":"Building baseline portfolio from candidates...\n"}
+,{"stream_name":"stdout","time":18.361078527,"data":"  1000 valid programs loaded from /kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":18.727884362,"data":"  1000 valid programs loaded from /kaggle/input/datasets/b05204047elias/elf-calculator-verified-best-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":19.030345951,"data":"  1000 valid programs loaded from /kaggle/input/datasets/konbu17/santa-2026-elf-calculator-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":19.346722191,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/alexchilton/rudolph-the-red-nosed-register-allocator/submission.csv\n"}
+,{"stream_name":"stdout","time":19.641611047,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/hanifnoerrofiq/santa-2026-elf-calculator-verified-portfolio/submission.csv\n"}
+,{"stream_name":"stdout","time":19.974239935,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/kindasomethin/santa-2026-exact-portfolio-frontier-135867/submission.csv\n"}
+,{"stream_name":"stdout","time":20.32413631,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/ozertuu/santa-2026-starter-notebook/submission.csv\n"}
+,{"stream_name":"stdout","time":20.636970572,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/submission.csv\n"}
+,{"stream_name":"stdout","time":20.754864696,"data":"  1000 valid programs loaded from /kaggle/input/notebooks/royalacecat/santa-2026-public-frontier-score-135-817/submission.csv\n"}
+,{"stream_name":"stdout","time":20.754906737,"data":"\n"}
+,{"stream_name":"stdout","time":20.75491249,"data":"Baseline Portfolio built: 1000 puzzles, 135,808 total instructions.\n"}
+,{"stream_name":"stdout","time":27.509259095,"data":"Executing Optimization Pipeline (Graph Passes -\u003e MILP -\u003e Suffix Repairs)...\n"}
+,{"stream_name":"stdout","time":425.500955798,"data":"Pipeline complete! Optimizations knocked instruction count down to: 135,808\n"}
+,{"stream_name":"stdout","time":425.887072431,"data":"1,000 programs successfully verified. Final instructions: 135,808.\n"}
+,{"stream_name":"stdout","time":425.887107617,"data":"Output saved to /kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":429.442942006,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":429.442980674,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":429.663355142,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":429.663386701,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":430.683703836,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":430.784332939,"data":"[NbConvertApp] Writing 63679 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":434.043799552,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":434.847007007,"data":"[NbConvertApp] Writing 461311 bytes to __results__.html\n"}
+]

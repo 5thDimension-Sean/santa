@@ -1,0 +1,55 @@
+[{"stream_name":"stderr","time":8.343050784,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.343184753,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.343193535,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.343197998,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.062469187,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.062520181,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.062526145,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.062530155,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.288036654999999,"data":"Verifier check -\u003e valid=True, steps=4, msg=OK\n"}
+,{"stream_name":"stdout","time":11.387145618,"data":"=== Dataset Overview ===\n"}
+,{"stream_name":"stdout","time":11.387187973,"data":"Practice puzzles: 200 | Scored puzzles: 1000\n"}
+,{"stream_name":"stdout","time":11.387193998,"data":"Scored n_starts range: 1 to 8\n"}
+,{"stream_name":"stdout","time":11.387197795,"data":"Scored n_targets range: 1 to 32\n"}
+,{"stream_name":"stdout","time":11.387201493,"data":"Scored log10(max_target) median: 14.00 (max 18.00)\n"}
+,{"stream_name":"stdout","time":11.387205731,"data":"Minimum headroom (value_limit / max_target) in scored set: 1.000000\n"}
+,{"stream_name":"stdout","time":11.38720961,"data":"\n"}
+,{"stream_name":"stdout","time":11.38721282,"data":"=== Practice Set Breakdown by Family \u0026 Design Tier ===\n"}
+,{"stream_name":"stdout","time":11.387216565,"data":"                            count  avg_targets  avg_lb  median_log10_max\n"}
+,{"stream_name":"stdout","time":11.387220361,"data":"family         design_tier                                              \n"}
+,{"stream_name":"stdout","time":11.387223878,"data":"independent    hard            42        30.33   30.33             14.99\n"}
+,{"stream_name":"stdout","time":11.38722716,"data":"               medium           3        11.00   11.00              8.97\n"}
+,{"stream_name":"stdout","time":11.387230783,"data":"mixed          hard            44        29.89   29.89             15.45\n"}
+,{"stream_name":"stdout","time":11.387234406,"data":"               medium           4        10.25   10.25              7.06\n"}
+,{"stream_name":"stdout","time":11.387238173,"data":"multiplicative hard            38        29.95   29.95             11.75\n"}
+,{"stream_name":"stdout","time":11.387242069,"data":"               medium           2        11.50   11.50              5.28\n"}
+,{"stream_name":"stdout","time":11.387246079,"data":"shared         hard            46        29.96   29.96             15.50\n"}
+,{"stream_name":"stdout","time":11.387257162,"data":"               medium           5        10.00   10.00              7.36\n"}
+,{"stream_name":"stdout","time":11.387261105,"data":"tiny           easy            16         2.62    2.25              0.95\n"}
+,{"stream_name":"stdout","time":11.432832377,"data":"Cell 2A loaded cleanly!\n"}
+,{"stream_name":"stdout","time":11.470615153,"data":"Cell 2C-1 loaded cleanly!\n"}
+,{"stream_name":"stdout","time":11.516602449,"data":"Solver class loaded cleanly!\n"}
+,{"stream_name":"stdout","time":11.553064183,"data":"Cell 2C-2 V3 Solver loaded cleanly!\n"}
+,{"stream_name":"stdout","time":11.597987124,"data":"Cell 2B V2 Solver loaded cleanly!\n"}
+,{"stream_name":"stdout","time":13.28799812,"data":"=== Practice Set (200 puzzles) solved in 0.46s ===\n"}
+,{"stream_name":"stdout","time":13.288034342,"data":"Total Steps: 155,313 | Lower Bound: 5,288 | Ratio: 29.37x\n"}
+,{"stream_name":"stdout","time":13.288039899,"data":"\n"}
+,{"stream_name":"stdout","time":13.288043801,"data":"  independent     (n=45): 63,374 steps vs LB 1,307 (48.49x)\n"}
+,{"stream_name":"stdout","time":13.28804785,"data":"  mixed           (n=48): 47,318 steps vs LB 1,356 (34.90x)\n"}
+,{"stream_name":"stdout","time":13.28805176,"data":"  multiplicative  (n=40): 14,226 steps vs LB 1,161 (12.25x)\n"}
+,{"stream_name":"stdout","time":13.288055657,"data":"  shared          (n=51): 30,312 steps vs LB 1,428 (21.23x)\n"}
+,{"stream_name":"stdout","time":13.288059577,"data":"  tiny            (n=16):     83 steps vs LB    36 (2.31x)\n"}
+,{"stream_name":"stdout","time":17.19920316,"data":"\n"}
+,{"stream_name":"stdout","time":17.199251807,"data":"=== Scored Set (1,000 puzzles) written to /kaggle/working/submission.csv in 4.11s ===\n"}
+,{"stream_name":"stdout","time":17.199258729,"data":"Total V2 Submission Score: 707,033 (Sample fallback used on 0 puzzles)\n"}
+,{"stream_name":"stderr","time":20.51132608,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.511377295,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.686468694,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.686504278,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.603677384,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21.706391087,"data":"[NbConvertApp] Writing 183642 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":24.930850088,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25.816078024,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":25.816128228,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":25.816458519,"data":"[NbConvertApp] Writing 522602 bytes to __results__.html\n"}
+]

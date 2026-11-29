@@ -1,0 +1,27 @@
+{
+  "id": "avikdas567/straight-line-program-synthesis-via-w-naf-chains",
+  "id_no": 145710345,
+  "title": "Straight-Line Program Synthesis via w-NAF Chains",
+  "code_file": "straight-line-program-synthesis-via-w-naf-chains.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "optimization",
+    "mathematics",
+    "computer science",
+    "research",
+    "holidays and cultural events"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4"
+}

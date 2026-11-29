@@ -1,0 +1,28 @@
+[{"stream_name":"stderr","time":7.909238582,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.909282822,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.9092866619999995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.909288922,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.524756467,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.524788577,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.524791977,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.524794156,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.713430324,"data":"データの場所: /kaggle/input/competitions/santa-2026\n"}
+,{"stream_name":"stdout","time":9.713463994,"data":"パズル数: 1000\n"}
+,{"stream_name":"stdout","time":93.624798631,"data":"解いた数: 1000  経過: 83.9 秒  CPU 数: 4\n"}
+,{"stream_name":"stdout","time":95.488919671,"data":"このノートブックの命令数の合計: 301,782\n"}
+,{"stream_name":"stdout","time":95.488946091,"data":"基準プログラムに差し替えた問:   0\n"}
+,{"stream_name":"stdout","time":95.488952101,"data":"提出の命令数の合計(スコア):   301,782\n"}
+,{"stream_name":"stdout","time":95.488957021,"data":"sample_submission.csv の合計:   1,490,379\n"}
+,{"stream_name":"stdout","time":95.488961741,"data":"下界(開始値に無い target の数): 26,898\n"}
+,{"stream_name":"stdout","time":95.488966371,"data":"submission.csv を書き出した\n"}
+,{"stream_name":"stderr","time":98.747374688,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":98.747413638,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":98.916162685,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":98.916197575,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":99.691403575,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":99.75749702,"data":"[NbConvertApp] Writing 82929 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":102.272687183,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":102.80304435,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":102.80311338,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":102.80329008,"data":"[NbConvertApp] Writing 378033 bytes to __results__.html\n"}
+]

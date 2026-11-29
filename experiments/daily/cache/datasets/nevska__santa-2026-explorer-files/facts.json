@@ -1,0 +1,154 @@
+{
+ "as_of": "2026-11-20",
+ "n_scored": 1000,
+ "n_practice": 200,
+ "classifier_validation": {
+  "lower_bound_match_rate": 1.0,
+  "design_tier_accuracy": 1.0,
+  "independent_rule": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0,
+   "tn": 155
+  },
+  "independent_precision": 1.0,
+  "independent_recall": 1.0,
+  "family_overall_accuracy": 0.68,
+  "family_label_counts": {
+   "multiplicative": 40,
+   "mixed": 48,
+   "shared": 51,
+   "independent": 45,
+   "tiny": 16
+  }
+ },
+ "family_profiles": {
+  "multiplicative": {
+   "n": 40,
+   "nt_med": 30,
+   "max_start_med": 27,
+   "smooth_med": 0.034,
+   "shared_med": 0.526,
+   "limit_log_med": 11.72
+  },
+  "mixed": {
+   "n": 48,
+   "nt_med": 29,
+   "max_start_med": 28,
+   "smooth_med": 0.0,
+   "shared_med": 0.495,
+   "limit_log_med": 15.6
+  },
+  "shared": {
+   "n": 51,
+   "nt_med": 29,
+   "max_start_med": 28,
+   "smooth_med": 0.0,
+   "shared_med": 0.578,
+   "limit_log_med": 15.42
+  },
+  "independent": {
+   "n": 45,
+   "nt_med": 30,
+   "max_start_med": 1429,
+   "smooth_med": 0.0,
+   "shared_med": 0.388,
+   "limit_log_med": 15.42
+  },
+  "tiny": {
+   "n": 16,
+   "nt_med": 3,
+   "max_start_med": 7,
+   "smooth_med": 1.0,
+   "shared_med": 0,
+   "limit_log_med": 1.08
+  }
+ },
+ "family_confusion": {
+  "independent->independent": 45,
+  "mixed->mixed": 20,
+  "mixed->multiplicative": 13,
+  "mixed->shared": 15,
+  "multiplicative->mixed": 3,
+  "multiplicative->multiplicative": 32,
+  "multiplicative->shared": 5,
+  "shared->mixed": 15,
+  "shared->multiplicative": 13,
+  "shared->shared": 23,
+  "tiny->tiny": 16
+ },
+ "scored_family_dist": {
+  "independent": 242,
+  "mixed": 240,
+  "shared": 195,
+  "multiplicative": 307,
+  "tiny": 16
+ },
+ "scored_tier_dist": {
+  "hard": 850,
+  "medium": 134,
+  "easy": 16
+ },
+ "target_count": {
+  "min": 1,
+  "max": 32,
+  "pct_ge20": 0.85,
+  "median": 30
+ },
+ "value_limit_log10_hist": {
+  "0": 4,
+  "1": 12,
+  "3": 1,
+  "4": 4,
+  "5": 10,
+  "6": 33,
+  "7": 37,
+  "8": 26,
+  "9": 41,
+  "10": 27,
+  "11": 40,
+  "12": 168,
+  "13": 63,
+  "14": 79,
+  "15": 159,
+  "16": 71,
+  "17": 165,
+  "18": 60
+ },
+ "lower_bound": {
+  "min": 1,
+  "max": 32,
+  "mean": 26.9
+ },
+ "register_pressure_sample_submission": {
+  "checked": 1000,
+  "bad_ops": 0,
+  "peak_live_min": 3,
+  "peak_live_median": 5,
+  "peak_live_p90": 7,
+  "peak_live_max": 10,
+  "pct_peak_ge_40": 0.0,
+  "pct_peak_eq_48": 0.0
+ },
+ "coverage_demo": {
+  "start": [
+   2,
+   9
+  ],
+  "limit": 100,
+  "targets": [
+   7,
+   11,
+   99
+  ],
+  "steps": [
+   "R0 + R1 -> R2 = 11",
+   "R1 * R1 -> R3 = 81",
+   "R1 * R2 -> R4 = 99",
+   "R1 - R0 -> R5 = 7",
+   "R0 + R1 -> R6 = 11"
+  ],
+  "all_covered": true,
+  "note": "11 appears at step 1 (before 99 and 7) and again at step 5; step 2 (81) is never read; coverage is set-based, order-independent"
+ }
+}

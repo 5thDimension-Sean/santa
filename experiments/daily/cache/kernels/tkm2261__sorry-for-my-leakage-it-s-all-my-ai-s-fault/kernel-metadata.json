@@ -1,0 +1,23 @@
+{
+  "id": "tkm2261/sorry-for-my-leakage-it-s-all-my-ai-s-fault",
+  "id_no": 146805698,
+  "title": "Sorry for my leakage!!! It\u2019s all my AI\u2019s fault!",
+  "code_file": "sorry-for-my-leakage-it-s-all-my-ai-s-fault.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "ishankarnick/santa-2026-frontier-programs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

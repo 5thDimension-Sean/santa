@@ -1,0 +1,66 @@
+{
+  "baseline_score": 132890,
+  "baseline_sha256": "f71381a86a191885c13aad16219b02dc4661e79e9796ba0c6d13c783af95e92f",
+  "public_score": 132715,
+  "public_sha256": "c400b20255a9e2fed223bb3da4e8b3e1f40526d6f49bd6c147dcc79fe81d41b5",
+  "extra_score": 132714,
+  "extra_sha256": "a5e3c420a3ff5a0314b3c04853080ffa505f87650cd1dc41cbd4f2bc3b85c265",
+  "merge_score": 132890,
+  "merge_sha256": "ecb5b5066b5484ed2185748d1140fd675ff823333d9baac71c6cfc570cd2c485",
+  "expected_union_score": 132713,
+  "expected_output_score": 132712,
+  "source_files_sha256": {
+    "common.inc": "2b876924774e19a9ba1ba1ed52351eb5485895be6759e3720b0d5091a50a61d6",
+    "main.inc": "7e514496bf56d073908cf137ebc9a6290826a422486316ef8f66577915625b52",
+    "compact.inc": "4132404aca1128d1e6c47eac6977a7a1577932a4438697eebc9e162ada5f3238",
+    "cross.inc": "7a742c6c5faca1727c57ec092b80d6eb7bb616d2c1ab2bc747cfc0789ea246bb",
+    "neutral.inc": "37f0eb32fa83f0b7d3d0a5262fa96253e824a7467c125c3e219c66a8187d4027",
+    "recipe_lookup.inc": "6eab4d783e02989a2b6027bdfeeea0c1f55a2000d0b75fe3eee376fe20a323a3",
+    "fast_perturb.inc": "5a2154f2e18db8888dd1de10684fb409015b01627b5f7817fbe4856a1a050cb2",
+    "cache_lookup.inc": "37a48bf4043e7c408f7e24c6a0a4917e9acde6cd133c881aa63339d641b3b591",
+    "cache_perturb.inc": "8cb736e327b7cbfc6c94607a30aac11f17b54ff653c77d33d0ba207def02c392",
+    "anneal.cpp": "0e4ec5db401e7b0642c93d3499634e8790dd78efa02f6ab689cf8be23e6befbb",
+    "anneal_seeded.cpp": "a99a1cc464ff34b87afb6e4ac0d3fbf239dbbf1a07dd610533862bfb82989e8b",
+    "incremental.cpp": "7a0d5327d0883e04c80c42761d7ec53e6cc3fbc45b36e0700bf5b1900dc09e8f",
+    "incremental_seeded.cpp": "6b1f50e8576796f99b823664055bfc2c4f3f86f905c2e22d9eb615dc7fab0c83",
+    "compact_rotate.cpp": "d2507768fa70f83f9f3bdb69218ef8e4bcec91ca100e1319956c91b94012c4cb",
+    "compact_rotate_seeded.cpp": "57fbb1f663d64815d31cdc35645b8e12cd9599aef485a2ae7170ab83cc78a410",
+    "anneal_retained.cpp": "52d3f8ef11217fe62c7197ef6b320df272736a96f55e7fb4d605ecef790a877a",
+    "incremental_retained.cpp": "d6b33ccdc59373941f82242ff5eb1cba6de2db976b918645cd340c15516af5f4",
+    "anneal_retained_oldest5.cpp": "ec70bb63c02c38d6155d146b58bc9851145425960223edd24927bd9af3cde1e9",
+    "incremental_retained_oldest5.cpp": "e83fee8db664f86b4abdd9ef58c51d10bc90fd52e95165767bf0804f8d20104f",
+    "anneal_diverse.cpp": "b60c8feead2a2754888ca0b6f58f271c00e9f7a0fc2192534f7f0720a83e479d",
+    "incremental_diverse.cpp": "13876df874176ae9434ea4f9f0ad7a0e2b06bdc3d1874df8dc49bcda8716952f",
+    "anneal_diverse16.cpp": "2c5523bc9762304051b39b0c15471ee4d87d15be45d0057dcfaa6b1f454aa71b",
+    "incremental_diverse16.cpp": "a34e0d0ee6ea90efb6d2ca360bd70cb0f336a92022b2d5c64166b9528b0a3369",
+    "anneal_diverse_deep.cpp": "4b2b8cd9d0e7c9658d42fc5184abc300894ac72f0c3f127e206fb1612b9be1aa",
+    "incremental_diverse_deep.cpp": "7ff8a67757bc123cd9809fb1c6da695c56622e31d143a97413edefa4f6bea591",
+    "cross_more.inc": "558b67a43402c72cabc2e30b11f797489c32cfdad19b02e658ffee54137fe1b1",
+    "anneal_crossover14.cpp": "056585fb1980f1869544c7ad796406afb200c4240ebe82fa1e25d927bcec99c8",
+    "incremental_crossover14.cpp": "323a058e6dfbceea8a322f26eb1df53d03605fab749dacac2c70876a6f7e5a58"
+  },
+  "batches": [
+    {
+      "name": "confirm_132890_0516_1520",
+      "original_cases": 1,
+      "seed": 499531,
+      "rounds": 2400,
+      "jobs": [
+        {
+          "strategy": "incremental_diverse",
+          "ids": [
+            "scored_0516"
+          ]
+        }
+      ],
+      "manifest_sha256": "1feaf9b310d224bd492523c17c43ed4ae34f0c457901cb188c18b8ff1d1389f2"
+    }
+  ],
+  "upstream": {
+    "wang": "https://www.kaggle.com/code/wangjakie/santa-2026-arithmetic-recipe-pool-and-milp",
+    "goodpjw": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+    "asterios": "https://www.kaggle.com/code/asteriospanoras/santa-2026-best-public-score-a-gift-per-run",
+    "previous_public_v101": "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-132-890?scriptVersionId=372084752",
+    "pardheev": "https://www.kaggle.com/datasets/pardheev/santa-2026-elf-calculator-132997"
+  }
+}

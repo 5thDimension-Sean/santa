@@ -1,0 +1,7036 @@
+{
+  "strategy": "portfolio",
+  "puzzle_count": 1000,
+  "sample_instruction_total": 1490379,
+  "trimmed_sample_instruction_total": 1490379,
+  "selected_instruction_total": 480680,
+  "instructions_saved_vs_sample": 1009699,
+  "puzzles_improved_vs_raw_sample": 969,
+  "puzzles_with_sample_tail_trimmed": 0,
+  "radix_bases_used": {
+    "3": 1,
+    "5": 2,
+    "8": 20,
+    "10": 15,
+    "11": 2,
+    "12": 19,
+    "13": 5,
+    "14": 23,
+    "15": 170,
+    "16": 245,
+    "17": 132,
+    "18": 168,
+    "19": 112,
+    "28": 1,
+    "29": 2,
+    "30": 6,
+    "31": 6,
+    "32": 16,
+    "33": 15,
+    "34": 4,
+    "35": 3,
+    "37": 2
+  },
+  "puzzles": [
+    {
+      "id": "scored_0001",
+      "sample_instructions": 2341,
+      "trimmed_sample_instructions": 2341,
+      "selected_instructions": 759,
+      "base": 15
+    },
+    {
+      "id": "scored_0002",
+      "sample_instructions": 2456,
+      "trimmed_sample_instructions": 2456,
+      "selected_instructions": 738,
+      "base": 19
+    },
+    {
+      "id": "scored_0003",
+      "sample_instructions": 2191,
+      "trimmed_sample_instructions": 2191,
+      "selected_instructions": 643,
+      "base": 19
+    },
+    {
+      "id": "scored_0004",
+      "sample_instructions": 2144,
+      "trimmed_sample_instructions": 2144,
+      "selected_instructions": 637,
+      "base": 18
+    },
+    {
+      "id": "scored_0005",
+      "sample_instructions": 470,
+      "trimmed_sample_instructions": 470,
+      "selected_instructions": 130,
+      "base": 31
+    },
+    {
+      "id": "scored_0006",
+      "sample_instructions": 1991,
+      "trimmed_sample_instructions": 1991,
+      "selected_instructions": 624,
+      "base": 15
+    },
+    {
+      "id": "scored_0007",
+      "sample_instructions": 2105,
+      "trimmed_sample_instructions": 2105,
+      "selected_instructions": 662,
+      "base": 16
+    },
+    {
+      "id": "scored_0008",
+      "sample_instructions": 1509,
+      "trimmed_sample_instructions": 1509,
+      "selected_instructions": 446,
+      "base": 18
+    },
+    {
+      "id": "scored_0009",
+      "sample_instructions": 306,
+      "trimmed_sample_instructions": 306,
+      "selected_instructions": 87,
+      "base": 35
+    },
+    {
+      "id": "scored_0010",
+      "sample_instructions": 1835,
+      "trimmed_sample_instructions": 1835,
+      "selected_instructions": 561,
+      "base": 16
+    },
+    {
+      "id": "scored_0011",
+      "sample_instructions": 1931,
+      "trimmed_sample_instructions": 1931,
+      "selected_instructions": 589,
+      "base": 18
+    },
+    {
+      "id": "scored_0012",
+      "sample_instructions": 1892,
+      "trimmed_sample_instructions": 1892,
+      "selected_instructions": 568,
+      "base": 18
+    },
+    {
+      "id": "scored_0013",
+      "sample_instructions": 1744,
+      "trimmed_sample_instructions": 1744,
+      "selected_instructions": 533,
+      "base": 17
+    },
+    {
+      "id": "scored_0014",
+      "sample_instructions": 179,
+      "trimmed_sample_instructions": 179,
+      "selected_instructions": 66,
+      "base": 16
+    },
+    {
+      "id": "scored_0015",
+      "sample_instructions": 2197,
+      "trimmed_sample_instructions": 2197,
+      "selected_instructions": 672,
+      "base": 17
+    },
+    {
+      "id": "scored_0016",
+      "sample_instructions": 1895,
+      "trimmed_sample_instructions": 1895,
+      "selected_instructions": 576,
+      "base": 18
+    },
+    {
+      "id": "scored_0017",
+      "sample_instructions": 1370,
+      "trimmed_sample_instructions": 1370,
+      "selected_instructions": 414,
+      "base": 18
+    },
+    {
+      "id": "scored_0018",
+      "sample_instructions": 1353,
+      "trimmed_sample_instructions": 1353,
+      "selected_instructions": 413,
+      "base": 17
+    },
+    {
+      "id": "scored_0019",
+      "sample_instructions": 156,
+      "trimmed_sample_instructions": 156,
+      "selected_instructions": 60,
+      "base": 16
+    },
+    {
+      "id": "scored_0020",
+      "sample_instructions": 2480,
+      "trimmed_sample_instructions": 2480,
+      "selected_instructions": 742,
+      "base": 19
+    },
+    {
+      "id": "scored_0021",
+      "sample_instructions": 306,
+      "trimmed_sample_instructions": 306,
+      "selected_instructions": 98,
+      "base": 32
+    },
+    {
+      "id": "scored_0022",
+      "sample_instructions": 1314,
+      "trimmed_sample_instructions": 1314,
+      "selected_instructions": 404,
+      "base": 16
+    },
+    {
+      "id": "scored_0023",
+      "sample_instructions": 1650,
+      "trimmed_sample_instructions": 1650,
+      "selected_instructions": 499,
+      "base": 19
+    },
+    {
+      "id": "scored_0024",
+      "sample_instructions": 242,
+      "trimmed_sample_instructions": 242,
+      "selected_instructions": 76,
+      "base": 16
+    },
+    {
+      "id": "scored_0025",
+      "sample_instructions": 1488,
+      "trimmed_sample_instructions": 1488,
+      "selected_instructions": 461,
+      "base": 16
+    },
+    {
+      "id": "scored_0026",
+      "sample_instructions": 1869,
+      "trimmed_sample_instructions": 1869,
+      "selected_instructions": 596,
+      "base": 15
+    },
+    {
+      "id": "scored_0027",
+      "sample_instructions": 1370,
+      "trimmed_sample_instructions": 1370,
+      "selected_instructions": 430,
+      "base": 15
+    },
+    {
+      "id": "scored_0028",
+      "sample_instructions": 2017,
+      "trimmed_sample_instructions": 2017,
+      "selected_instructions": 656,
+      "base": 15
+    },
+    {
+      "id": "scored_0029",
+      "sample_instructions": 307,
+      "trimmed_sample_instructions": 307,
+      "selected_instructions": 100,
+      "base": 34
+    },
+    {
+      "id": "scored_0030",
+      "sample_instructions": 2076,
+      "trimmed_sample_instructions": 2076,
+      "selected_instructions": 642,
+      "base": 15
+    },
+    {
+      "id": "scored_0031",
+      "sample_instructions": 2470,
+      "trimmed_sample_instructions": 2470,
+      "selected_instructions": 740,
+      "base": 19
+    },
+    {
+      "id": "scored_0032",
+      "sample_instructions": 1247,
+      "trimmed_sample_instructions": 1247,
+      "selected_instructions": 360,
+      "base": 18
+    },
+    {
+      "id": "scored_0033",
+      "sample_instructions": 2108,
+      "trimmed_sample_instructions": 2108,
+      "selected_instructions": 646,
+      "base": 18
+    },
+    {
+      "id": "scored_0034",
+      "sample_instructions": 1695,
+      "trimmed_sample_instructions": 1695,
+      "selected_instructions": 521,
+      "base": 17
+    },
+    {
+      "id": "scored_0035",
+      "sample_instructions": 1192,
+      "trimmed_sample_instructions": 1192,
+      "selected_instructions": 364,
+      "base": 16
+    },
+    {
+      "id": "scored_0036",
+      "sample_instructions": 2352,
+      "trimmed_sample_instructions": 2352,
+      "selected_instructions": 755,
+      "base": 15
+    },
+    {
+      "id": "scored_0037",
+      "sample_instructions": 2009,
+      "trimmed_sample_instructions": 2009,
+      "selected_instructions": 617,
+      "base": 16
+    },
+    {
+      "id": "scored_0038",
+      "sample_instructions": 1470,
+      "trimmed_sample_instructions": 1470,
+      "selected_instructions": 430,
+      "base": 19
+    },
+    {
+      "id": "scored_0039",
+      "sample_instructions": 1121,
+      "trimmed_sample_instructions": 1121,
+      "selected_instructions": 345,
+      "base": 16
+    },
+    {
+      "id": "scored_0040",
+      "sample_instructions": 1803,
+      "trimmed_sample_instructions": 1803,
+      "selected_instructions": 557,
+      "base": 16
+    },
+    {
+      "id": "scored_0041",
+      "sample_instructions": 1482,
+      "trimmed_sample_instructions": 1482,
+      "selected_instructions": 472,
+      "base": 17
+    },
+    {
+      "id": "scored_0042",
+      "sample_instructions": 1652,
+      "trimmed_sample_instructions": 1652,
+      "selected_instructions": 501,
+      "base": 19
+    },
+    {
+      "id": "scored_0043",
+      "sample_instructions": 2132,
+      "trimmed_sample_instructions": 2132,
+      "selected_instructions": 642,
+      "base": 18
+    },
+    {
+      "id": "scored_0044",
+      "sample_instructions": 782,
+      "trimmed_sample_instructions": 782,
+      "selected_instructions": 239,
+      "base": 16
+    },
+    {
+      "id": "scored_0045",
+      "sample_instructions": 1613,
+      "trimmed_sample_instructions": 1613,
+      "selected_instructions": 528,
+      "base": 15
+    },
+    {
+      "id": "scored_0046",
+      "sample_instructions": 219,
+      "trimmed_sample_instructions": 219,
+      "selected_instructions": 83,
+      "base": 16
+    },
+    {
+      "id": "scored_0047",
+      "sample_instructions": 1791,
+      "trimmed_sample_instructions": 1791,
+      "selected_instructions": 539,
+      "base": 18
+    },
+    {
+      "id": "scored_0048",
+      "sample_instructions": 1519,
+      "trimmed_sample_instructions": 1519,
+      "selected_instructions": 474,
+      "base": 16
+    },
+    {
+      "id": "scored_0049",
+      "sample_instructions": 1581,
+      "trimmed_sample_instructions": 1581,
+      "selected_instructions": 493,
+      "base": 16
+    },
+    {
+      "id": "scored_0050",
+      "sample_instructions": 215,
+      "trimmed_sample_instructions": 215,
+      "selected_instructions": 83,
+      "base": 10
+    },
+    {
+      "id": "scored_0051",
+      "sample_instructions": 2860,
+      "trimmed_sample_instructions": 2860,
+      "selected_instructions": 929,
+      "base": 14
+    },
+    {
+      "id": "scored_0052",
+      "sample_instructions": 1130,
+      "trimmed_sample_instructions": 1130,
+      "selected_instructions": 349,
+      "base": 16
+    },
+    {
+      "id": "scored_0053",
+      "sample_instructions": 1971,
+      "trimmed_sample_instructions": 1971,
+      "selected_instructions": 617,
+      "base": 17
+    },
+    {
+      "id": "scored_0054",
+      "sample_instructions": 1894,
+      "trimmed_sample_instructions": 1894,
+      "selected_instructions": 576,
+      "base": 18
+    },
+    {
+      "id": "scored_0055",
+      "sample_instructions": 688,
+      "trimmed_sample_instructions": 688,
+      "selected_instructions": 197,
+      "base": 31
+    },
+    {
+      "id": "scored_0056",
+      "sample_instructions": 194,
+      "trimmed_sample_instructions": 194,
+      "selected_instructions": 69,
+      "base": 16
+    },
+    {
+      "id": "scored_0057",
+      "sample_instructions": 2239,
+      "trimmed_sample_instructions": 2239,
+      "selected_instructions": 685,
+      "base": 17
+    },
+    {
+      "id": "scored_0058",
+      "sample_instructions": 2704,
+      "trimmed_sample_instructions": 2704,
+      "selected_instructions": 859,
+      "base": 16
+    },
+    {
+      "id": "scored_0059",
+      "sample_instructions": 1493,
+      "trimmed_sample_instructions": 1493,
+      "selected_instructions": 457,
+      "base": 18
+    },
+    {
+      "id": "scored_0060",
+      "sample_instructions": 2570,
+      "trimmed_sample_instructions": 2570,
+      "selected_instructions": 780,
+      "base": 18
+    },
+    {
+      "id": "scored_0061",
+      "sample_instructions": 13,
+      "trimmed_sample_instructions": 13,
+      "selected_instructions": 8,
+      "base": 8
+    },
+    {
+      "id": "scored_0062",
+      "sample_instructions": 1467,
+      "trimmed_sample_instructions": 1467,
+      "selected_instructions": 439,
+      "base": 19
+    },
+    {
+      "id": "scored_0063",
+      "sample_instructions": 1404,
+      "trimmed_sample_instructions": 1404,
+      "selected_instructions": 570,
+      "base": 8
+    },
+    {
+      "id": "scored_0064",
+      "sample_instructions": 1475,
+      "trimmed_sample_instructions": 1475,
+      "selected_instructions": 447,
+      "base": 15
+    },
+    {
+      "id": "scored_0065",
+      "sample_instructions": 317,
+      "trimmed_sample_instructions": 317,
+      "selected_instructions": 98,
+      "base": 31
+    },
+    {
+      "id": "scored_0066",
+      "sample_instructions": 353,
+      "trimmed_sample_instructions": 353,
+      "selected_instructions": 103,
+      "base": 32
+    },
+    {
+      "id": "scored_0067",
+      "sample_instructions": 2631,
+      "trimmed_sample_instructions": 2631,
+      "selected_instructions": 827,
+      "base": 17
+    },
+    {
+      "id": "scored_0068",
+      "sample_instructions": 1981,
+      "trimmed_sample_instructions": 1981,
+      "selected_instructions": 607,
+      "base": 17
+    },
+    {
+      "id": "scored_0069",
+      "sample_instructions": 2787,
+      "trimmed_sample_instructions": 2787,
+      "selected_instructions": 918,
+      "base": 15
+    },
+    {
+      "id": "scored_0070",
+      "sample_instructions": 1705,
+      "trimmed_sample_instructions": 1705,
+      "selected_instructions": 526,
+      "base": 18
+    },
+    {
+      "id": "scored_0071",
+      "sample_instructions": 1104,
+      "trimmed_sample_instructions": 1104,
+      "selected_instructions": 339,
+      "base": 16
+    },
+    {
+      "id": "scored_0072",
+      "sample_instructions": 1590,
+      "trimmed_sample_instructions": 1590,
+      "selected_instructions": 642,
+      "base": 8
+    },
+    {
+      "id": "scored_0073",
+      "sample_instructions": 1334,
+      "trimmed_sample_instructions": 1334,
+      "selected_instructions": 406,
+      "base": 16
+    },
+    {
+      "id": "scored_0074",
+      "sample_instructions": 2116,
+      "trimmed_sample_instructions": 2116,
+      "selected_instructions": 639,
+      "base": 18
+    },
+    {
+      "id": "scored_0075",
+      "sample_instructions": 2571,
+      "trimmed_sample_instructions": 2571,
+      "selected_instructions": 802,
+      "base": 16
+    },
+    {
+      "id": "scored_0076",
+      "sample_instructions": 1475,
+      "trimmed_sample_instructions": 1475,
+      "selected_instructions": 447,
+      "base": 16
+    },
+    {
+      "id": "scored_0077",
+      "sample_instructions": 1091,
+      "trimmed_sample_instructions": 1091,
+      "selected_instructions": 344,
+      "base": 17
+    },
+    {
+      "id": "scored_0078",
+      "sample_instructions": 1096,
+      "trimmed_sample_instructions": 1096,
+      "selected_instructions": 340,
+      "base": 16
+    },
+    {
+      "id": "scored_0079",
+      "sample_instructions": 1599,
+      "trimmed_sample_instructions": 1599,
+      "selected_instructions": 499,
+      "base": 15
+    },
+    {
+      "id": "scored_0080",
+      "sample_instructions": 1499,
+      "trimmed_sample_instructions": 1499,
+      "selected_instructions": 459,
+      "base": 17
+    },
+    {
+      "id": "scored_0081",
+      "sample_instructions": 1247,
+      "trimmed_sample_instructions": 1247,
+      "selected_instructions": 370,
+      "base": 18
+    },
+    {
+      "id": "scored_0082",
+      "sample_instructions": 1969,
+      "trimmed_sample_instructions": 1969,
+      "selected_instructions": 585,
+      "base": 18
+    },
+    {
+      "id": "scored_0083",
+      "sample_instructions": 1716,
+      "trimmed_sample_instructions": 1716,
+      "selected_instructions": 532,
+      "base": 17
+    },
+    {
+      "id": "scored_0084",
+      "sample_instructions": 340,
+      "trimmed_sample_instructions": 340,
+      "selected_instructions": 124,
+      "base": 10
+    },
+    {
+      "id": "scored_0085",
+      "sample_instructions": 946,
+      "trimmed_sample_instructions": 946,
+      "selected_instructions": 305,
+      "base": 14
+    },
+    {
+      "id": "scored_0086",
+      "sample_instructions": 1207,
+      "trimmed_sample_instructions": 1207,
+      "selected_instructions": 363,
+      "base": 16
+    },
+    {
+      "id": "scored_0087",
+      "sample_instructions": 2432,
+      "trimmed_sample_instructions": 2432,
+      "selected_instructions": 740,
+      "base": 19
+    },
+    {
+      "id": "scored_0088",
+      "sample_instructions": 2182,
+      "trimmed_sample_instructions": 2182,
+      "selected_instructions": 679,
+      "base": 17
+    },
+    {
+      "id": "scored_0089",
+      "sample_instructions": 1253,
+      "trimmed_sample_instructions": 1253,
+      "selected_instructions": 388,
+      "base": 16
+    },
+    {
+      "id": "scored_0090",
+      "sample_instructions": 1884,
+      "trimmed_sample_instructions": 1884,
+      "selected_instructions": 571,
+      "base": 18
+    },
+    {
+      "id": "scored_0091",
+      "sample_instructions": 217,
+      "trimmed_sample_instructions": 217,
+      "selected_instructions": 72,
+      "base": 16
+    },
+    {
+      "id": "scored_0092",
+      "sample_instructions": 281,
+      "trimmed_sample_instructions": 281,
+      "selected_instructions": 95,
+      "base": 16
+    },
+    {
+      "id": "scored_0093",
+      "sample_instructions": 1129,
+      "trimmed_sample_instructions": 1129,
+      "selected_instructions": 347,
+      "base": 16
+    },
+    {
+      "id": "scored_0094",
+      "sample_instructions": 2566,
+      "trimmed_sample_instructions": 2566,
+      "selected_instructions": 802,
+      "base": 16
+    },
+    {
+      "id": "scored_0095",
+      "sample_instructions": 263,
+      "trimmed_sample_instructions": 263,
+      "selected_instructions": 90,
+      "base": 16
+    },
+    {
+      "id": "scored_0096",
+      "sample_instructions": 1769,
+      "trimmed_sample_instructions": 1769,
+      "selected_instructions": 542,
+      "base": 16
+    },
+    {
+      "id": "scored_0097",
+      "sample_instructions": 974,
+      "trimmed_sample_instructions": 974,
+      "selected_instructions": 974,
+      "base": null
+    },
+    {
+      "id": "scored_0098",
+      "sample_instructions": 1863,
+      "trimmed_sample_instructions": 1863,
+      "selected_instructions": 605,
+      "base": 15
+    },
+    {
+      "id": "scored_0099",
+      "sample_instructions": 1835,
+      "trimmed_sample_instructions": 1835,
+      "selected_instructions": 623,
+      "base": 13
+    },
+    {
+      "id": "scored_0100",
+      "sample_instructions": 1567,
+      "trimmed_sample_instructions": 1567,
+      "selected_instructions": 485,
+      "base": 16
+    },
+    {
+      "id": "scored_0101",
+      "sample_instructions": 1248,
+      "trimmed_sample_instructions": 1248,
+      "selected_instructions": 398,
+      "base": 15
+    },
+    {
+      "id": "scored_0102",
+      "sample_instructions": 1861,
+      "trimmed_sample_instructions": 1861,
+      "selected_instructions": 553,
+      "base": 19
+    },
+    {
+      "id": "scored_0103",
+      "sample_instructions": 385,
+      "trimmed_sample_instructions": 385,
+      "selected_instructions": 111,
+      "base": 32
+    },
+    {
+      "id": "scored_0104",
+      "sample_instructions": 2352,
+      "trimmed_sample_instructions": 2352,
+      "selected_instructions": 754,
+      "base": 15
+    },
+    {
+      "id": "scored_0105",
+      "sample_instructions": 1520,
+      "trimmed_sample_instructions": 1520,
+      "selected_instructions": 457,
+      "base": 17
+    },
+    {
+      "id": "scored_0106",
+      "sample_instructions": 2406,
+      "trimmed_sample_instructions": 2406,
+      "selected_instructions": 775,
+      "base": 15
+    },
+    {
+      "id": "scored_0107",
+      "sample_instructions": 2467,
+      "trimmed_sample_instructions": 2467,
+      "selected_instructions": 740,
+      "base": 19
+    },
+    {
+      "id": "scored_0108",
+      "sample_instructions": 1870,
+      "trimmed_sample_instructions": 1870,
+      "selected_instructions": 582,
+      "base": 15
+    },
+    {
+      "id": "scored_0109",
+      "sample_instructions": 1668,
+      "trimmed_sample_instructions": 1668,
+      "selected_instructions": 505,
+      "base": 18
+    },
+    {
+      "id": "scored_0110",
+      "sample_instructions": 1726,
+      "trimmed_sample_instructions": 1726,
+      "selected_instructions": 532,
+      "base": 18
+    },
+    {
+      "id": "scored_0111",
+      "sample_instructions": 2230,
+      "trimmed_sample_instructions": 2230,
+      "selected_instructions": 701,
+      "base": 18
+    },
+    {
+      "id": "scored_0112",
+      "sample_instructions": 2119,
+      "trimmed_sample_instructions": 2119,
+      "selected_instructions": 640,
+      "base": 18
+    },
+    {
+      "id": "scored_0113",
+      "sample_instructions": 200,
+      "trimmed_sample_instructions": 200,
+      "selected_instructions": 200,
+      "base": null
+    },
+    {
+      "id": "scored_0114",
+      "sample_instructions": 1755,
+      "trimmed_sample_instructions": 1755,
+      "selected_instructions": 538,
+      "base": 16
+    },
+    {
+      "id": "scored_0115",
+      "sample_instructions": 2044,
+      "trimmed_sample_instructions": 2044,
+      "selected_instructions": 615,
+      "base": 19
+    },
+    {
+      "id": "scored_0116",
+      "sample_instructions": 856,
+      "trimmed_sample_instructions": 856,
+      "selected_instructions": 335,
+      "base": 8
+    },
+    {
+      "id": "scored_0117",
+      "sample_instructions": 1942,
+      "trimmed_sample_instructions": 1942,
+      "selected_instructions": 623,
+      "base": 16
+    },
+    {
+      "id": "scored_0118",
+      "sample_instructions": 1062,
+      "trimmed_sample_instructions": 1062,
+      "selected_instructions": 313,
+      "base": 19
+    },
+    {
+      "id": "scored_0119",
+      "sample_instructions": 2303,
+      "trimmed_sample_instructions": 2303,
+      "selected_instructions": 708,
+      "base": 18
+    },
+    {
+      "id": "scored_0120",
+      "sample_instructions": 2115,
+      "trimmed_sample_instructions": 2115,
+      "selected_instructions": 634,
+      "base": 19
+    },
+    {
+      "id": "scored_0121",
+      "sample_instructions": 423,
+      "trimmed_sample_instructions": 423,
+      "selected_instructions": 121,
+      "base": 30
+    },
+    {
+      "id": "scored_0122",
+      "sample_instructions": 1634,
+      "trimmed_sample_instructions": 1634,
+      "selected_instructions": 487,
+      "base": 19
+    },
+    {
+      "id": "scored_0123",
+      "sample_instructions": 2169,
+      "trimmed_sample_instructions": 2169,
+      "selected_instructions": 670,
+      "base": 17
+    },
+    {
+      "id": "scored_0124",
+      "sample_instructions": 169,
+      "trimmed_sample_instructions": 169,
+      "selected_instructions": 65,
+      "base": 10
+    },
+    {
+      "id": "scored_0125",
+      "sample_instructions": 1243,
+      "trimmed_sample_instructions": 1243,
+      "selected_instructions": 378,
+      "base": 18
+    },
+    {
+      "id": "scored_0126",
+      "sample_instructions": 12,
+      "trimmed_sample_instructions": 12,
+      "selected_instructions": 6,
+      "base": 5
+    },
+    {
+      "id": "scored_0127",
+      "sample_instructions": 1645,
+      "trimmed_sample_instructions": 1645,
+      "selected_instructions": 498,
+      "base": 15
+    },
+    {
+      "id": "scored_0128",
+      "sample_instructions": 1299,
+      "trimmed_sample_instructions": 1299,
+      "selected_instructions": 401,
+      "base": 18
+    },
+    {
+      "id": "scored_0129",
+      "sample_instructions": 2794,
+      "trimmed_sample_instructions": 2794,
+      "selected_instructions": 918,
+      "base": 15
+    },
+    {
+      "id": "scored_0130",
+      "sample_instructions": 167,
+      "trimmed_sample_instructions": 167,
+      "selected_instructions": 61,
+      "base": 16
+    },
+    {
+      "id": "scored_0131",
+      "sample_instructions": 946,
+      "trimmed_sample_instructions": 946,
+      "selected_instructions": 286,
+      "base": 16
+    },
+    {
+      "id": "scored_0132",
+      "sample_instructions": 1057,
+      "trimmed_sample_instructions": 1057,
+      "selected_instructions": 321,
+      "base": 18
+    },
+    {
+      "id": "scored_0133",
+      "sample_instructions": 2463,
+      "trimmed_sample_instructions": 2463,
+      "selected_instructions": 2463,
+      "base": null
+    },
+    {
+      "id": "scored_0134",
+      "sample_instructions": 215,
+      "trimmed_sample_instructions": 215,
+      "selected_instructions": 68,
+      "base": 16
+    },
+    {
+      "id": "scored_0135",
+      "sample_instructions": 903,
+      "trimmed_sample_instructions": 903,
+      "selected_instructions": 284,
+      "base": 16
+    },
+    {
+      "id": "scored_0136",
+      "sample_instructions": 1785,
+      "trimmed_sample_instructions": 1785,
+      "selected_instructions": 530,
+      "base": 19
+    },
+    {
+      "id": "scored_0137",
+      "sample_instructions": 462,
+      "trimmed_sample_instructions": 462,
+      "selected_instructions": 131,
+      "base": 28
+    },
+    {
+      "id": "scored_0138",
+      "sample_instructions": 916,
+      "trimmed_sample_instructions": 916,
+      "selected_instructions": 273,
+      "base": 18
+    },
+    {
+      "id": "scored_0139",
+      "sample_instructions": 1867,
+      "trimmed_sample_instructions": 1867,
+      "selected_instructions": 598,
+      "base": 15
+    },
+    {
+      "id": "scored_0140",
+      "sample_instructions": 1605,
+      "trimmed_sample_instructions": 1605,
+      "selected_instructions": 521,
+      "base": 15
+    },
+    {
+      "id": "scored_0141",
+      "sample_instructions": 1365,
+      "trimmed_sample_instructions": 1365,
+      "selected_instructions": 420,
+      "base": 16
+    },
+    {
+      "id": "scored_0142",
+      "sample_instructions": 1164,
+      "trimmed_sample_instructions": 1164,
+      "selected_instructions": 348,
+      "base": 19
+    },
+    {
+      "id": "scored_0143",
+      "sample_instructions": 2100,
+      "trimmed_sample_instructions": 2100,
+      "selected_instructions": 672,
+      "base": 16
+    },
+    {
+      "id": "scored_0144",
+      "sample_instructions": 1260,
+      "trimmed_sample_instructions": 1260,
+      "selected_instructions": 396,
+      "base": 15
+    },
+    {
+      "id": "scored_0145",
+      "sample_instructions": 2173,
+      "trimmed_sample_instructions": 2173,
+      "selected_instructions": 678,
+      "base": 17
+    },
+    {
+      "id": "scored_0146",
+      "sample_instructions": 2642,
+      "trimmed_sample_instructions": 2642,
+      "selected_instructions": 827,
+      "base": 16
+    },
+    {
+      "id": "scored_0147",
+      "sample_instructions": 990,
+      "trimmed_sample_instructions": 990,
+      "selected_instructions": 990,
+      "base": null
+    },
+    {
+      "id": "scored_0148",
+      "sample_instructions": 1873,
+      "trimmed_sample_instructions": 1873,
+      "selected_instructions": 553,
+      "base": 18
+    },
+    {
+      "id": "scored_0149",
+      "sample_instructions": 121,
+      "trimmed_sample_instructions": 121,
+      "selected_instructions": 44,
+      "base": 12
+    },
+    {
+      "id": "scored_0150",
+      "sample_instructions": 1666,
+      "trimmed_sample_instructions": 1666,
+      "selected_instructions": 512,
+      "base": 18
+    },
+    {
+      "id": "scored_0151",
+      "sample_instructions": 232,
+      "trimmed_sample_instructions": 232,
+      "selected_instructions": 86,
+      "base": 12
+    },
+    {
+      "id": "scored_0152",
+      "sample_instructions": 1284,
+      "trimmed_sample_instructions": 1284,
+      "selected_instructions": 406,
+      "base": 15
+    },
+    {
+      "id": "scored_0153",
+      "sample_instructions": 1323,
+      "trimmed_sample_instructions": 1323,
+      "selected_instructions": 523,
+      "base": 8
+    },
+    {
+      "id": "scored_0154",
+      "sample_instructions": 1649,
+      "trimmed_sample_instructions": 1649,
+      "selected_instructions": 505,
+      "base": 17
+    },
+    {
+      "id": "scored_0155",
+      "sample_instructions": 2250,
+      "trimmed_sample_instructions": 2250,
+      "selected_instructions": 709,
+      "base": 16
+    },
+    {
+      "id": "scored_0156",
+      "sample_instructions": 1421,
+      "trimmed_sample_instructions": 1421,
+      "selected_instructions": 423,
+      "base": 18
+    },
+    {
+      "id": "scored_0157",
+      "sample_instructions": 1601,
+      "trimmed_sample_instructions": 1601,
+      "selected_instructions": 483,
+      "base": 18
+    },
+    {
+      "id": "scored_0158",
+      "sample_instructions": 1476,
+      "trimmed_sample_instructions": 1476,
+      "selected_instructions": 455,
+      "base": 18
+    },
+    {
+      "id": "scored_0159",
+      "sample_instructions": 2476,
+      "trimmed_sample_instructions": 2476,
+      "selected_instructions": 790,
+      "base": 15
+    },
+    {
+      "id": "scored_0160",
+      "sample_instructions": 2089,
+      "trimmed_sample_instructions": 2089,
+      "selected_instructions": 601,
+      "base": 19
+    },
+    {
+      "id": "scored_0161",
+      "sample_instructions": 1564,
+      "trimmed_sample_instructions": 1564,
+      "selected_instructions": 488,
+      "base": 17
+    },
+    {
+      "id": "scored_0162",
+      "sample_instructions": 2215,
+      "trimmed_sample_instructions": 2215,
+      "selected_instructions": 703,
+      "base": 15
+    },
+    {
+      "id": "scored_0163",
+      "sample_instructions": 2601,
+      "trimmed_sample_instructions": 2601,
+      "selected_instructions": 798,
+      "base": 18
+    },
+    {
+      "id": "scored_0164",
+      "sample_instructions": 1301,
+      "trimmed_sample_instructions": 1301,
+      "selected_instructions": 402,
+      "base": 17
+    },
+    {
+      "id": "scored_0165",
+      "sample_instructions": 2461,
+      "trimmed_sample_instructions": 2461,
+      "selected_instructions": 740,
+      "base": 19
+    },
+    {
+      "id": "scored_0166",
+      "sample_instructions": 2032,
+      "trimmed_sample_instructions": 2032,
+      "selected_instructions": 615,
+      "base": 18
+    },
+    {
+      "id": "scored_0167",
+      "sample_instructions": 2520,
+      "trimmed_sample_instructions": 2520,
+      "selected_instructions": 786,
+      "base": 17
+    },
+    {
+      "id": "scored_0168",
+      "sample_instructions": 2740,
+      "trimmed_sample_instructions": 2740,
+      "selected_instructions": 856,
+      "base": 16
+    },
+    {
+      "id": "scored_0169",
+      "sample_instructions": 1052,
+      "trimmed_sample_instructions": 1052,
+      "selected_instructions": 323,
+      "base": 16
+    },
+    {
+      "id": "scored_0170",
+      "sample_instructions": 2458,
+      "trimmed_sample_instructions": 2458,
+      "selected_instructions": 793,
+      "base": 15
+    },
+    {
+      "id": "scored_0171",
+      "sample_instructions": 1352,
+      "trimmed_sample_instructions": 1352,
+      "selected_instructions": 429,
+      "base": 16
+    },
+    {
+      "id": "scored_0172",
+      "sample_instructions": 1734,
+      "trimmed_sample_instructions": 1734,
+      "selected_instructions": 514,
+      "base": 19
+    },
+    {
+      "id": "scored_0173",
+      "sample_instructions": 1888,
+      "trimmed_sample_instructions": 1888,
+      "selected_instructions": 576,
+      "base": 18
+    },
+    {
+      "id": "scored_0174",
+      "sample_instructions": 1463,
+      "trimmed_sample_instructions": 1463,
+      "selected_instructions": 476,
+      "base": 15
+    },
+    {
+      "id": "scored_0175",
+      "sample_instructions": 1151,
+      "trimmed_sample_instructions": 1151,
+      "selected_instructions": 354,
+      "base": 18
+    },
+    {
+      "id": "scored_0176",
+      "sample_instructions": 1267,
+      "trimmed_sample_instructions": 1267,
+      "selected_instructions": 371,
+      "base": 19
+    },
+    {
+      "id": "scored_0177",
+      "sample_instructions": 1651,
+      "trimmed_sample_instructions": 1651,
+      "selected_instructions": 514,
+      "base": 17
+    },
+    {
+      "id": "scored_0178",
+      "sample_instructions": 1097,
+      "trimmed_sample_instructions": 1097,
+      "selected_instructions": 349,
+      "base": 15
+    },
+    {
+      "id": "scored_0179",
+      "sample_instructions": 2136,
+      "trimmed_sample_instructions": 2136,
+      "selected_instructions": 692,
+      "base": 15
+    },
+    {
+      "id": "scored_0180",
+      "sample_instructions": 858,
+      "trimmed_sample_instructions": 858,
+      "selected_instructions": 272,
+      "base": 15
+    },
+    {
+      "id": "scored_0181",
+      "sample_instructions": 222,
+      "trimmed_sample_instructions": 222,
+      "selected_instructions": 78,
+      "base": 12
+    },
+    {
+      "id": "scored_0182",
+      "sample_instructions": 1694,
+      "trimmed_sample_instructions": 1694,
+      "selected_instructions": 518,
+      "base": 18
+    },
+    {
+      "id": "scored_0183",
+      "sample_instructions": 2873,
+      "trimmed_sample_instructions": 2873,
+      "selected_instructions": 927,
+      "base": 15
+    },
+    {
+      "id": "scored_0184",
+      "sample_instructions": 1492,
+      "trimmed_sample_instructions": 1492,
+      "selected_instructions": 483,
+      "base": 15
+    },
+    {
+      "id": "scored_0185",
+      "sample_instructions": 1908,
+      "trimmed_sample_instructions": 1908,
+      "selected_instructions": 609,
+      "base": 15
+    },
+    {
+      "id": "scored_0186",
+      "sample_instructions": 1827,
+      "trimmed_sample_instructions": 1827,
+      "selected_instructions": 578,
+      "base": 16
+    },
+    {
+      "id": "scored_0187",
+      "sample_instructions": 924,
+      "trimmed_sample_instructions": 924,
+      "selected_instructions": 272,
+      "base": 16
+    },
+    {
+      "id": "scored_0188",
+      "sample_instructions": 941,
+      "trimmed_sample_instructions": 941,
+      "selected_instructions": 287,
+      "base": 17
+    },
+    {
+      "id": "scored_0189",
+      "sample_instructions": 2060,
+      "trimmed_sample_instructions": 2060,
+      "selected_instructions": 631,
+      "base": 16
+    },
+    {
+      "id": "scored_0190",
+      "sample_instructions": 1338,
+      "trimmed_sample_instructions": 1338,
+      "selected_instructions": 412,
+      "base": 16
+    },
+    {
+      "id": "scored_0191",
+      "sample_instructions": 1772,
+      "trimmed_sample_instructions": 1772,
+      "selected_instructions": 576,
+      "base": 16
+    },
+    {
+      "id": "scored_0192",
+      "sample_instructions": 1799,
+      "trimmed_sample_instructions": 1799,
+      "selected_instructions": 571,
+      "base": 16
+    },
+    {
+      "id": "scored_0193",
+      "sample_instructions": 1204,
+      "trimmed_sample_instructions": 1204,
+      "selected_instructions": 361,
+      "base": 18
+    },
+    {
+      "id": "scored_0194",
+      "sample_instructions": 1499,
+      "trimmed_sample_instructions": 1499,
+      "selected_instructions": 471,
+      "base": 16
+    },
+    {
+      "id": "scored_0195",
+      "sample_instructions": 1243,
+      "trimmed_sample_instructions": 1243,
+      "selected_instructions": 369,
+      "base": 19
+    },
+    {
+      "id": "scored_0196",
+      "sample_instructions": 215,
+      "trimmed_sample_instructions": 215,
+      "selected_instructions": 80,
+      "base": 16
+    },
+    {
+      "id": "scored_0197",
+      "sample_instructions": 1239,
+      "trimmed_sample_instructions": 1239,
+      "selected_instructions": 398,
+      "base": 16
+    },
+    {
+      "id": "scored_0198",
+      "sample_instructions": 2257,
+      "trimmed_sample_instructions": 2257,
+      "selected_instructions": 709,
+      "base": 16
+    },
+    {
+      "id": "scored_0199",
+      "sample_instructions": 960,
+      "trimmed_sample_instructions": 960,
+      "selected_instructions": 960,
+      "base": null
+    },
+    {
+      "id": "scored_0200",
+      "sample_instructions": 1850,
+      "trimmed_sample_instructions": 1850,
+      "selected_instructions": 553,
+      "base": 18
+    },
+    {
+      "id": "scored_0201",
+      "sample_instructions": 1565,
+      "trimmed_sample_instructions": 1565,
+      "selected_instructions": 482,
+      "base": 17
+    },
+    {
+      "id": "scored_0202",
+      "sample_instructions": 1397,
+      "trimmed_sample_instructions": 1397,
+      "selected_instructions": 446,
+      "base": 15
+    },
+    {
+      "id": "scored_0203",
+      "sample_instructions": 2317,
+      "trimmed_sample_instructions": 2317,
+      "selected_instructions": 700,
+      "base": 17
+    },
+    {
+      "id": "scored_0204",
+      "sample_instructions": 2256,
+      "trimmed_sample_instructions": 2256,
+      "selected_instructions": 706,
+      "base": 16
+    },
+    {
+      "id": "scored_0205",
+      "sample_instructions": 1357,
+      "trimmed_sample_instructions": 1357,
+      "selected_instructions": 434,
+      "base": 16
+    },
+    {
+      "id": "scored_0206",
+      "sample_instructions": 1616,
+      "trimmed_sample_instructions": 1616,
+      "selected_instructions": 490,
+      "base": 16
+    },
+    {
+      "id": "scored_0207",
+      "sample_instructions": 2261,
+      "trimmed_sample_instructions": 2261,
+      "selected_instructions": 726,
+      "base": 16
+    },
+    {
+      "id": "scored_0208",
+      "sample_instructions": 2328,
+      "trimmed_sample_instructions": 2328,
+      "selected_instructions": 2328,
+      "base": null
+    },
+    {
+      "id": "scored_0209",
+      "sample_instructions": 2270,
+      "trimmed_sample_instructions": 2270,
+      "selected_instructions": 717,
+      "base": 16
+    },
+    {
+      "id": "scored_0210",
+      "sample_instructions": 891,
+      "trimmed_sample_instructions": 891,
+      "selected_instructions": 891,
+      "base": null
+    },
+    {
+      "id": "scored_0211",
+      "sample_instructions": 345,
+      "trimmed_sample_instructions": 345,
+      "selected_instructions": 106,
+      "base": 32
+    },
+    {
+      "id": "scored_0212",
+      "sample_instructions": 119,
+      "trimmed_sample_instructions": 119,
+      "selected_instructions": 47,
+      "base": 10
+    },
+    {
+      "id": "scored_0213",
+      "sample_instructions": 1914,
+      "trimmed_sample_instructions": 1914,
+      "selected_instructions": 596,
+      "base": 15
+    },
+    {
+      "id": "scored_0214",
+      "sample_instructions": 1856,
+      "trimmed_sample_instructions": 1856,
+      "selected_instructions": 573,
+      "base": 16
+    },
+    {
+      "id": "scored_0215",
+      "sample_instructions": 1630,
+      "trimmed_sample_instructions": 1630,
+      "selected_instructions": 491,
+      "base": 19
+    },
+    {
+      "id": "scored_0216",
+      "sample_instructions": 2070,
+      "trimmed_sample_instructions": 2070,
+      "selected_instructions": 646,
+      "base": 17
+    },
+    {
+      "id": "scored_0217",
+      "sample_instructions": 2526,
+      "trimmed_sample_instructions": 2526,
+      "selected_instructions": 829,
+      "base": 15
+    },
+    {
+      "id": "scored_0218",
+      "sample_instructions": 2837,
+      "trimmed_sample_instructions": 2837,
+      "selected_instructions": 921,
+      "base": 15
+    },
+    {
+      "id": "scored_0219",
+      "sample_instructions": 1325,
+      "trimmed_sample_instructions": 1325,
+      "selected_instructions": 415,
+      "base": 16
+    },
+    {
+      "id": "scored_0220",
+      "sample_instructions": 1099,
+      "trimmed_sample_instructions": 1099,
+      "selected_instructions": 344,
+      "base": 16
+    },
+    {
+      "id": "scored_0221",
+      "sample_instructions": 299,
+      "trimmed_sample_instructions": 299,
+      "selected_instructions": 98,
+      "base": 32
+    },
+    {
+      "id": "scored_0222",
+      "sample_instructions": 282,
+      "trimmed_sample_instructions": 282,
+      "selected_instructions": 92,
+      "base": 33
+    },
+    {
+      "id": "scored_0223",
+      "sample_instructions": 2371,
+      "trimmed_sample_instructions": 2371,
+      "selected_instructions": 745,
+      "base": 16
+    },
+    {
+      "id": "scored_0224",
+      "sample_instructions": 1789,
+      "trimmed_sample_instructions": 1789,
+      "selected_instructions": 555,
+      "base": 16
+    },
+    {
+      "id": "scored_0225",
+      "sample_instructions": 1104,
+      "trimmed_sample_instructions": 1104,
+      "selected_instructions": 337,
+      "base": 17
+    },
+    {
+      "id": "scored_0226",
+      "sample_instructions": 1260,
+      "trimmed_sample_instructions": 1260,
+      "selected_instructions": 380,
+      "base": 19
+    },
+    {
+      "id": "scored_0227",
+      "sample_instructions": 2059,
+      "trimmed_sample_instructions": 2059,
+      "selected_instructions": 671,
+      "base": 14
+    },
+    {
+      "id": "scored_0228",
+      "sample_instructions": 1633,
+      "trimmed_sample_instructions": 1633,
+      "selected_instructions": 493,
+      "base": 18
+    },
+    {
+      "id": "scored_0229",
+      "sample_instructions": 1419,
+      "trimmed_sample_instructions": 1419,
+      "selected_instructions": 430,
+      "base": 18
+    },
+    {
+      "id": "scored_0230",
+      "sample_instructions": 2095,
+      "trimmed_sample_instructions": 2095,
+      "selected_instructions": 638,
+      "base": 18
+    },
+    {
+      "id": "scored_0231",
+      "sample_instructions": 1788,
+      "trimmed_sample_instructions": 1788,
+      "selected_instructions": 556,
+      "base": 16
+    },
+    {
+      "id": "scored_0232",
+      "sample_instructions": 1596,
+      "trimmed_sample_instructions": 1596,
+      "selected_instructions": 489,
+      "base": 19
+    },
+    {
+      "id": "scored_0233",
+      "sample_instructions": 347,
+      "trimmed_sample_instructions": 347,
+      "selected_instructions": 101,
+      "base": 32
+    },
+    {
+      "id": "scored_0234",
+      "sample_instructions": 1865,
+      "trimmed_sample_instructions": 1865,
+      "selected_instructions": 612,
+      "base": 14
+    },
+    {
+      "id": "scored_0235",
+      "sample_instructions": 2223,
+      "trimmed_sample_instructions": 2223,
+      "selected_instructions": 688,
+      "base": 17
+    },
+    {
+      "id": "scored_0236",
+      "sample_instructions": 1069,
+      "trimmed_sample_instructions": 1069,
+      "selected_instructions": 315,
+      "base": 19
+    },
+    {
+      "id": "scored_0237",
+      "sample_instructions": 259,
+      "trimmed_sample_instructions": 259,
+      "selected_instructions": 85,
+      "base": 16
+    },
+    {
+      "id": "scored_0238",
+      "sample_instructions": 1473,
+      "trimmed_sample_instructions": 1473,
+      "selected_instructions": 438,
+      "base": 18
+    },
+    {
+      "id": "scored_0239",
+      "sample_instructions": 1678,
+      "trimmed_sample_instructions": 1678,
+      "selected_instructions": 517,
+      "base": 17
+    },
+    {
+      "id": "scored_0240",
+      "sample_instructions": 1255,
+      "trimmed_sample_instructions": 1255,
+      "selected_instructions": 394,
+      "base": 17
+    },
+    {
+      "id": "scored_0241",
+      "sample_instructions": 250,
+      "trimmed_sample_instructions": 250,
+      "selected_instructions": 84,
+      "base": 12
+    },
+    {
+      "id": "scored_0242",
+      "sample_instructions": 1625,
+      "trimmed_sample_instructions": 1625,
+      "selected_instructions": 491,
+      "base": 19
+    },
+    {
+      "id": "scored_0243",
+      "sample_instructions": 1375,
+      "trimmed_sample_instructions": 1375,
+      "selected_instructions": 427,
+      "base": 17
+    },
+    {
+      "id": "scored_0244",
+      "sample_instructions": 1960,
+      "trimmed_sample_instructions": 1960,
+      "selected_instructions": 619,
+      "base": 16
+    },
+    {
+      "id": "scored_0245",
+      "sample_instructions": 1223,
+      "trimmed_sample_instructions": 1223,
+      "selected_instructions": 387,
+      "base": 15
+    },
+    {
+      "id": "scored_0246",
+      "sample_instructions": 1553,
+      "trimmed_sample_instructions": 1553,
+      "selected_instructions": 474,
+      "base": 17
+    },
+    {
+      "id": "scored_0247",
+      "sample_instructions": 1555,
+      "trimmed_sample_instructions": 1555,
+      "selected_instructions": 461,
+      "base": 19
+    },
+    {
+      "id": "scored_0248",
+      "sample_instructions": 1794,
+      "trimmed_sample_instructions": 1794,
+      "selected_instructions": 555,
+      "base": 16
+    },
+    {
+      "id": "scored_0249",
+      "sample_instructions": 2625,
+      "trimmed_sample_instructions": 2625,
+      "selected_instructions": 822,
+      "base": 17
+    },
+    {
+      "id": "scored_0250",
+      "sample_instructions": 187,
+      "trimmed_sample_instructions": 187,
+      "selected_instructions": 64,
+      "base": 16
+    },
+    {
+      "id": "scored_0251",
+      "sample_instructions": 2373,
+      "trimmed_sample_instructions": 2373,
+      "selected_instructions": 744,
+      "base": 16
+    },
+    {
+      "id": "scored_0252",
+      "sample_instructions": 614,
+      "trimmed_sample_instructions": 614,
+      "selected_instructions": 168,
+      "base": 31
+    },
+    {
+      "id": "scored_0253",
+      "sample_instructions": 740,
+      "trimmed_sample_instructions": 740,
+      "selected_instructions": 208,
+      "base": 30
+    },
+    {
+      "id": "scored_0254",
+      "sample_instructions": 2466,
+      "trimmed_sample_instructions": 2466,
+      "selected_instructions": 797,
+      "base": 15
+    },
+    {
+      "id": "scored_0255",
+      "sample_instructions": 2839,
+      "trimmed_sample_instructions": 2839,
+      "selected_instructions": 927,
+      "base": 15
+    },
+    {
+      "id": "scored_0256",
+      "sample_instructions": 791,
+      "trimmed_sample_instructions": 791,
+      "selected_instructions": 232,
+      "base": 18
+    },
+    {
+      "id": "scored_0257",
+      "sample_instructions": 1970,
+      "trimmed_sample_instructions": 1970,
+      "selected_instructions": 592,
+      "base": 18
+    },
+    {
+      "id": "scored_0258",
+      "sample_instructions": 2744,
+      "trimmed_sample_instructions": 2744,
+      "selected_instructions": 862,
+      "base": 16
+    },
+    {
+      "id": "scored_0259",
+      "sample_instructions": 1119,
+      "trimmed_sample_instructions": 1119,
+      "selected_instructions": 341,
+      "base": 15
+    },
+    {
+      "id": "scored_0260",
+      "sample_instructions": 892,
+      "trimmed_sample_instructions": 892,
+      "selected_instructions": 350,
+      "base": 8
+    },
+    {
+      "id": "scored_0261",
+      "sample_instructions": 1759,
+      "trimmed_sample_instructions": 1759,
+      "selected_instructions": 538,
+      "base": 16
+    },
+    {
+      "id": "scored_0262",
+      "sample_instructions": 2358,
+      "trimmed_sample_instructions": 2358,
+      "selected_instructions": 735,
+      "base": 16
+    },
+    {
+      "id": "scored_0263",
+      "sample_instructions": 2496,
+      "trimmed_sample_instructions": 2496,
+      "selected_instructions": 802,
+      "base": 15
+    },
+    {
+      "id": "scored_0264",
+      "sample_instructions": 2306,
+      "trimmed_sample_instructions": 2306,
+      "selected_instructions": 721,
+      "base": 17
+    },
+    {
+      "id": "scored_0265",
+      "sample_instructions": 2171,
+      "trimmed_sample_instructions": 2171,
+      "selected_instructions": 2171,
+      "base": null
+    },
+    {
+      "id": "scored_0266",
+      "sample_instructions": 1204,
+      "trimmed_sample_instructions": 1204,
+      "selected_instructions": 356,
+      "base": 18
+    },
+    {
+      "id": "scored_0267",
+      "sample_instructions": 1317,
+      "trimmed_sample_instructions": 1317,
+      "selected_instructions": 425,
+      "base": 14
+    },
+    {
+      "id": "scored_0268",
+      "sample_instructions": 2238,
+      "trimmed_sample_instructions": 2238,
+      "selected_instructions": 683,
+      "base": 18
+    },
+    {
+      "id": "scored_0269",
+      "sample_instructions": 2818,
+      "trimmed_sample_instructions": 2818,
+      "selected_instructions": 911,
+      "base": 15
+    },
+    {
+      "id": "scored_0270",
+      "sample_instructions": 1399,
+      "trimmed_sample_instructions": 1399,
+      "selected_instructions": 448,
+      "base": 14
+    },
+    {
+      "id": "scored_0271",
+      "sample_instructions": 366,
+      "trimmed_sample_instructions": 366,
+      "selected_instructions": 105,
+      "base": 33
+    },
+    {
+      "id": "scored_0272",
+      "sample_instructions": 151,
+      "trimmed_sample_instructions": 151,
+      "selected_instructions": 56,
+      "base": 12
+    },
+    {
+      "id": "scored_0273",
+      "sample_instructions": 1856,
+      "trimmed_sample_instructions": 1856,
+      "selected_instructions": 591,
+      "base": 15
+    },
+    {
+      "id": "scored_0274",
+      "sample_instructions": 1833,
+      "trimmed_sample_instructions": 1833,
+      "selected_instructions": 593,
+      "base": 15
+    },
+    {
+      "id": "scored_0275",
+      "sample_instructions": 1417,
+      "trimmed_sample_instructions": 1417,
+      "selected_instructions": 440,
+      "base": 18
+    },
+    {
+      "id": "scored_0276",
+      "sample_instructions": 614,
+      "trimmed_sample_instructions": 614,
+      "selected_instructions": 170,
+      "base": 32
+    },
+    {
+      "id": "scored_0277",
+      "sample_instructions": 1704,
+      "trimmed_sample_instructions": 1704,
+      "selected_instructions": 529,
+      "base": 16
+    },
+    {
+      "id": "scored_0278",
+      "sample_instructions": 783,
+      "trimmed_sample_instructions": 783,
+      "selected_instructions": 783,
+      "base": null
+    },
+    {
+      "id": "scored_0279",
+      "sample_instructions": 2625,
+      "trimmed_sample_instructions": 2625,
+      "selected_instructions": 818,
+      "base": 17
+    },
+    {
+      "id": "scored_0280",
+      "sample_instructions": 1995,
+      "trimmed_sample_instructions": 1995,
+      "selected_instructions": 625,
+      "base": 16
+    },
+    {
+      "id": "scored_0281",
+      "sample_instructions": 1858,
+      "trimmed_sample_instructions": 1858,
+      "selected_instructions": 608,
+      "base": 15
+    },
+    {
+      "id": "scored_0282",
+      "sample_instructions": 383,
+      "trimmed_sample_instructions": 383,
+      "selected_instructions": 115,
+      "base": 32
+    },
+    {
+      "id": "scored_0283",
+      "sample_instructions": 2135,
+      "trimmed_sample_instructions": 2135,
+      "selected_instructions": 636,
+      "base": 18
+    },
+    {
+      "id": "scored_0284",
+      "sample_instructions": 1764,
+      "trimmed_sample_instructions": 1764,
+      "selected_instructions": 581,
+      "base": 13
+    },
+    {
+      "id": "scored_0285",
+      "sample_instructions": 2118,
+      "trimmed_sample_instructions": 2118,
+      "selected_instructions": 627,
+      "base": 18
+    },
+    {
+      "id": "scored_0286",
+      "sample_instructions": 1619,
+      "trimmed_sample_instructions": 1619,
+      "selected_instructions": 497,
+      "base": 16
+    },
+    {
+      "id": "scored_0287",
+      "sample_instructions": 2043,
+      "trimmed_sample_instructions": 2043,
+      "selected_instructions": 643,
+      "base": 15
+    },
+    {
+      "id": "scored_0288",
+      "sample_instructions": 1377,
+      "trimmed_sample_instructions": 1377,
+      "selected_instructions": 423,
+      "base": 17
+    },
+    {
+      "id": "scored_0289",
+      "sample_instructions": 109,
+      "trimmed_sample_instructions": 109,
+      "selected_instructions": 109,
+      "base": null
+    },
+    {
+      "id": "scored_0290",
+      "sample_instructions": 1504,
+      "trimmed_sample_instructions": 1504,
+      "selected_instructions": 449,
+      "base": 18
+    },
+    {
+      "id": "scored_0291",
+      "sample_instructions": 1638,
+      "trimmed_sample_instructions": 1638,
+      "selected_instructions": 506,
+      "base": 16
+    },
+    {
+      "id": "scored_0292",
+      "sample_instructions": 422,
+      "trimmed_sample_instructions": 422,
+      "selected_instructions": 132,
+      "base": 33
+    },
+    {
+      "id": "scored_0293",
+      "sample_instructions": 2077,
+      "trimmed_sample_instructions": 2077,
+      "selected_instructions": 675,
+      "base": 15
+    },
+    {
+      "id": "scored_0294",
+      "sample_instructions": 1587,
+      "trimmed_sample_instructions": 1587,
+      "selected_instructions": 487,
+      "base": 16
+    },
+    {
+      "id": "scored_0295",
+      "sample_instructions": 1468,
+      "trimmed_sample_instructions": 1468,
+      "selected_instructions": 444,
+      "base": 16
+    },
+    {
+      "id": "scored_0296",
+      "sample_instructions": 327,
+      "trimmed_sample_instructions": 327,
+      "selected_instructions": 107,
+      "base": 33
+    },
+    {
+      "id": "scored_0297",
+      "sample_instructions": 1278,
+      "trimmed_sample_instructions": 1278,
+      "selected_instructions": 1278,
+      "base": null
+    },
+    {
+      "id": "scored_0298",
+      "sample_instructions": 1012,
+      "trimmed_sample_instructions": 1012,
+      "selected_instructions": 306,
+      "base": 17
+    },
+    {
+      "id": "scored_0299",
+      "sample_instructions": 836,
+      "trimmed_sample_instructions": 836,
+      "selected_instructions": 224,
+      "base": 33
+    },
+    {
+      "id": "scored_0300",
+      "sample_instructions": 293,
+      "trimmed_sample_instructions": 293,
+      "selected_instructions": 99,
+      "base": 33
+    },
+    {
+      "id": "scored_0301",
+      "sample_instructions": 11,
+      "trimmed_sample_instructions": 11,
+      "selected_instructions": 9,
+      "base": 8
+    },
+    {
+      "id": "scored_0302",
+      "sample_instructions": 1890,
+      "trimmed_sample_instructions": 1890,
+      "selected_instructions": 556,
+      "base": 19
+    },
+    {
+      "id": "scored_0303",
+      "sample_instructions": 2030,
+      "trimmed_sample_instructions": 2030,
+      "selected_instructions": 622,
+      "base": 18
+    },
+    {
+      "id": "scored_0304",
+      "sample_instructions": 1760,
+      "trimmed_sample_instructions": 1760,
+      "selected_instructions": 551,
+      "base": 15
+    },
+    {
+      "id": "scored_0305",
+      "sample_instructions": 1960,
+      "trimmed_sample_instructions": 1960,
+      "selected_instructions": 726,
+      "base": 10
+    },
+    {
+      "id": "scored_0306",
+      "sample_instructions": 2667,
+      "trimmed_sample_instructions": 2667,
+      "selected_instructions": 826,
+      "base": 16
+    },
+    {
+      "id": "scored_0307",
+      "sample_instructions": 1790,
+      "trimmed_sample_instructions": 1790,
+      "selected_instructions": 539,
+      "base": 18
+    },
+    {
+      "id": "scored_0308",
+      "sample_instructions": 297,
+      "trimmed_sample_instructions": 297,
+      "selected_instructions": 96,
+      "base": 33
+    },
+    {
+      "id": "scored_0309",
+      "sample_instructions": 1484,
+      "trimmed_sample_instructions": 1484,
+      "selected_instructions": 460,
+      "base": 16
+    },
+    {
+      "id": "scored_0310",
+      "sample_instructions": 1366,
+      "trimmed_sample_instructions": 1366,
+      "selected_instructions": 425,
+      "base": 15
+    },
+    {
+      "id": "scored_0311",
+      "sample_instructions": 1097,
+      "trimmed_sample_instructions": 1097,
+      "selected_instructions": 1097,
+      "base": null
+    },
+    {
+      "id": "scored_0312",
+      "sample_instructions": 2478,
+      "trimmed_sample_instructions": 2478,
+      "selected_instructions": 744,
+      "base": 19
+    },
+    {
+      "id": "scored_0313",
+      "sample_instructions": 1677,
+      "trimmed_sample_instructions": 1677,
+      "selected_instructions": 519,
+      "base": 16
+    },
+    {
+      "id": "scored_0314",
+      "sample_instructions": 2036,
+      "trimmed_sample_instructions": 2036,
+      "selected_instructions": 645,
+      "base": 16
+    },
+    {
+      "id": "scored_0315",
+      "sample_instructions": 2339,
+      "trimmed_sample_instructions": 2339,
+      "selected_instructions": 761,
+      "base": 15
+    },
+    {
+      "id": "scored_0316",
+      "sample_instructions": 1157,
+      "trimmed_sample_instructions": 1157,
+      "selected_instructions": 372,
+      "base": 15
+    },
+    {
+      "id": "scored_0317",
+      "sample_instructions": 1803,
+      "trimmed_sample_instructions": 1803,
+      "selected_instructions": 559,
+      "base": 16
+    },
+    {
+      "id": "scored_0318",
+      "sample_instructions": 1868,
+      "trimmed_sample_instructions": 1868,
+      "selected_instructions": 595,
+      "base": 15
+    },
+    {
+      "id": "scored_0319",
+      "sample_instructions": 2430,
+      "trimmed_sample_instructions": 2430,
+      "selected_instructions": 741,
+      "base": 16
+    },
+    {
+      "id": "scored_0320",
+      "sample_instructions": 282,
+      "trimmed_sample_instructions": 282,
+      "selected_instructions": 100,
+      "base": 10
+    },
+    {
+      "id": "scored_0321",
+      "sample_instructions": 2810,
+      "trimmed_sample_instructions": 2810,
+      "selected_instructions": 917,
+      "base": 15
+    },
+    {
+      "id": "scored_0322",
+      "sample_instructions": 1756,
+      "trimmed_sample_instructions": 1756,
+      "selected_instructions": 536,
+      "base": 17
+    },
+    {
+      "id": "scored_0323",
+      "sample_instructions": 1837,
+      "trimmed_sample_instructions": 1837,
+      "selected_instructions": 599,
+      "base": 15
+    },
+    {
+      "id": "scored_0324",
+      "sample_instructions": 1819,
+      "trimmed_sample_instructions": 1819,
+      "selected_instructions": 541,
+      "base": 18
+    },
+    {
+      "id": "scored_0325",
+      "sample_instructions": 1510,
+      "trimmed_sample_instructions": 1510,
+      "selected_instructions": 474,
+      "base": 15
+    },
+    {
+      "id": "scored_0326",
+      "sample_instructions": 1639,
+      "trimmed_sample_instructions": 1639,
+      "selected_instructions": 518,
+      "base": 15
+    },
+    {
+      "id": "scored_0327",
+      "sample_instructions": 1450,
+      "trimmed_sample_instructions": 1450,
+      "selected_instructions": 457,
+      "base": 16
+    },
+    {
+      "id": "scored_0328",
+      "sample_instructions": 2414,
+      "trimmed_sample_instructions": 2414,
+      "selected_instructions": 785,
+      "base": 15
+    },
+    {
+      "id": "scored_0329",
+      "sample_instructions": 1304,
+      "trimmed_sample_instructions": 1304,
+      "selected_instructions": 397,
+      "base": 17
+    },
+    {
+      "id": "scored_0330",
+      "sample_instructions": 1875,
+      "trimmed_sample_instructions": 1875,
+      "selected_instructions": 589,
+      "base": 16
+    },
+    {
+      "id": "scored_0331",
+      "sample_instructions": 2456,
+      "trimmed_sample_instructions": 2456,
+      "selected_instructions": 742,
+      "base": 19
+    },
+    {
+      "id": "scored_0332",
+      "sample_instructions": 1488,
+      "trimmed_sample_instructions": 1488,
+      "selected_instructions": 462,
+      "base": 19
+    },
+    {
+      "id": "scored_0333",
+      "sample_instructions": 2106,
+      "trimmed_sample_instructions": 2106,
+      "selected_instructions": 640,
+      "base": 18
+    },
+    {
+      "id": "scored_0334",
+      "sample_instructions": 2430,
+      "trimmed_sample_instructions": 2430,
+      "selected_instructions": 746,
+      "base": 16
+    },
+    {
+      "id": "scored_0335",
+      "sample_instructions": 2036,
+      "trimmed_sample_instructions": 2036,
+      "selected_instructions": 658,
+      "base": 14
+    },
+    {
+      "id": "scored_0336",
+      "sample_instructions": 1613,
+      "trimmed_sample_instructions": 1613,
+      "selected_instructions": 500,
+      "base": 15
+    },
+    {
+      "id": "scored_0337",
+      "sample_instructions": 1237,
+      "trimmed_sample_instructions": 1237,
+      "selected_instructions": 389,
+      "base": 15
+    },
+    {
+      "id": "scored_0338",
+      "sample_instructions": 1813,
+      "trimmed_sample_instructions": 1813,
+      "selected_instructions": 559,
+      "base": 16
+    },
+    {
+      "id": "scored_0339",
+      "sample_instructions": 918,
+      "trimmed_sample_instructions": 918,
+      "selected_instructions": 297,
+      "base": 15
+    },
+    {
+      "id": "scored_0340",
+      "sample_instructions": 1375,
+      "trimmed_sample_instructions": 1375,
+      "selected_instructions": 424,
+      "base": 17
+    },
+    {
+      "id": "scored_0341",
+      "sample_instructions": 1376,
+      "trimmed_sample_instructions": 1376,
+      "selected_instructions": 439,
+      "base": 15
+    },
+    {
+      "id": "scored_0342",
+      "sample_instructions": 2257,
+      "trimmed_sample_instructions": 2257,
+      "selected_instructions": 686,
+      "base": 18
+    },
+    {
+      "id": "scored_0343",
+      "sample_instructions": 1151,
+      "trimmed_sample_instructions": 1151,
+      "selected_instructions": 340,
+      "base": 18
+    },
+    {
+      "id": "scored_0344",
+      "sample_instructions": 1617,
+      "trimmed_sample_instructions": 1617,
+      "selected_instructions": 497,
+      "base": 19
+    },
+    {
+      "id": "scored_0345",
+      "sample_instructions": 1993,
+      "trimmed_sample_instructions": 1993,
+      "selected_instructions": 654,
+      "base": 15
+    },
+    {
+      "id": "scored_0346",
+      "sample_instructions": 1750,
+      "trimmed_sample_instructions": 1750,
+      "selected_instructions": 540,
+      "base": 16
+    },
+    {
+      "id": "scored_0347",
+      "sample_instructions": 1261,
+      "trimmed_sample_instructions": 1261,
+      "selected_instructions": 377,
+      "base": 19
+    },
+    {
+      "id": "scored_0348",
+      "sample_instructions": 7,
+      "trimmed_sample_instructions": 7,
+      "selected_instructions": 4,
+      "base": 3
+    },
+    {
+      "id": "scored_0349",
+      "sample_instructions": 1933,
+      "trimmed_sample_instructions": 1933,
+      "selected_instructions": 594,
+      "base": 17
+    },
+    {
+      "id": "scored_0350",
+      "sample_instructions": 481,
+      "trimmed_sample_instructions": 481,
+      "selected_instructions": 141,
+      "base": 32
+    },
+    {
+      "id": "scored_0351",
+      "sample_instructions": 1695,
+      "trimmed_sample_instructions": 1695,
+      "selected_instructions": 522,
+      "base": 14
+    },
+    {
+      "id": "scored_0352",
+      "sample_instructions": 2239,
+      "trimmed_sample_instructions": 2239,
+      "selected_instructions": 716,
+      "base": 16
+    },
+    {
+      "id": "scored_0353",
+      "sample_instructions": 1429,
+      "trimmed_sample_instructions": 1429,
+      "selected_instructions": 427,
+      "base": 19
+    },
+    {
+      "id": "scored_0354",
+      "sample_instructions": 1896,
+      "trimmed_sample_instructions": 1896,
+      "selected_instructions": 599,
+      "base": 16
+    },
+    {
+      "id": "scored_0355",
+      "sample_instructions": 1191,
+      "trimmed_sample_instructions": 1191,
+      "selected_instructions": 367,
+      "base": 18
+    },
+    {
+      "id": "scored_0356",
+      "sample_instructions": 826,
+      "trimmed_sample_instructions": 826,
+      "selected_instructions": 259,
+      "base": 13
+    },
+    {
+      "id": "scored_0357",
+      "sample_instructions": 2359,
+      "trimmed_sample_instructions": 2359,
+      "selected_instructions": 758,
+      "base": 15
+    },
+    {
+      "id": "scored_0358",
+      "sample_instructions": 1905,
+      "trimmed_sample_instructions": 1905,
+      "selected_instructions": 581,
+      "base": 18
+    },
+    {
+      "id": "scored_0359",
+      "sample_instructions": 1282,
+      "trimmed_sample_instructions": 1282,
+      "selected_instructions": 410,
+      "base": 13
+    },
+    {
+      "id": "scored_0360",
+      "sample_instructions": 1312,
+      "trimmed_sample_instructions": 1312,
+      "selected_instructions": 416,
+      "base": 15
+    },
+    {
+      "id": "scored_0361",
+      "sample_instructions": 2000,
+      "trimmed_sample_instructions": 2000,
+      "selected_instructions": 656,
+      "base": 15
+    },
+    {
+      "id": "scored_0362",
+      "sample_instructions": 1258,
+      "trimmed_sample_instructions": 1258,
+      "selected_instructions": 372,
+      "base": 19
+    },
+    {
+      "id": "scored_0363",
+      "sample_instructions": 1613,
+      "trimmed_sample_instructions": 1613,
+      "selected_instructions": 502,
+      "base": 17
+    },
+    {
+      "id": "scored_0364",
+      "sample_instructions": 2123,
+      "trimmed_sample_instructions": 2123,
+      "selected_instructions": 691,
+      "base": 15
+    },
+    {
+      "id": "scored_0365",
+      "sample_instructions": 9,
+      "trimmed_sample_instructions": 9,
+      "selected_instructions": 8,
+      "base": 8
+    },
+    {
+      "id": "scored_0366",
+      "sample_instructions": 1305,
+      "trimmed_sample_instructions": 1305,
+      "selected_instructions": 402,
+      "base": 17
+    },
+    {
+      "id": "scored_0367",
+      "sample_instructions": 1217,
+      "trimmed_sample_instructions": 1217,
+      "selected_instructions": 369,
+      "base": 17
+    },
+    {
+      "id": "scored_0368",
+      "sample_instructions": 366,
+      "trimmed_sample_instructions": 366,
+      "selected_instructions": 366,
+      "base": null
+    },
+    {
+      "id": "scored_0369",
+      "sample_instructions": 2407,
+      "trimmed_sample_instructions": 2407,
+      "selected_instructions": 768,
+      "base": 16
+    },
+    {
+      "id": "scored_0370",
+      "sample_instructions": 2745,
+      "trimmed_sample_instructions": 2745,
+      "selected_instructions": 866,
+      "base": 16
+    },
+    {
+      "id": "scored_0371",
+      "sample_instructions": 1651,
+      "trimmed_sample_instructions": 1651,
+      "selected_instructions": 530,
+      "base": 14
+    },
+    {
+      "id": "scored_0372",
+      "sample_instructions": 1186,
+      "trimmed_sample_instructions": 1186,
+      "selected_instructions": 362,
+      "base": 18
+    },
+    {
+      "id": "scored_0373",
+      "sample_instructions": 2410,
+      "trimmed_sample_instructions": 2410,
+      "selected_instructions": 733,
+      "base": 17
+    },
+    {
+      "id": "scored_0374",
+      "sample_instructions": 2392,
+      "trimmed_sample_instructions": 2392,
+      "selected_instructions": 774,
+      "base": 15
+    },
+    {
+      "id": "scored_0375",
+      "sample_instructions": 2183,
+      "trimmed_sample_instructions": 2183,
+      "selected_instructions": 698,
+      "base": 15
+    },
+    {
+      "id": "scored_0376",
+      "sample_instructions": 165,
+      "trimmed_sample_instructions": 165,
+      "selected_instructions": 62,
+      "base": 16
+    },
+    {
+      "id": "scored_0377",
+      "sample_instructions": 862,
+      "trimmed_sample_instructions": 862,
+      "selected_instructions": 312,
+      "base": 10
+    },
+    {
+      "id": "scored_0378",
+      "sample_instructions": 783,
+      "trimmed_sample_instructions": 783,
+      "selected_instructions": 220,
+      "base": 29
+    },
+    {
+      "id": "scored_0379",
+      "sample_instructions": 1191,
+      "trimmed_sample_instructions": 1191,
+      "selected_instructions": 370,
+      "base": 14
+    },
+    {
+      "id": "scored_0380",
+      "sample_instructions": 1646,
+      "trimmed_sample_instructions": 1646,
+      "selected_instructions": 525,
+      "base": 15
+    },
+    {
+      "id": "scored_0381",
+      "sample_instructions": 2034,
+      "trimmed_sample_instructions": 2034,
+      "selected_instructions": 614,
+      "base": 18
+    },
+    {
+      "id": "scored_0382",
+      "sample_instructions": 1469,
+      "trimmed_sample_instructions": 1469,
+      "selected_instructions": 449,
+      "base": 18
+    },
+    {
+      "id": "scored_0383",
+      "sample_instructions": 1679,
+      "trimmed_sample_instructions": 1679,
+      "selected_instructions": 534,
+      "base": 15
+    },
+    {
+      "id": "scored_0384",
+      "sample_instructions": 1475,
+      "trimmed_sample_instructions": 1475,
+      "selected_instructions": 452,
+      "base": 19
+    },
+    {
+      "id": "scored_0385",
+      "sample_instructions": 1683,
+      "trimmed_sample_instructions": 1683,
+      "selected_instructions": 515,
+      "base": 18
+    },
+    {
+      "id": "scored_0386",
+      "sample_instructions": 1960,
+      "trimmed_sample_instructions": 1960,
+      "selected_instructions": 615,
+      "base": 17
+    },
+    {
+      "id": "scored_0387",
+      "sample_instructions": 189,
+      "trimmed_sample_instructions": 189,
+      "selected_instructions": 62,
+      "base": 16
+    },
+    {
+      "id": "scored_0388",
+      "sample_instructions": 146,
+      "trimmed_sample_instructions": 146,
+      "selected_instructions": 57,
+      "base": 16
+    },
+    {
+      "id": "scored_0389",
+      "sample_instructions": 1747,
+      "trimmed_sample_instructions": 1747,
+      "selected_instructions": 541,
+      "base": 16
+    },
+    {
+      "id": "scored_0390",
+      "sample_instructions": 1268,
+      "trimmed_sample_instructions": 1268,
+      "selected_instructions": 372,
+      "base": 18
+    },
+    {
+      "id": "scored_0391",
+      "sample_instructions": 2247,
+      "trimmed_sample_instructions": 2247,
+      "selected_instructions": 691,
+      "base": 18
+    },
+    {
+      "id": "scored_0392",
+      "sample_instructions": 1159,
+      "trimmed_sample_instructions": 1159,
+      "selected_instructions": 350,
+      "base": 19
+    },
+    {
+      "id": "scored_0393",
+      "sample_instructions": 197,
+      "trimmed_sample_instructions": 197,
+      "selected_instructions": 73,
+      "base": 16
+    },
+    {
+      "id": "scored_0394",
+      "sample_instructions": 1513,
+      "trimmed_sample_instructions": 1513,
+      "selected_instructions": 492,
+      "base": 15
+    },
+    {
+      "id": "scored_0395",
+      "sample_instructions": 878,
+      "trimmed_sample_instructions": 878,
+      "selected_instructions": 288,
+      "base": 13
+    },
+    {
+      "id": "scored_0396",
+      "sample_instructions": 291,
+      "trimmed_sample_instructions": 291,
+      "selected_instructions": 94,
+      "base": 34
+    },
+    {
+      "id": "scored_0397",
+      "sample_instructions": 1908,
+      "trimmed_sample_instructions": 1908,
+      "selected_instructions": 589,
+      "base": 17
+    },
+    {
+      "id": "scored_0398",
+      "sample_instructions": 2030,
+      "trimmed_sample_instructions": 2030,
+      "selected_instructions": 618,
+      "base": 19
+    },
+    {
+      "id": "scored_0399",
+      "sample_instructions": 168,
+      "trimmed_sample_instructions": 168,
+      "selected_instructions": 168,
+      "base": null
+    },
+    {
+      "id": "scored_0400",
+      "sample_instructions": 2266,
+      "trimmed_sample_instructions": 2266,
+      "selected_instructions": 721,
+      "base": 16
+    },
+    {
+      "id": "scored_0401",
+      "sample_instructions": 184,
+      "trimmed_sample_instructions": 184,
+      "selected_instructions": 69,
+      "base": 12
+    },
+    {
+      "id": "scored_0402",
+      "sample_instructions": 911,
+      "trimmed_sample_instructions": 911,
+      "selected_instructions": 272,
+      "base": 16
+    },
+    {
+      "id": "scored_0403",
+      "sample_instructions": 2378,
+      "trimmed_sample_instructions": 2378,
+      "selected_instructions": 778,
+      "base": 15
+    },
+    {
+      "id": "scored_0404",
+      "sample_instructions": 1095,
+      "trimmed_sample_instructions": 1095,
+      "selected_instructions": 350,
+      "base": 15
+    },
+    {
+      "id": "scored_0405",
+      "sample_instructions": 2718,
+      "trimmed_sample_instructions": 2718,
+      "selected_instructions": 864,
+      "base": 16
+    },
+    {
+      "id": "scored_0406",
+      "sample_instructions": 1494,
+      "trimmed_sample_instructions": 1494,
+      "selected_instructions": 461,
+      "base": 16
+    },
+    {
+      "id": "scored_0407",
+      "sample_instructions": 1641,
+      "trimmed_sample_instructions": 1641,
+      "selected_instructions": 525,
+      "base": 15
+    },
+    {
+      "id": "scored_0408",
+      "sample_instructions": 1746,
+      "trimmed_sample_instructions": 1746,
+      "selected_instructions": 558,
+      "base": 15
+    },
+    {
+      "id": "scored_0409",
+      "sample_instructions": 170,
+      "trimmed_sample_instructions": 170,
+      "selected_instructions": 56,
+      "base": 16
+    },
+    {
+      "id": "scored_0410",
+      "sample_instructions": 1797,
+      "trimmed_sample_instructions": 1797,
+      "selected_instructions": 558,
+      "base": 16
+    },
+    {
+      "id": "scored_0411",
+      "sample_instructions": 1823,
+      "trimmed_sample_instructions": 1823,
+      "selected_instructions": 557,
+      "base": 16
+    },
+    {
+      "id": "scored_0412",
+      "sample_instructions": 1766,
+      "trimmed_sample_instructions": 1766,
+      "selected_instructions": 538,
+      "base": 17
+    },
+    {
+      "id": "scored_0413",
+      "sample_instructions": 1546,
+      "trimmed_sample_instructions": 1546,
+      "selected_instructions": 469,
+      "base": 18
+    },
+    {
+      "id": "scored_0414",
+      "sample_instructions": 1569,
+      "trimmed_sample_instructions": 1569,
+      "selected_instructions": 499,
+      "base": 15
+    },
+    {
+      "id": "scored_0415",
+      "sample_instructions": 1522,
+      "trimmed_sample_instructions": 1522,
+      "selected_instructions": 463,
+      "base": 17
+    },
+    {
+      "id": "scored_0416",
+      "sample_instructions": 2023,
+      "trimmed_sample_instructions": 2023,
+      "selected_instructions": 647,
+      "base": 16
+    },
+    {
+      "id": "scored_0417",
+      "sample_instructions": 1668,
+      "trimmed_sample_instructions": 1668,
+      "selected_instructions": 512,
+      "base": 18
+    },
+    {
+      "id": "scored_0418",
+      "sample_instructions": 1354,
+      "trimmed_sample_instructions": 1354,
+      "selected_instructions": 411,
+      "base": 16
+    },
+    {
+      "id": "scored_0419",
+      "sample_instructions": 168,
+      "trimmed_sample_instructions": 168,
+      "selected_instructions": 63,
+      "base": 10
+    },
+    {
+      "id": "scored_0420",
+      "sample_instructions": 1667,
+      "trimmed_sample_instructions": 1667,
+      "selected_instructions": 511,
+      "base": 16
+    },
+    {
+      "id": "scored_0421",
+      "sample_instructions": 1874,
+      "trimmed_sample_instructions": 1874,
+      "selected_instructions": 584,
+      "base": 18
+    },
+    {
+      "id": "scored_0422",
+      "sample_instructions": 1636,
+      "trimmed_sample_instructions": 1636,
+      "selected_instructions": 493,
+      "base": 18
+    },
+    {
+      "id": "scored_0423",
+      "sample_instructions": 921,
+      "trimmed_sample_instructions": 921,
+      "selected_instructions": 274,
+      "base": 19
+    },
+    {
+      "id": "scored_0424",
+      "sample_instructions": 2361,
+      "trimmed_sample_instructions": 2361,
+      "selected_instructions": 738,
+      "base": 16
+    },
+    {
+      "id": "scored_0425",
+      "sample_instructions": 225,
+      "trimmed_sample_instructions": 225,
+      "selected_instructions": 77,
+      "base": 16
+    },
+    {
+      "id": "scored_0426",
+      "sample_instructions": 1389,
+      "trimmed_sample_instructions": 1389,
+      "selected_instructions": 408,
+      "base": 19
+    },
+    {
+      "id": "scored_0427",
+      "sample_instructions": 1954,
+      "trimmed_sample_instructions": 1954,
+      "selected_instructions": 644,
+      "base": 14
+    },
+    {
+      "id": "scored_0428",
+      "sample_instructions": 2299,
+      "trimmed_sample_instructions": 2299,
+      "selected_instructions": 734,
+      "base": 16
+    },
+    {
+      "id": "scored_0429",
+      "sample_instructions": 1142,
+      "trimmed_sample_instructions": 1142,
+      "selected_instructions": 369,
+      "base": 14
+    },
+    {
+      "id": "scored_0430",
+      "sample_instructions": 862,
+      "trimmed_sample_instructions": 862,
+      "selected_instructions": 259,
+      "base": 18
+    },
+    {
+      "id": "scored_0431",
+      "sample_instructions": 804,
+      "trimmed_sample_instructions": 804,
+      "selected_instructions": 240,
+      "base": 19
+    },
+    {
+      "id": "scored_0432",
+      "sample_instructions": 1484,
+      "trimmed_sample_instructions": 1484,
+      "selected_instructions": 441,
+      "base": 19
+    },
+    {
+      "id": "scored_0433",
+      "sample_instructions": 1395,
+      "trimmed_sample_instructions": 1395,
+      "selected_instructions": 441,
+      "base": 15
+    },
+    {
+      "id": "scored_0434",
+      "sample_instructions": 1044,
+      "trimmed_sample_instructions": 1044,
+      "selected_instructions": 319,
+      "base": 18
+    },
+    {
+      "id": "scored_0435",
+      "sample_instructions": 1683,
+      "trimmed_sample_instructions": 1683,
+      "selected_instructions": 514,
+      "base": 18
+    },
+    {
+      "id": "scored_0436",
+      "sample_instructions": 2070,
+      "trimmed_sample_instructions": 2070,
+      "selected_instructions": 650,
+      "base": 15
+    },
+    {
+      "id": "scored_0437",
+      "sample_instructions": 1969,
+      "trimmed_sample_instructions": 1969,
+      "selected_instructions": 624,
+      "base": 17
+    },
+    {
+      "id": "scored_0438",
+      "sample_instructions": 2067,
+      "trimmed_sample_instructions": 2067,
+      "selected_instructions": 625,
+      "base": 19
+    },
+    {
+      "id": "scored_0439",
+      "sample_instructions": 2110,
+      "trimmed_sample_instructions": 2110,
+      "selected_instructions": 668,
+      "base": 15
+    },
+    {
+      "id": "scored_0440",
+      "sample_instructions": 1987,
+      "trimmed_sample_instructions": 1987,
+      "selected_instructions": 640,
+      "base": 15
+    },
+    {
+      "id": "scored_0441",
+      "sample_instructions": 1832,
+      "trimmed_sample_instructions": 1832,
+      "selected_instructions": 548,
+      "base": 19
+    },
+    {
+      "id": "scored_0442",
+      "sample_instructions": 1832,
+      "trimmed_sample_instructions": 1832,
+      "selected_instructions": 540,
+      "base": 18
+    },
+    {
+      "id": "scored_0443",
+      "sample_instructions": 225,
+      "trimmed_sample_instructions": 225,
+      "selected_instructions": 79,
+      "base": 16
+    },
+    {
+      "id": "scored_0444",
+      "sample_instructions": 2471,
+      "trimmed_sample_instructions": 2471,
+      "selected_instructions": 740,
+      "base": 19
+    },
+    {
+      "id": "scored_0445",
+      "sample_instructions": 2335,
+      "trimmed_sample_instructions": 2335,
+      "selected_instructions": 756,
+      "base": 15
+    },
+    {
+      "id": "scored_0446",
+      "sample_instructions": 2458,
+      "trimmed_sample_instructions": 2458,
+      "selected_instructions": 731,
+      "base": 19
+    },
+    {
+      "id": "scored_0447",
+      "sample_instructions": 2320,
+      "trimmed_sample_instructions": 2320,
+      "selected_instructions": 729,
+      "base": 15
+    },
+    {
+      "id": "scored_0448",
+      "sample_instructions": 2074,
+      "trimmed_sample_instructions": 2074,
+      "selected_instructions": 612,
+      "base": 18
+    },
+    {
+      "id": "scored_0449",
+      "sample_instructions": 919,
+      "trimmed_sample_instructions": 919,
+      "selected_instructions": 280,
+      "base": 16
+    },
+    {
+      "id": "scored_0450",
+      "sample_instructions": 2816,
+      "trimmed_sample_instructions": 2816,
+      "selected_instructions": 922,
+      "base": 15
+    },
+    {
+      "id": "scored_0451",
+      "sample_instructions": 1210,
+      "trimmed_sample_instructions": 1210,
+      "selected_instructions": 378,
+      "base": 16
+    },
+    {
+      "id": "scored_0452",
+      "sample_instructions": 2040,
+      "trimmed_sample_instructions": 2040,
+      "selected_instructions": 610,
+      "base": 19
+    },
+    {
+      "id": "scored_0453",
+      "sample_instructions": 1771,
+      "trimmed_sample_instructions": 1771,
+      "selected_instructions": 563,
+      "base": 14
+    },
+    {
+      "id": "scored_0454",
+      "sample_instructions": 2014,
+      "trimmed_sample_instructions": 2014,
+      "selected_instructions": 615,
+      "base": 19
+    },
+    {
+      "id": "scored_0455",
+      "sample_instructions": 211,
+      "trimmed_sample_instructions": 211,
+      "selected_instructions": 75,
+      "base": 16
+    },
+    {
+      "id": "scored_0456",
+      "sample_instructions": 1211,
+      "trimmed_sample_instructions": 1211,
+      "selected_instructions": 383,
+      "base": 16
+    },
+    {
+      "id": "scored_0457",
+      "sample_instructions": 1714,
+      "trimmed_sample_instructions": 1714,
+      "selected_instructions": 522,
+      "base": 17
+    },
+    {
+      "id": "scored_0458",
+      "sample_instructions": 1521,
+      "trimmed_sample_instructions": 1521,
+      "selected_instructions": 447,
+      "base": 17
+    },
+    {
+      "id": "scored_0459",
+      "sample_instructions": 839,
+      "trimmed_sample_instructions": 839,
+      "selected_instructions": 241,
+      "base": 18
+    },
+    {
+      "id": "scored_0460",
+      "sample_instructions": 1658,
+      "trimmed_sample_instructions": 1658,
+      "selected_instructions": 500,
+      "base": 18
+    },
+    {
+      "id": "scored_0461",
+      "sample_instructions": 313,
+      "trimmed_sample_instructions": 313,
+      "selected_instructions": 93,
+      "base": 33
+    },
+    {
+      "id": "scored_0462",
+      "sample_instructions": 1193,
+      "trimmed_sample_instructions": 1193,
+      "selected_instructions": 349,
+      "base": 17
+    },
+    {
+      "id": "scored_0463",
+      "sample_instructions": 1059,
+      "trimmed_sample_instructions": 1059,
+      "selected_instructions": 325,
+      "base": 16
+    },
+    {
+      "id": "scored_0464",
+      "sample_instructions": 803,
+      "trimmed_sample_instructions": 803,
+      "selected_instructions": 235,
+      "base": 17
+    },
+    {
+      "id": "scored_0465",
+      "sample_instructions": 1829,
+      "trimmed_sample_instructions": 1829,
+      "selected_instructions": 557,
+      "base": 19
+    },
+    {
+      "id": "scored_0466",
+      "sample_instructions": 1866,
+      "trimmed_sample_instructions": 1866,
+      "selected_instructions": 568,
+      "base": 18
+    },
+    {
+      "id": "scored_0467",
+      "sample_instructions": 959,
+      "trimmed_sample_instructions": 959,
+      "selected_instructions": 289,
+      "base": 16
+    },
+    {
+      "id": "scored_0468",
+      "sample_instructions": 1531,
+      "trimmed_sample_instructions": 1531,
+      "selected_instructions": 468,
+      "base": 17
+    },
+    {
+      "id": "scored_0469",
+      "sample_instructions": 896,
+      "trimmed_sample_instructions": 896,
+      "selected_instructions": 262,
+      "base": 18
+    },
+    {
+      "id": "scored_0470",
+      "sample_instructions": 2600,
+      "trimmed_sample_instructions": 2600,
+      "selected_instructions": 823,
+      "base": 16
+    },
+    {
+      "id": "scored_0471",
+      "sample_instructions": 1011,
+      "trimmed_sample_instructions": 1011,
+      "selected_instructions": 303,
+      "base": 18
+    },
+    {
+      "id": "scored_0472",
+      "sample_instructions": 227,
+      "trimmed_sample_instructions": 227,
+      "selected_instructions": 227,
+      "base": null
+    },
+    {
+      "id": "scored_0473",
+      "sample_instructions": 177,
+      "trimmed_sample_instructions": 177,
+      "selected_instructions": 62,
+      "base": 12
+    },
+    {
+      "id": "scored_0474",
+      "sample_instructions": 819,
+      "trimmed_sample_instructions": 819,
+      "selected_instructions": 245,
+      "base": 16
+    },
+    {
+      "id": "scored_0475",
+      "sample_instructions": 2008,
+      "trimmed_sample_instructions": 2008,
+      "selected_instructions": 637,
+      "base": 16
+    },
+    {
+      "id": "scored_0476",
+      "sample_instructions": 2383,
+      "trimmed_sample_instructions": 2383,
+      "selected_instructions": 862,
+      "base": 11
+    },
+    {
+      "id": "scored_0477",
+      "sample_instructions": 1754,
+      "trimmed_sample_instructions": 1754,
+      "selected_instructions": 542,
+      "base": 18
+    },
+    {
+      "id": "scored_0478",
+      "sample_instructions": 704,
+      "trimmed_sample_instructions": 704,
+      "selected_instructions": 196,
+      "base": 32
+    },
+    {
+      "id": "scored_0479",
+      "sample_instructions": 1176,
+      "trimmed_sample_instructions": 1176,
+      "selected_instructions": 370,
+      "base": 15
+    },
+    {
+      "id": "scored_0480",
+      "sample_instructions": 1534,
+      "trimmed_sample_instructions": 1534,
+      "selected_instructions": 462,
+      "base": 17
+    },
+    {
+      "id": "scored_0481",
+      "sample_instructions": 1868,
+      "trimmed_sample_instructions": 1868,
+      "selected_instructions": 608,
+      "base": 15
+    },
+    {
+      "id": "scored_0482",
+      "sample_instructions": 1996,
+      "trimmed_sample_instructions": 1996,
+      "selected_instructions": 629,
+      "base": 16
+    },
+    {
+      "id": "scored_0483",
+      "sample_instructions": 1674,
+      "trimmed_sample_instructions": 1674,
+      "selected_instructions": 519,
+      "base": 18
+    },
+    {
+      "id": "scored_0484",
+      "sample_instructions": 1508,
+      "trimmed_sample_instructions": 1508,
+      "selected_instructions": 478,
+      "base": 16
+    },
+    {
+      "id": "scored_0485",
+      "sample_instructions": 3,
+      "trimmed_sample_instructions": 3,
+      "selected_instructions": 3,
+      "base": null
+    },
+    {
+      "id": "scored_0486",
+      "sample_instructions": 1121,
+      "trimmed_sample_instructions": 1121,
+      "selected_instructions": 327,
+      "base": 19
+    },
+    {
+      "id": "scored_0487",
+      "sample_instructions": 217,
+      "trimmed_sample_instructions": 217,
+      "selected_instructions": 75,
+      "base": 10
+    },
+    {
+      "id": "scored_0488",
+      "sample_instructions": 1489,
+      "trimmed_sample_instructions": 1489,
+      "selected_instructions": 472,
+      "base": 15
+    },
+    {
+      "id": "scored_0489",
+      "sample_instructions": 1484,
+      "trimmed_sample_instructions": 1484,
+      "selected_instructions": 444,
+      "base": 18
+    },
+    {
+      "id": "scored_0490",
+      "sample_instructions": 15,
+      "trimmed_sample_instructions": 15,
+      "selected_instructions": 10,
+      "base": 8
+    },
+    {
+      "id": "scored_0491",
+      "sample_instructions": 1974,
+      "trimmed_sample_instructions": 1974,
+      "selected_instructions": 640,
+      "base": 15
+    },
+    {
+      "id": "scored_0492",
+      "sample_instructions": 276,
+      "trimmed_sample_instructions": 276,
+      "selected_instructions": 92,
+      "base": 34
+    },
+    {
+      "id": "scored_0493",
+      "sample_instructions": 2474,
+      "trimmed_sample_instructions": 2474,
+      "selected_instructions": 805,
+      "base": 15
+    },
+    {
+      "id": "scored_0494",
+      "sample_instructions": 2392,
+      "trimmed_sample_instructions": 2392,
+      "selected_instructions": 777,
+      "base": 15
+    },
+    {
+      "id": "scored_0495",
+      "sample_instructions": 1374,
+      "trimmed_sample_instructions": 1374,
+      "selected_instructions": 437,
+      "base": 14
+    },
+    {
+      "id": "scored_0496",
+      "sample_instructions": 1475,
+      "trimmed_sample_instructions": 1475,
+      "selected_instructions": 449,
+      "base": 18
+    },
+    {
+      "id": "scored_0497",
+      "sample_instructions": 1891,
+      "trimmed_sample_instructions": 1891,
+      "selected_instructions": 572,
+      "base": 17
+    },
+    {
+      "id": "scored_0498",
+      "sample_instructions": 2086,
+      "trimmed_sample_instructions": 2086,
+      "selected_instructions": 656,
+      "base": 15
+    },
+    {
+      "id": "scored_0499",
+      "sample_instructions": 1943,
+      "trimmed_sample_instructions": 1943,
+      "selected_instructions": 607,
+      "base": 17
+    },
+    {
+      "id": "scored_0500",
+      "sample_instructions": 817,
+      "trimmed_sample_instructions": 817,
+      "selected_instructions": 817,
+      "base": null
+    },
+    {
+      "id": "scored_0501",
+      "sample_instructions": 1624,
+      "trimmed_sample_instructions": 1624,
+      "selected_instructions": 470,
+      "base": 18
+    },
+    {
+      "id": "scored_0502",
+      "sample_instructions": 1632,
+      "trimmed_sample_instructions": 1632,
+      "selected_instructions": 494,
+      "base": 19
+    },
+    {
+      "id": "scored_0503",
+      "sample_instructions": 793,
+      "trimmed_sample_instructions": 793,
+      "selected_instructions": 309,
+      "base": 8
+    },
+    {
+      "id": "scored_0504",
+      "sample_instructions": 1928,
+      "trimmed_sample_instructions": 1928,
+      "selected_instructions": 592,
+      "base": 17
+    },
+    {
+      "id": "scored_0505",
+      "sample_instructions": 1279,
+      "trimmed_sample_instructions": 1279,
+      "selected_instructions": 373,
+      "base": 19
+    },
+    {
+      "id": "scored_0506",
+      "sample_instructions": 1253,
+      "trimmed_sample_instructions": 1253,
+      "selected_instructions": 1253,
+      "base": null
+    },
+    {
+      "id": "scored_0507",
+      "sample_instructions": 1664,
+      "trimmed_sample_instructions": 1664,
+      "selected_instructions": 494,
+      "base": 19
+    },
+    {
+      "id": "scored_0508",
+      "sample_instructions": 2036,
+      "trimmed_sample_instructions": 2036,
+      "selected_instructions": 656,
+      "base": 15
+    },
+    {
+      "id": "scored_0509",
+      "sample_instructions": 1427,
+      "trimmed_sample_instructions": 1427,
+      "selected_instructions": 442,
+      "base": 16
+    },
+    {
+      "id": "scored_0510",
+      "sample_instructions": 910,
+      "trimmed_sample_instructions": 910,
+      "selected_instructions": 259,
+      "base": 19
+    },
+    {
+      "id": "scored_0511",
+      "sample_instructions": 2467,
+      "trimmed_sample_instructions": 2467,
+      "selected_instructions": 744,
+      "base": 19
+    },
+    {
+      "id": "scored_0512",
+      "sample_instructions": 1766,
+      "trimmed_sample_instructions": 1766,
+      "selected_instructions": 555,
+      "base": 15
+    },
+    {
+      "id": "scored_0513",
+      "sample_instructions": 1496,
+      "trimmed_sample_instructions": 1496,
+      "selected_instructions": 451,
+      "base": 19
+    },
+    {
+      "id": "scored_0514",
+      "sample_instructions": 2158,
+      "trimmed_sample_instructions": 2158,
+      "selected_instructions": 640,
+      "base": 18
+    },
+    {
+      "id": "scored_0515",
+      "sample_instructions": 307,
+      "trimmed_sample_instructions": 307,
+      "selected_instructions": 101,
+      "base": 16
+    },
+    {
+      "id": "scored_0516",
+      "sample_instructions": 1615,
+      "trimmed_sample_instructions": 1615,
+      "selected_instructions": 500,
+      "base": 16
+    },
+    {
+      "id": "scored_0517",
+      "sample_instructions": 1717,
+      "trimmed_sample_instructions": 1717,
+      "selected_instructions": 533,
+      "base": 15
+    },
+    {
+      "id": "scored_0518",
+      "sample_instructions": 1926,
+      "trimmed_sample_instructions": 1926,
+      "selected_instructions": 586,
+      "base": 18
+    },
+    {
+      "id": "scored_0519",
+      "sample_instructions": 909,
+      "trimmed_sample_instructions": 909,
+      "selected_instructions": 278,
+      "base": 15
+    },
+    {
+      "id": "scored_0520",
+      "sample_instructions": 1759,
+      "trimmed_sample_instructions": 1759,
+      "selected_instructions": 540,
+      "base": 17
+    },
+    {
+      "id": "scored_0521",
+      "sample_instructions": 1963,
+      "trimmed_sample_instructions": 1963,
+      "selected_instructions": 577,
+      "base": 19
+    },
+    {
+      "id": "scored_0522",
+      "sample_instructions": 820,
+      "trimmed_sample_instructions": 820,
+      "selected_instructions": 247,
+      "base": 18
+    },
+    {
+      "id": "scored_0523",
+      "sample_instructions": 1352,
+      "trimmed_sample_instructions": 1352,
+      "selected_instructions": 419,
+      "base": 17
+    },
+    {
+      "id": "scored_0524",
+      "sample_instructions": 1717,
+      "trimmed_sample_instructions": 1717,
+      "selected_instructions": 537,
+      "base": 16
+    },
+    {
+      "id": "scored_0525",
+      "sample_instructions": 1219,
+      "trimmed_sample_instructions": 1219,
+      "selected_instructions": 367,
+      "base": 19
+    },
+    {
+      "id": "scored_0526",
+      "sample_instructions": 2104,
+      "trimmed_sample_instructions": 2104,
+      "selected_instructions": 638,
+      "base": 18
+    },
+    {
+      "id": "scored_0527",
+      "sample_instructions": 2344,
+      "trimmed_sample_instructions": 2344,
+      "selected_instructions": 739,
+      "base": 16
+    },
+    {
+      "id": "scored_0528",
+      "sample_instructions": 1382,
+      "trimmed_sample_instructions": 1382,
+      "selected_instructions": 428,
+      "base": 17
+    },
+    {
+      "id": "scored_0529",
+      "sample_instructions": 1882,
+      "trimmed_sample_instructions": 1882,
+      "selected_instructions": 584,
+      "base": 17
+    },
+    {
+      "id": "scored_0530",
+      "sample_instructions": 1548,
+      "trimmed_sample_instructions": 1548,
+      "selected_instructions": 487,
+      "base": 16
+    },
+    {
+      "id": "scored_0531",
+      "sample_instructions": 2049,
+      "trimmed_sample_instructions": 2049,
+      "selected_instructions": 653,
+      "base": 15
+    },
+    {
+      "id": "scored_0532",
+      "sample_instructions": 774,
+      "trimmed_sample_instructions": 774,
+      "selected_instructions": 235,
+      "base": 15
+    },
+    {
+      "id": "scored_0533",
+      "sample_instructions": 1146,
+      "trimmed_sample_instructions": 1146,
+      "selected_instructions": 350,
+      "base": 17
+    },
+    {
+      "id": "scored_0534",
+      "sample_instructions": 1478,
+      "trimmed_sample_instructions": 1478,
+      "selected_instructions": 438,
+      "base": 18
+    },
+    {
+      "id": "scored_0535",
+      "sample_instructions": 1468,
+      "trimmed_sample_instructions": 1468,
+      "selected_instructions": 441,
+      "base": 19
+    },
+    {
+      "id": "scored_0536",
+      "sample_instructions": 2433,
+      "trimmed_sample_instructions": 2433,
+      "selected_instructions": 741,
+      "base": 19
+    },
+    {
+      "id": "scored_0537",
+      "sample_instructions": 5,
+      "trimmed_sample_instructions": 5,
+      "selected_instructions": 5,
+      "base": null
+    },
+    {
+      "id": "scored_0538",
+      "sample_instructions": 1759,
+      "trimmed_sample_instructions": 1759,
+      "selected_instructions": 539,
+      "base": 17
+    },
+    {
+      "id": "scored_0539",
+      "sample_instructions": 959,
+      "trimmed_sample_instructions": 959,
+      "selected_instructions": 280,
+      "base": 18
+    },
+    {
+      "id": "scored_0540",
+      "sample_instructions": 1746,
+      "trimmed_sample_instructions": 1746,
+      "selected_instructions": 540,
+      "base": 16
+    },
+    {
+      "id": "scored_0541",
+      "sample_instructions": 427,
+      "trimmed_sample_instructions": 427,
+      "selected_instructions": 131,
+      "base": 33
+    },
+    {
+      "id": "scored_0542",
+      "sample_instructions": 1213,
+      "trimmed_sample_instructions": 1213,
+      "selected_instructions": 387,
+      "base": 15
+    },
+    {
+      "id": "scored_0543",
+      "sample_instructions": 993,
+      "trimmed_sample_instructions": 993,
+      "selected_instructions": 295,
+      "base": 17
+    },
+    {
+      "id": "scored_0544",
+      "sample_instructions": 1761,
+      "trimmed_sample_instructions": 1761,
+      "selected_instructions": 541,
+      "base": 17
+    },
+    {
+      "id": "scored_0545",
+      "sample_instructions": 1200,
+      "trimmed_sample_instructions": 1200,
+      "selected_instructions": 358,
+      "base": 17
+    },
+    {
+      "id": "scored_0546",
+      "sample_instructions": 1540,
+      "trimmed_sample_instructions": 1540,
+      "selected_instructions": 468,
+      "base": 17
+    },
+    {
+      "id": "scored_0547",
+      "sample_instructions": 1108,
+      "trimmed_sample_instructions": 1108,
+      "selected_instructions": 345,
+      "base": 17
+    },
+    {
+      "id": "scored_0548",
+      "sample_instructions": 279,
+      "trimmed_sample_instructions": 279,
+      "selected_instructions": 92,
+      "base": 16
+    },
+    {
+      "id": "scored_0549",
+      "sample_instructions": 1094,
+      "trimmed_sample_instructions": 1094,
+      "selected_instructions": 334,
+      "base": 18
+    },
+    {
+      "id": "scored_0550",
+      "sample_instructions": 1553,
+      "trimmed_sample_instructions": 1553,
+      "selected_instructions": 447,
+      "base": 18
+    },
+    {
+      "id": "scored_0551",
+      "sample_instructions": 1823,
+      "trimmed_sample_instructions": 1823,
+      "selected_instructions": 556,
+      "base": 16
+    },
+    {
+      "id": "scored_0552",
+      "sample_instructions": 2247,
+      "trimmed_sample_instructions": 2247,
+      "selected_instructions": 716,
+      "base": 16
+    },
+    {
+      "id": "scored_0553",
+      "sample_instructions": 2010,
+      "trimmed_sample_instructions": 2010,
+      "selected_instructions": 639,
+      "base": 16
+    },
+    {
+      "id": "scored_0554",
+      "sample_instructions": 1202,
+      "trimmed_sample_instructions": 1202,
+      "selected_instructions": 360,
+      "base": 17
+    },
+    {
+      "id": "scored_0555",
+      "sample_instructions": 1496,
+      "trimmed_sample_instructions": 1496,
+      "selected_instructions": 458,
+      "base": 17
+    },
+    {
+      "id": "scored_0556",
+      "sample_instructions": 263,
+      "trimmed_sample_instructions": 263,
+      "selected_instructions": 88,
+      "base": 16
+    },
+    {
+      "id": "scored_0557",
+      "sample_instructions": 1346,
+      "trimmed_sample_instructions": 1346,
+      "selected_instructions": 386,
+      "base": 18
+    },
+    {
+      "id": "scored_0558",
+      "sample_instructions": 1198,
+      "trimmed_sample_instructions": 1198,
+      "selected_instructions": 369,
+      "base": 16
+    },
+    {
+      "id": "scored_0559",
+      "sample_instructions": 253,
+      "trimmed_sample_instructions": 253,
+      "selected_instructions": 85,
+      "base": 16
+    },
+    {
+      "id": "scored_0560",
+      "sample_instructions": 388,
+      "trimmed_sample_instructions": 388,
+      "selected_instructions": 109,
+      "base": 30
+    },
+    {
+      "id": "scored_0561",
+      "sample_instructions": 1021,
+      "trimmed_sample_instructions": 1021,
+      "selected_instructions": 318,
+      "base": 14
+    },
+    {
+      "id": "scored_0562",
+      "sample_instructions": 917,
+      "trimmed_sample_instructions": 917,
+      "selected_instructions": 294,
+      "base": 12
+    },
+    {
+      "id": "scored_0563",
+      "sample_instructions": 1031,
+      "trimmed_sample_instructions": 1031,
+      "selected_instructions": 313,
+      "base": 18
+    },
+    {
+      "id": "scored_0564",
+      "sample_instructions": 216,
+      "trimmed_sample_instructions": 216,
+      "selected_instructions": 79,
+      "base": 16
+    },
+    {
+      "id": "scored_0565",
+      "sample_instructions": 2233,
+      "trimmed_sample_instructions": 2233,
+      "selected_instructions": 682,
+      "base": 17
+    },
+    {
+      "id": "scored_0566",
+      "sample_instructions": 141,
+      "trimmed_sample_instructions": 141,
+      "selected_instructions": 56,
+      "base": 12
+    },
+    {
+      "id": "scored_0567",
+      "sample_instructions": 1900,
+      "trimmed_sample_instructions": 1900,
+      "selected_instructions": 583,
+      "base": 17
+    },
+    {
+      "id": "scored_0568",
+      "sample_instructions": 1370,
+      "trimmed_sample_instructions": 1370,
+      "selected_instructions": 417,
+      "base": 16
+    },
+    {
+      "id": "scored_0569",
+      "sample_instructions": 1688,
+      "trimmed_sample_instructions": 1688,
+      "selected_instructions": 523,
+      "base": 17
+    },
+    {
+      "id": "scored_0570",
+      "sample_instructions": 873,
+      "trimmed_sample_instructions": 873,
+      "selected_instructions": 873,
+      "base": null
+    },
+    {
+      "id": "scored_0571",
+      "sample_instructions": 1968,
+      "trimmed_sample_instructions": 1968,
+      "selected_instructions": 611,
+      "base": 17
+    },
+    {
+      "id": "scored_0572",
+      "sample_instructions": 2333,
+      "trimmed_sample_instructions": 2333,
+      "selected_instructions": 753,
+      "base": 15
+    },
+    {
+      "id": "scored_0573",
+      "sample_instructions": 1824,
+      "trimmed_sample_instructions": 1824,
+      "selected_instructions": 551,
+      "base": 19
+    },
+    {
+      "id": "scored_0574",
+      "sample_instructions": 1023,
+      "trimmed_sample_instructions": 1023,
+      "selected_instructions": 310,
+      "base": 17
+    },
+    {
+      "id": "scored_0575",
+      "sample_instructions": 1916,
+      "trimmed_sample_instructions": 1916,
+      "selected_instructions": 577,
+      "base": 17
+    },
+    {
+      "id": "scored_0576",
+      "sample_instructions": 1619,
+      "trimmed_sample_instructions": 1619,
+      "selected_instructions": 497,
+      "base": 18
+    },
+    {
+      "id": "scored_0577",
+      "sample_instructions": 1812,
+      "trimmed_sample_instructions": 1812,
+      "selected_instructions": 574,
+      "base": 16
+    },
+    {
+      "id": "scored_0578",
+      "sample_instructions": 1631,
+      "trimmed_sample_instructions": 1631,
+      "selected_instructions": 489,
+      "base": 17
+    },
+    {
+      "id": "scored_0579",
+      "sample_instructions": 1684,
+      "trimmed_sample_instructions": 1684,
+      "selected_instructions": 516,
+      "base": 16
+    },
+    {
+      "id": "scored_0580",
+      "sample_instructions": 2374,
+      "trimmed_sample_instructions": 2374,
+      "selected_instructions": 727,
+      "base": 16
+    },
+    {
+      "id": "scored_0581",
+      "sample_instructions": 2543,
+      "trimmed_sample_instructions": 2543,
+      "selected_instructions": 786,
+      "base": 18
+    },
+    {
+      "id": "scored_0582",
+      "sample_instructions": 1810,
+      "trimmed_sample_instructions": 1810,
+      "selected_instructions": 550,
+      "base": 18
+    },
+    {
+      "id": "scored_0583",
+      "sample_instructions": 302,
+      "trimmed_sample_instructions": 302,
+      "selected_instructions": 101,
+      "base": 33
+    },
+    {
+      "id": "scored_0584",
+      "sample_instructions": 407,
+      "trimmed_sample_instructions": 407,
+      "selected_instructions": 145,
+      "base": 10
+    },
+    {
+      "id": "scored_0585",
+      "sample_instructions": 1822,
+      "trimmed_sample_instructions": 1822,
+      "selected_instructions": 556,
+      "base": 16
+    },
+    {
+      "id": "scored_0586",
+      "sample_instructions": 848,
+      "trimmed_sample_instructions": 848,
+      "selected_instructions": 255,
+      "base": 17
+    },
+    {
+      "id": "scored_0587",
+      "sample_instructions": 1487,
+      "trimmed_sample_instructions": 1487,
+      "selected_instructions": 458,
+      "base": 17
+    },
+    {
+      "id": "scored_0588",
+      "sample_instructions": 1417,
+      "trimmed_sample_instructions": 1417,
+      "selected_instructions": 425,
+      "base": 19
+    },
+    {
+      "id": "scored_0589",
+      "sample_instructions": 804,
+      "trimmed_sample_instructions": 804,
+      "selected_instructions": 240,
+      "base": 18
+    },
+    {
+      "id": "scored_0590",
+      "sample_instructions": 1842,
+      "trimmed_sample_instructions": 1842,
+      "selected_instructions": 553,
+      "base": 17
+    },
+    {
+      "id": "scored_0591",
+      "sample_instructions": 1320,
+      "trimmed_sample_instructions": 1320,
+      "selected_instructions": 407,
+      "base": 16
+    },
+    {
+      "id": "scored_0592",
+      "sample_instructions": 2137,
+      "trimmed_sample_instructions": 2137,
+      "selected_instructions": 640,
+      "base": 19
+    },
+    {
+      "id": "scored_0593",
+      "sample_instructions": 2359,
+      "trimmed_sample_instructions": 2359,
+      "selected_instructions": 755,
+      "base": 14
+    },
+    {
+      "id": "scored_0594",
+      "sample_instructions": 2341,
+      "trimmed_sample_instructions": 2341,
+      "selected_instructions": 721,
+      "base": 17
+    },
+    {
+      "id": "scored_0595",
+      "sample_instructions": 1217,
+      "trimmed_sample_instructions": 1217,
+      "selected_instructions": 365,
+      "base": 19
+    },
+    {
+      "id": "scored_0596",
+      "sample_instructions": 1729,
+      "trimmed_sample_instructions": 1729,
+      "selected_instructions": 518,
+      "base": 19
+    },
+    {
+      "id": "scored_0597",
+      "sample_instructions": 12,
+      "trimmed_sample_instructions": 12,
+      "selected_instructions": 9,
+      "base": 8
+    },
+    {
+      "id": "scored_0598",
+      "sample_instructions": 803,
+      "trimmed_sample_instructions": 803,
+      "selected_instructions": 237,
+      "base": 19
+    },
+    {
+      "id": "scored_0599",
+      "sample_instructions": 2200,
+      "trimmed_sample_instructions": 2200,
+      "selected_instructions": 700,
+      "base": 15
+    },
+    {
+      "id": "scored_0600",
+      "sample_instructions": 9,
+      "trimmed_sample_instructions": 9,
+      "selected_instructions": 6,
+      "base": 5
+    },
+    {
+      "id": "scored_0601",
+      "sample_instructions": 1173,
+      "trimmed_sample_instructions": 1173,
+      "selected_instructions": 339,
+      "base": 18
+    },
+    {
+      "id": "scored_0602",
+      "sample_instructions": 1149,
+      "trimmed_sample_instructions": 1149,
+      "selected_instructions": 435,
+      "base": 10
+    },
+    {
+      "id": "scored_0603",
+      "sample_instructions": 1696,
+      "trimmed_sample_instructions": 1696,
+      "selected_instructions": 547,
+      "base": 14
+    },
+    {
+      "id": "scored_0604",
+      "sample_instructions": 1754,
+      "trimmed_sample_instructions": 1754,
+      "selected_instructions": 556,
+      "base": 16
+    },
+    {
+      "id": "scored_0605",
+      "sample_instructions": 1663,
+      "trimmed_sample_instructions": 1663,
+      "selected_instructions": 515,
+      "base": 16
+    },
+    {
+      "id": "scored_0606",
+      "sample_instructions": 1716,
+      "trimmed_sample_instructions": 1716,
+      "selected_instructions": 547,
+      "base": 15
+    },
+    {
+      "id": "scored_0607",
+      "sample_instructions": 1279,
+      "trimmed_sample_instructions": 1279,
+      "selected_instructions": 390,
+      "base": 19
+    },
+    {
+      "id": "scored_0608",
+      "sample_instructions": 1484,
+      "trimmed_sample_instructions": 1484,
+      "selected_instructions": 448,
+      "base": 18
+    },
+    {
+      "id": "scored_0609",
+      "sample_instructions": 1540,
+      "trimmed_sample_instructions": 1540,
+      "selected_instructions": 467,
+      "base": 17
+    },
+    {
+      "id": "scored_0610",
+      "sample_instructions": 2730,
+      "trimmed_sample_instructions": 2730,
+      "selected_instructions": 851,
+      "base": 16
+    },
+    {
+      "id": "scored_0611",
+      "sample_instructions": 238,
+      "trimmed_sample_instructions": 238,
+      "selected_instructions": 87,
+      "base": 12
+    },
+    {
+      "id": "scored_0612",
+      "sample_instructions": 2658,
+      "trimmed_sample_instructions": 2658,
+      "selected_instructions": 833,
+      "base": 17
+    },
+    {
+      "id": "scored_0613",
+      "sample_instructions": 1111,
+      "trimmed_sample_instructions": 1111,
+      "selected_instructions": 337,
+      "base": 18
+    },
+    {
+      "id": "scored_0614",
+      "sample_instructions": 126,
+      "trimmed_sample_instructions": 126,
+      "selected_instructions": 49,
+      "base": 10
+    },
+    {
+      "id": "scored_0615",
+      "sample_instructions": 1128,
+      "trimmed_sample_instructions": 1128,
+      "selected_instructions": 339,
+      "base": 16
+    },
+    {
+      "id": "scored_0616",
+      "sample_instructions": 1728,
+      "trimmed_sample_instructions": 1728,
+      "selected_instructions": 531,
+      "base": 19
+    },
+    {
+      "id": "scored_0617",
+      "sample_instructions": 1304,
+      "trimmed_sample_instructions": 1304,
+      "selected_instructions": 359,
+      "base": 18
+    },
+    {
+      "id": "scored_0618",
+      "sample_instructions": 1028,
+      "trimmed_sample_instructions": 1028,
+      "selected_instructions": 369,
+      "base": 10
+    },
+    {
+      "id": "scored_0619",
+      "sample_instructions": 1811,
+      "trimmed_sample_instructions": 1811,
+      "selected_instructions": 541,
+      "base": 19
+    },
+    {
+      "id": "scored_0620",
+      "sample_instructions": 298,
+      "trimmed_sample_instructions": 298,
+      "selected_instructions": 93,
+      "base": 16
+    },
+    {
+      "id": "scored_0621",
+      "sample_instructions": 1708,
+      "trimmed_sample_instructions": 1708,
+      "selected_instructions": 547,
+      "base": 15
+    },
+    {
+      "id": "scored_0622",
+      "sample_instructions": 1805,
+      "trimmed_sample_instructions": 1805,
+      "selected_instructions": 553,
+      "base": 17
+    },
+    {
+      "id": "scored_0623",
+      "sample_instructions": 758,
+      "trimmed_sample_instructions": 758,
+      "selected_instructions": 226,
+      "base": 18
+    },
+    {
+      "id": "scored_0624",
+      "sample_instructions": 1172,
+      "trimmed_sample_instructions": 1172,
+      "selected_instructions": 361,
+      "base": 18
+    },
+    {
+      "id": "scored_0625",
+      "sample_instructions": 897,
+      "trimmed_sample_instructions": 897,
+      "selected_instructions": 270,
+      "base": 18
+    },
+    {
+      "id": "scored_0626",
+      "sample_instructions": 1786,
+      "trimmed_sample_instructions": 1786,
+      "selected_instructions": 545,
+      "base": 18
+    },
+    {
+      "id": "scored_0627",
+      "sample_instructions": 1589,
+      "trimmed_sample_instructions": 1589,
+      "selected_instructions": 500,
+      "base": 16
+    },
+    {
+      "id": "scored_0628",
+      "sample_instructions": 2066,
+      "trimmed_sample_instructions": 2066,
+      "selected_instructions": 617,
+      "base": 19
+    },
+    {
+      "id": "scored_0629",
+      "sample_instructions": 1620,
+      "trimmed_sample_instructions": 1620,
+      "selected_instructions": 511,
+      "base": 16
+    },
+    {
+      "id": "scored_0630",
+      "sample_instructions": 318,
+      "trimmed_sample_instructions": 318,
+      "selected_instructions": 91,
+      "base": 16
+    },
+    {
+      "id": "scored_0631",
+      "sample_instructions": 1794,
+      "trimmed_sample_instructions": 1794,
+      "selected_instructions": 728,
+      "base": 8
+    },
+    {
+      "id": "scored_0632",
+      "sample_instructions": 1969,
+      "trimmed_sample_instructions": 1969,
+      "selected_instructions": 620,
+      "base": 16
+    },
+    {
+      "id": "scored_0633",
+      "sample_instructions": 1669,
+      "trimmed_sample_instructions": 1669,
+      "selected_instructions": 514,
+      "base": 18
+    },
+    {
+      "id": "scored_0634",
+      "sample_instructions": 1667,
+      "trimmed_sample_instructions": 1667,
+      "selected_instructions": 511,
+      "base": 16
+    },
+    {
+      "id": "scored_0635",
+      "sample_instructions": 272,
+      "trimmed_sample_instructions": 272,
+      "selected_instructions": 93,
+      "base": 16
+    },
+    {
+      "id": "scored_0636",
+      "sample_instructions": 2529,
+      "trimmed_sample_instructions": 2529,
+      "selected_instructions": 797,
+      "base": 18
+    },
+    {
+      "id": "scored_0637",
+      "sample_instructions": 303,
+      "trimmed_sample_instructions": 303,
+      "selected_instructions": 98,
+      "base": 16
+    },
+    {
+      "id": "scored_0638",
+      "sample_instructions": 2752,
+      "trimmed_sample_instructions": 2752,
+      "selected_instructions": 861,
+      "base": 16
+    },
+    {
+      "id": "scored_0639",
+      "sample_instructions": 1296,
+      "trimmed_sample_instructions": 1296,
+      "selected_instructions": 403,
+      "base": 17
+    },
+    {
+      "id": "scored_0640",
+      "sample_instructions": 2117,
+      "trimmed_sample_instructions": 2117,
+      "selected_instructions": 639,
+      "base": 19
+    },
+    {
+      "id": "scored_0641",
+      "sample_instructions": 1280,
+      "trimmed_sample_instructions": 1280,
+      "selected_instructions": 395,
+      "base": 16
+    },
+    {
+      "id": "scored_0642",
+      "sample_instructions": 1274,
+      "trimmed_sample_instructions": 1274,
+      "selected_instructions": 394,
+      "base": 16
+    },
+    {
+      "id": "scored_0643",
+      "sample_instructions": 2127,
+      "trimmed_sample_instructions": 2127,
+      "selected_instructions": 703,
+      "base": 15
+    },
+    {
+      "id": "scored_0644",
+      "sample_instructions": 1425,
+      "trimmed_sample_instructions": 1425,
+      "selected_instructions": 432,
+      "base": 17
+    },
+    {
+      "id": "scored_0645",
+      "sample_instructions": 1949,
+      "trimmed_sample_instructions": 1949,
+      "selected_instructions": 617,
+      "base": 16
+    },
+    {
+      "id": "scored_0646",
+      "sample_instructions": 1996,
+      "trimmed_sample_instructions": 1996,
+      "selected_instructions": 633,
+      "base": 15
+    },
+    {
+      "id": "scored_0647",
+      "sample_instructions": 2046,
+      "trimmed_sample_instructions": 2046,
+      "selected_instructions": 618,
+      "base": 19
+    },
+    {
+      "id": "scored_0648",
+      "sample_instructions": 1018,
+      "trimmed_sample_instructions": 1018,
+      "selected_instructions": 309,
+      "base": 17
+    },
+    {
+      "id": "scored_0649",
+      "sample_instructions": 1238,
+      "trimmed_sample_instructions": 1238,
+      "selected_instructions": 395,
+      "base": 15
+    },
+    {
+      "id": "scored_0650",
+      "sample_instructions": 213,
+      "trimmed_sample_instructions": 213,
+      "selected_instructions": 79,
+      "base": 12
+    },
+    {
+      "id": "scored_0651",
+      "sample_instructions": 2035,
+      "trimmed_sample_instructions": 2035,
+      "selected_instructions": 639,
+      "base": 16
+    },
+    {
+      "id": "scored_0652",
+      "sample_instructions": 932,
+      "trimmed_sample_instructions": 932,
+      "selected_instructions": 290,
+      "base": 16
+    },
+    {
+      "id": "scored_0653",
+      "sample_instructions": 1857,
+      "trimmed_sample_instructions": 1857,
+      "selected_instructions": 601,
+      "base": 15
+    },
+    {
+      "id": "scored_0654",
+      "sample_instructions": 256,
+      "trimmed_sample_instructions": 256,
+      "selected_instructions": 89,
+      "base": 12
+    },
+    {
+      "id": "scored_0655",
+      "sample_instructions": 2624,
+      "trimmed_sample_instructions": 2624,
+      "selected_instructions": 830,
+      "base": 16
+    },
+    {
+      "id": "scored_0656",
+      "sample_instructions": 342,
+      "trimmed_sample_instructions": 342,
+      "selected_instructions": 94,
+      "base": 31
+    },
+    {
+      "id": "scored_0657",
+      "sample_instructions": 1017,
+      "trimmed_sample_instructions": 1017,
+      "selected_instructions": 314,
+      "base": 14
+    },
+    {
+      "id": "scored_0658",
+      "sample_instructions": 1751,
+      "trimmed_sample_instructions": 1751,
+      "selected_instructions": 535,
+      "base": 16
+    },
+    {
+      "id": "scored_0659",
+      "sample_instructions": 873,
+      "trimmed_sample_instructions": 873,
+      "selected_instructions": 272,
+      "base": 15
+    },
+    {
+      "id": "scored_0660",
+      "sample_instructions": 1749,
+      "trimmed_sample_instructions": 1749,
+      "selected_instructions": 537,
+      "base": 16
+    },
+    {
+      "id": "scored_0661",
+      "sample_instructions": 2348,
+      "trimmed_sample_instructions": 2348,
+      "selected_instructions": 754,
+      "base": 15
+    },
+    {
+      "id": "scored_0662",
+      "sample_instructions": 1754,
+      "trimmed_sample_instructions": 1754,
+      "selected_instructions": 537,
+      "base": 18
+    },
+    {
+      "id": "scored_0663",
+      "sample_instructions": 1852,
+      "trimmed_sample_instructions": 1852,
+      "selected_instructions": 563,
+      "base": 18
+    },
+    {
+      "id": "scored_0664",
+      "sample_instructions": 2120,
+      "trimmed_sample_instructions": 2120,
+      "selected_instructions": 642,
+      "base": 18
+    },
+    {
+      "id": "scored_0665",
+      "sample_instructions": 991,
+      "trimmed_sample_instructions": 991,
+      "selected_instructions": 301,
+      "base": 15
+    },
+    {
+      "id": "scored_0666",
+      "sample_instructions": 1527,
+      "trimmed_sample_instructions": 1527,
+      "selected_instructions": 473,
+      "base": 17
+    },
+    {
+      "id": "scored_0667",
+      "sample_instructions": 1947,
+      "trimmed_sample_instructions": 1947,
+      "selected_instructions": 627,
+      "base": 16
+    },
+    {
+      "id": "scored_0668",
+      "sample_instructions": 1261,
+      "trimmed_sample_instructions": 1261,
+      "selected_instructions": 379,
+      "base": 19
+    },
+    {
+      "id": "scored_0669",
+      "sample_instructions": 1633,
+      "trimmed_sample_instructions": 1633,
+      "selected_instructions": 519,
+      "base": 14
+    },
+    {
+      "id": "scored_0670",
+      "sample_instructions": 1762,
+      "trimmed_sample_instructions": 1762,
+      "selected_instructions": 542,
+      "base": 18
+    },
+    {
+      "id": "scored_0671",
+      "sample_instructions": 1986,
+      "trimmed_sample_instructions": 1986,
+      "selected_instructions": 591,
+      "base": 18
+    },
+    {
+      "id": "scored_0672",
+      "sample_instructions": 430,
+      "trimmed_sample_instructions": 430,
+      "selected_instructions": 132,
+      "base": 33
+    },
+    {
+      "id": "scored_0673",
+      "sample_instructions": 1645,
+      "trimmed_sample_instructions": 1645,
+      "selected_instructions": 532,
+      "base": 15
+    },
+    {
+      "id": "scored_0674",
+      "sample_instructions": 1479,
+      "trimmed_sample_instructions": 1479,
+      "selected_instructions": 452,
+      "base": 18
+    },
+    {
+      "id": "scored_0675",
+      "sample_instructions": 1789,
+      "trimmed_sample_instructions": 1789,
+      "selected_instructions": 531,
+      "base": 17
+    },
+    {
+      "id": "scored_0676",
+      "sample_instructions": 16,
+      "trimmed_sample_instructions": 16,
+      "selected_instructions": 8,
+      "base": 8
+    },
+    {
+      "id": "scored_0677",
+      "sample_instructions": 2299,
+      "trimmed_sample_instructions": 2299,
+      "selected_instructions": 722,
+      "base": 16
+    },
+    {
+      "id": "scored_0678",
+      "sample_instructions": 1637,
+      "trimmed_sample_instructions": 1637,
+      "selected_instructions": 501,
+      "base": 19
+    },
+    {
+      "id": "scored_0679",
+      "sample_instructions": 1142,
+      "trimmed_sample_instructions": 1142,
+      "selected_instructions": 352,
+      "base": 17
+    },
+    {
+      "id": "scored_0680",
+      "sample_instructions": 2053,
+      "trimmed_sample_instructions": 2053,
+      "selected_instructions": 619,
+      "base": 19
+    },
+    {
+      "id": "scored_0681",
+      "sample_instructions": 2217,
+      "trimmed_sample_instructions": 2217,
+      "selected_instructions": 665,
+      "base": 19
+    },
+    {
+      "id": "scored_0682",
+      "sample_instructions": 2713,
+      "trimmed_sample_instructions": 2713,
+      "selected_instructions": 853,
+      "base": 16
+    },
+    {
+      "id": "scored_0683",
+      "sample_instructions": 1658,
+      "trimmed_sample_instructions": 1658,
+      "selected_instructions": 506,
+      "base": 17
+    },
+    {
+      "id": "scored_0684",
+      "sample_instructions": 1321,
+      "trimmed_sample_instructions": 1321,
+      "selected_instructions": 416,
+      "base": 17
+    },
+    {
+      "id": "scored_0685",
+      "sample_instructions": 1808,
+      "trimmed_sample_instructions": 1808,
+      "selected_instructions": 556,
+      "base": 16
+    },
+    {
+      "id": "scored_0686",
+      "sample_instructions": 957,
+      "trimmed_sample_instructions": 957,
+      "selected_instructions": 290,
+      "base": 18
+    },
+    {
+      "id": "scored_0687",
+      "sample_instructions": 2351,
+      "trimmed_sample_instructions": 2351,
+      "selected_instructions": 757,
+      "base": 14
+    },
+    {
+      "id": "scored_0688",
+      "sample_instructions": 1606,
+      "trimmed_sample_instructions": 1606,
+      "selected_instructions": 497,
+      "base": 16
+    },
+    {
+      "id": "scored_0689",
+      "sample_instructions": 1864,
+      "trimmed_sample_instructions": 1864,
+      "selected_instructions": 598,
+      "base": 15
+    },
+    {
+      "id": "scored_0690",
+      "sample_instructions": 2631,
+      "trimmed_sample_instructions": 2631,
+      "selected_instructions": 827,
+      "base": 16
+    },
+    {
+      "id": "scored_0691",
+      "sample_instructions": 1448,
+      "trimmed_sample_instructions": 1448,
+      "selected_instructions": 448,
+      "base": 16
+    },
+    {
+      "id": "scored_0692",
+      "sample_instructions": 2046,
+      "trimmed_sample_instructions": 2046,
+      "selected_instructions": 640,
+      "base": 16
+    },
+    {
+      "id": "scored_0693",
+      "sample_instructions": 1806,
+      "trimmed_sample_instructions": 1806,
+      "selected_instructions": 536,
+      "base": 19
+    },
+    {
+      "id": "scored_0694",
+      "sample_instructions": 1600,
+      "trimmed_sample_instructions": 1600,
+      "selected_instructions": 500,
+      "base": 16
+    },
+    {
+      "id": "scored_0695",
+      "sample_instructions": 1345,
+      "trimmed_sample_instructions": 1345,
+      "selected_instructions": 421,
+      "base": 15
+    },
+    {
+      "id": "scored_0696",
+      "sample_instructions": 771,
+      "trimmed_sample_instructions": 771,
+      "selected_instructions": 233,
+      "base": 18
+    },
+    {
+      "id": "scored_0697",
+      "sample_instructions": 1325,
+      "trimmed_sample_instructions": 1325,
+      "selected_instructions": 397,
+      "base": 19
+    },
+    {
+      "id": "scored_0698",
+      "sample_instructions": 2429,
+      "trimmed_sample_instructions": 2429,
+      "selected_instructions": 750,
+      "base": 16
+    },
+    {
+      "id": "scored_0699",
+      "sample_instructions": 1618,
+      "trimmed_sample_instructions": 1618,
+      "selected_instructions": 467,
+      "base": 18
+    },
+    {
+      "id": "scored_0700",
+      "sample_instructions": 1697,
+      "trimmed_sample_instructions": 1697,
+      "selected_instructions": 519,
+      "base": 18
+    },
+    {
+      "id": "scored_0701",
+      "sample_instructions": 214,
+      "trimmed_sample_instructions": 214,
+      "selected_instructions": 77,
+      "base": 16
+    },
+    {
+      "id": "scored_0702",
+      "sample_instructions": 2028,
+      "trimmed_sample_instructions": 2028,
+      "selected_instructions": 614,
+      "base": 19
+    },
+    {
+      "id": "scored_0703",
+      "sample_instructions": 1684,
+      "trimmed_sample_instructions": 1684,
+      "selected_instructions": 523,
+      "base": 18
+    },
+    {
+      "id": "scored_0704",
+      "sample_instructions": 1297,
+      "trimmed_sample_instructions": 1297,
+      "selected_instructions": 1297,
+      "base": null
+    },
+    {
+      "id": "scored_0705",
+      "sample_instructions": 1901,
+      "trimmed_sample_instructions": 1901,
+      "selected_instructions": 571,
+      "base": 19
+    },
+    {
+      "id": "scored_0706",
+      "sample_instructions": 1820,
+      "trimmed_sample_instructions": 1820,
+      "selected_instructions": 557,
+      "base": 18
+    },
+    {
+      "id": "scored_0707",
+      "sample_instructions": 891,
+      "trimmed_sample_instructions": 891,
+      "selected_instructions": 277,
+      "base": 15
+    },
+    {
+      "id": "scored_0708",
+      "sample_instructions": 1603,
+      "trimmed_sample_instructions": 1603,
+      "selected_instructions": 487,
+      "base": 16
+    },
+    {
+      "id": "scored_0709",
+      "sample_instructions": 1974,
+      "trimmed_sample_instructions": 1974,
+      "selected_instructions": 574,
+      "base": 17
+    },
+    {
+      "id": "scored_0710",
+      "sample_instructions": 1207,
+      "trimmed_sample_instructions": 1207,
+      "selected_instructions": 366,
+      "base": 18
+    },
+    {
+      "id": "scored_0711",
+      "sample_instructions": 122,
+      "trimmed_sample_instructions": 122,
+      "selected_instructions": 51,
+      "base": 12
+    },
+    {
+      "id": "scored_0712",
+      "sample_instructions": 1913,
+      "trimmed_sample_instructions": 1913,
+      "selected_instructions": 570,
+      "base": 18
+    },
+    {
+      "id": "scored_0713",
+      "sample_instructions": 994,
+      "trimmed_sample_instructions": 994,
+      "selected_instructions": 306,
+      "base": 17
+    },
+    {
+      "id": "scored_0714",
+      "sample_instructions": 2152,
+      "trimmed_sample_instructions": 2152,
+      "selected_instructions": 685,
+      "base": 15
+    },
+    {
+      "id": "scored_0715",
+      "sample_instructions": 1629,
+      "trimmed_sample_instructions": 1629,
+      "selected_instructions": 505,
+      "base": 16
+    },
+    {
+      "id": "scored_0716",
+      "sample_instructions": 1153,
+      "trimmed_sample_instructions": 1153,
+      "selected_instructions": 375,
+      "base": 15
+    },
+    {
+      "id": "scored_0717",
+      "sample_instructions": 1288,
+      "trimmed_sample_instructions": 1288,
+      "selected_instructions": 409,
+      "base": 15
+    },
+    {
+      "id": "scored_0718",
+      "sample_instructions": 1581,
+      "trimmed_sample_instructions": 1581,
+      "selected_instructions": 495,
+      "base": 16
+    },
+    {
+      "id": "scored_0719",
+      "sample_instructions": 2558,
+      "trimmed_sample_instructions": 2558,
+      "selected_instructions": 792,
+      "base": 18
+    },
+    {
+      "id": "scored_0720",
+      "sample_instructions": 261,
+      "trimmed_sample_instructions": 261,
+      "selected_instructions": 88,
+      "base": 16
+    },
+    {
+      "id": "scored_0721",
+      "sample_instructions": 14,
+      "trimmed_sample_instructions": 14,
+      "selected_instructions": 9,
+      "base": 8
+    },
+    {
+      "id": "scored_0722",
+      "sample_instructions": 2050,
+      "trimmed_sample_instructions": 2050,
+      "selected_instructions": 662,
+      "base": 15
+    },
+    {
+      "id": "scored_0723",
+      "sample_instructions": 927,
+      "trimmed_sample_instructions": 927,
+      "selected_instructions": 288,
+      "base": 16
+    },
+    {
+      "id": "scored_0724",
+      "sample_instructions": 1634,
+      "trimmed_sample_instructions": 1634,
+      "selected_instructions": 484,
+      "base": 19
+    },
+    {
+      "id": "scored_0725",
+      "sample_instructions": 2270,
+      "trimmed_sample_instructions": 2270,
+      "selected_instructions": 708,
+      "base": 17
+    },
+    {
+      "id": "scored_0726",
+      "sample_instructions": 1566,
+      "trimmed_sample_instructions": 1566,
+      "selected_instructions": 474,
+      "base": 18
+    },
+    {
+      "id": "scored_0727",
+      "sample_instructions": 783,
+      "trimmed_sample_instructions": 783,
+      "selected_instructions": 783,
+      "base": null
+    },
+    {
+      "id": "scored_0728",
+      "sample_instructions": 2568,
+      "trimmed_sample_instructions": 2568,
+      "selected_instructions": 786,
+      "base": 18
+    },
+    {
+      "id": "scored_0729",
+      "sample_instructions": 2849,
+      "trimmed_sample_instructions": 2849,
+      "selected_instructions": 917,
+      "base": 15
+    },
+    {
+      "id": "scored_0730",
+      "sample_instructions": 1524,
+      "trimmed_sample_instructions": 1524,
+      "selected_instructions": 482,
+      "base": 16
+    },
+    {
+      "id": "scored_0731",
+      "sample_instructions": 1859,
+      "trimmed_sample_instructions": 1859,
+      "selected_instructions": 563,
+      "base": 18
+    },
+    {
+      "id": "scored_0732",
+      "sample_instructions": 1301,
+      "trimmed_sample_instructions": 1301,
+      "selected_instructions": 439,
+      "base": 12
+    },
+    {
+      "id": "scored_0733",
+      "sample_instructions": 811,
+      "trimmed_sample_instructions": 811,
+      "selected_instructions": 223,
+      "base": 32
+    },
+    {
+      "id": "scored_0734",
+      "sample_instructions": 1444,
+      "trimmed_sample_instructions": 1444,
+      "selected_instructions": 425,
+      "base": 19
+    },
+    {
+      "id": "scored_0735",
+      "sample_instructions": 1266,
+      "trimmed_sample_instructions": 1266,
+      "selected_instructions": 380,
+      "base": 16
+    },
+    {
+      "id": "scored_0736",
+      "sample_instructions": 2026,
+      "trimmed_sample_instructions": 2026,
+      "selected_instructions": 634,
+      "base": 17
+    },
+    {
+      "id": "scored_0737",
+      "sample_instructions": 1190,
+      "trimmed_sample_instructions": 1190,
+      "selected_instructions": 361,
+      "base": 17
+    },
+    {
+      "id": "scored_0738",
+      "sample_instructions": 1484,
+      "trimmed_sample_instructions": 1484,
+      "selected_instructions": 588,
+      "base": 8
+    },
+    {
+      "id": "scored_0739",
+      "sample_instructions": 1483,
+      "trimmed_sample_instructions": 1483,
+      "selected_instructions": 459,
+      "base": 16
+    },
+    {
+      "id": "scored_0740",
+      "sample_instructions": 1295,
+      "trimmed_sample_instructions": 1295,
+      "selected_instructions": 388,
+      "base": 19
+    },
+    {
+      "id": "scored_0741",
+      "sample_instructions": 1411,
+      "trimmed_sample_instructions": 1411,
+      "selected_instructions": 461,
+      "base": 15
+    },
+    {
+      "id": "scored_0742",
+      "sample_instructions": 1876,
+      "trimmed_sample_instructions": 1876,
+      "selected_instructions": 608,
+      "base": 15
+    },
+    {
+      "id": "scored_0743",
+      "sample_instructions": 1057,
+      "trimmed_sample_instructions": 1057,
+      "selected_instructions": 331,
+      "base": 15
+    },
+    {
+      "id": "scored_0744",
+      "sample_instructions": 2810,
+      "trimmed_sample_instructions": 2810,
+      "selected_instructions": 921,
+      "base": 15
+    },
+    {
+      "id": "scored_0745",
+      "sample_instructions": 1849,
+      "trimmed_sample_instructions": 1849,
+      "selected_instructions": 588,
+      "base": 15
+    },
+    {
+      "id": "scored_0746",
+      "sample_instructions": 1745,
+      "trimmed_sample_instructions": 1745,
+      "selected_instructions": 551,
+      "base": 15
+    },
+    {
+      "id": "scored_0747",
+      "sample_instructions": 1564,
+      "trimmed_sample_instructions": 1564,
+      "selected_instructions": 486,
+      "base": 16
+    },
+    {
+      "id": "scored_0748",
+      "sample_instructions": 2352,
+      "trimmed_sample_instructions": 2352,
+      "selected_instructions": 751,
+      "base": 15
+    },
+    {
+      "id": "scored_0749",
+      "sample_instructions": 928,
+      "trimmed_sample_instructions": 928,
+      "selected_instructions": 288,
+      "base": 16
+    },
+    {
+      "id": "scored_0750",
+      "sample_instructions": 1199,
+      "trimmed_sample_instructions": 1199,
+      "selected_instructions": 372,
+      "base": 16
+    },
+    {
+      "id": "scored_0751",
+      "sample_instructions": 2214,
+      "trimmed_sample_instructions": 2214,
+      "selected_instructions": 678,
+      "base": 18
+    },
+    {
+      "id": "scored_0752",
+      "sample_instructions": 933,
+      "trimmed_sample_instructions": 933,
+      "selected_instructions": 280,
+      "base": 17
+    },
+    {
+      "id": "scored_0753",
+      "sample_instructions": 932,
+      "trimmed_sample_instructions": 932,
+      "selected_instructions": 277,
+      "base": 18
+    },
+    {
+      "id": "scored_0754",
+      "sample_instructions": 1666,
+      "trimmed_sample_instructions": 1666,
+      "selected_instructions": 511,
+      "base": 18
+    },
+    {
+      "id": "scored_0755",
+      "sample_instructions": 1702,
+      "trimmed_sample_instructions": 1702,
+      "selected_instructions": 601,
+      "base": 11
+    },
+    {
+      "id": "scored_0756",
+      "sample_instructions": 1510,
+      "trimmed_sample_instructions": 1510,
+      "selected_instructions": 459,
+      "base": 18
+    },
+    {
+      "id": "scored_0757",
+      "sample_instructions": 1323,
+      "trimmed_sample_instructions": 1323,
+      "selected_instructions": 412,
+      "base": 16
+    },
+    {
+      "id": "scored_0758",
+      "sample_instructions": 1090,
+      "trimmed_sample_instructions": 1090,
+      "selected_instructions": 315,
+      "base": 19
+    },
+    {
+      "id": "scored_0759",
+      "sample_instructions": 2039,
+      "trimmed_sample_instructions": 2039,
+      "selected_instructions": 658,
+      "base": 15
+    },
+    {
+      "id": "scored_0760",
+      "sample_instructions": 1127,
+      "trimmed_sample_instructions": 1127,
+      "selected_instructions": 353,
+      "base": 18
+    },
+    {
+      "id": "scored_0761",
+      "sample_instructions": 956,
+      "trimmed_sample_instructions": 956,
+      "selected_instructions": 294,
+      "base": 16
+    },
+    {
+      "id": "scored_0762",
+      "sample_instructions": 2748,
+      "trimmed_sample_instructions": 2748,
+      "selected_instructions": 858,
+      "base": 16
+    },
+    {
+      "id": "scored_0763",
+      "sample_instructions": 831,
+      "trimmed_sample_instructions": 831,
+      "selected_instructions": 223,
+      "base": 31
+    },
+    {
+      "id": "scored_0764",
+      "sample_instructions": 1954,
+      "trimmed_sample_instructions": 1954,
+      "selected_instructions": 611,
+      "base": 17
+    },
+    {
+      "id": "scored_0765",
+      "sample_instructions": 1877,
+      "trimmed_sample_instructions": 1877,
+      "selected_instructions": 594,
+      "base": 15
+    },
+    {
+      "id": "scored_0766",
+      "sample_instructions": 2131,
+      "trimmed_sample_instructions": 2131,
+      "selected_instructions": 630,
+      "base": 18
+    },
+    {
+      "id": "scored_0767",
+      "sample_instructions": 1267,
+      "trimmed_sample_instructions": 1267,
+      "selected_instructions": 433,
+      "base": 12
+    },
+    {
+      "id": "scored_0768",
+      "sample_instructions": 1779,
+      "trimmed_sample_instructions": 1779,
+      "selected_instructions": 486,
+      "base": 18
+    },
+    {
+      "id": "scored_0769",
+      "sample_instructions": 1499,
+      "trimmed_sample_instructions": 1499,
+      "selected_instructions": 463,
+      "base": 17
+    },
+    {
+      "id": "scored_0770",
+      "sample_instructions": 1810,
+      "trimmed_sample_instructions": 1810,
+      "selected_instructions": 660,
+      "base": 10
+    },
+    {
+      "id": "scored_0771",
+      "sample_instructions": 2639,
+      "trimmed_sample_instructions": 2639,
+      "selected_instructions": 825,
+      "base": 17
+    },
+    {
+      "id": "scored_0772",
+      "sample_instructions": 1285,
+      "trimmed_sample_instructions": 1285,
+      "selected_instructions": 401,
+      "base": 16
+    },
+    {
+      "id": "scored_0773",
+      "sample_instructions": 334,
+      "trimmed_sample_instructions": 334,
+      "selected_instructions": 114,
+      "base": 37
+    },
+    {
+      "id": "scored_0774",
+      "sample_instructions": 2845,
+      "trimmed_sample_instructions": 2845,
+      "selected_instructions": 903,
+      "base": 15
+    },
+    {
+      "id": "scored_0775",
+      "sample_instructions": 2074,
+      "trimmed_sample_instructions": 2074,
+      "selected_instructions": 673,
+      "base": 15
+    },
+    {
+      "id": "scored_0776",
+      "sample_instructions": 2270,
+      "trimmed_sample_instructions": 2270,
+      "selected_instructions": 717,
+      "base": 16
+    },
+    {
+      "id": "scored_0777",
+      "sample_instructions": 344,
+      "trimmed_sample_instructions": 344,
+      "selected_instructions": 108,
+      "base": 35
+    },
+    {
+      "id": "scored_0778",
+      "sample_instructions": 1329,
+      "trimmed_sample_instructions": 1329,
+      "selected_instructions": 409,
+      "base": 17
+    },
+    {
+      "id": "scored_0779",
+      "sample_instructions": 1744,
+      "trimmed_sample_instructions": 1744,
+      "selected_instructions": 534,
+      "base": 19
+    },
+    {
+      "id": "scored_0780",
+      "sample_instructions": 2673,
+      "trimmed_sample_instructions": 2673,
+      "selected_instructions": 827,
+      "base": 17
+    },
+    {
+      "id": "scored_0781",
+      "sample_instructions": 2461,
+      "trimmed_sample_instructions": 2461,
+      "selected_instructions": 734,
+      "base": 19
+    },
+    {
+      "id": "scored_0782",
+      "sample_instructions": 1539,
+      "trimmed_sample_instructions": 1539,
+      "selected_instructions": 460,
+      "base": 18
+    },
+    {
+      "id": "scored_0783",
+      "sample_instructions": 1103,
+      "trimmed_sample_instructions": 1103,
+      "selected_instructions": 332,
+      "base": 17
+    },
+    {
+      "id": "scored_0784",
+      "sample_instructions": 2189,
+      "trimmed_sample_instructions": 2189,
+      "selected_instructions": 687,
+      "base": 17
+    },
+    {
+      "id": "scored_0785",
+      "sample_instructions": 1041,
+      "trimmed_sample_instructions": 1041,
+      "selected_instructions": 326,
+      "base": 18
+    },
+    {
+      "id": "scored_0786",
+      "sample_instructions": 2460,
+      "trimmed_sample_instructions": 2460,
+      "selected_instructions": 736,
+      "base": 19
+    },
+    {
+      "id": "scored_0787",
+      "sample_instructions": 1002,
+      "trimmed_sample_instructions": 1002,
+      "selected_instructions": 296,
+      "base": 19
+    },
+    {
+      "id": "scored_0788",
+      "sample_instructions": 2307,
+      "trimmed_sample_instructions": 2307,
+      "selected_instructions": 730,
+      "base": 16
+    },
+    {
+      "id": "scored_0789",
+      "sample_instructions": 1913,
+      "trimmed_sample_instructions": 1913,
+      "selected_instructions": 566,
+      "base": 19
+    },
+    {
+      "id": "scored_0790",
+      "sample_instructions": 2312,
+      "trimmed_sample_instructions": 2312,
+      "selected_instructions": 730,
+      "base": 17
+    },
+    {
+      "id": "scored_0791",
+      "sample_instructions": 1726,
+      "trimmed_sample_instructions": 1726,
+      "selected_instructions": 543,
+      "base": 16
+    },
+    {
+      "id": "scored_0792",
+      "sample_instructions": 1544,
+      "trimmed_sample_instructions": 1544,
+      "selected_instructions": 482,
+      "base": 16
+    },
+    {
+      "id": "scored_0793",
+      "sample_instructions": 2180,
+      "trimmed_sample_instructions": 2180,
+      "selected_instructions": 649,
+      "base": 19
+    },
+    {
+      "id": "scored_0794",
+      "sample_instructions": 2029,
+      "trimmed_sample_instructions": 2029,
+      "selected_instructions": 621,
+      "base": 18
+    },
+    {
+      "id": "scored_0795",
+      "sample_instructions": 1799,
+      "trimmed_sample_instructions": 1799,
+      "selected_instructions": 545,
+      "base": 18
+    },
+    {
+      "id": "scored_0796",
+      "sample_instructions": 2215,
+      "trimmed_sample_instructions": 2215,
+      "selected_instructions": 679,
+      "base": 17
+    },
+    {
+      "id": "scored_0797",
+      "sample_instructions": 591,
+      "trimmed_sample_instructions": 591,
+      "selected_instructions": 166,
+      "base": 33
+    },
+    {
+      "id": "scored_0798",
+      "sample_instructions": 8,
+      "trimmed_sample_instructions": 8,
+      "selected_instructions": 8,
+      "base": null
+    },
+    {
+      "id": "scored_0799",
+      "sample_instructions": 2336,
+      "trimmed_sample_instructions": 2336,
+      "selected_instructions": 764,
+      "base": 15
+    },
+    {
+      "id": "scored_0800",
+      "sample_instructions": 813,
+      "trimmed_sample_instructions": 813,
+      "selected_instructions": 240,
+      "base": 17
+    },
+    {
+      "id": "scored_0801",
+      "sample_instructions": 1111,
+      "trimmed_sample_instructions": 1111,
+      "selected_instructions": 304,
+      "base": 18
+    },
+    {
+      "id": "scored_0802",
+      "sample_instructions": 1882,
+      "trimmed_sample_instructions": 1882,
+      "selected_instructions": 561,
+      "base": 18
+    },
+    {
+      "id": "scored_0803",
+      "sample_instructions": 1436,
+      "trimmed_sample_instructions": 1436,
+      "selected_instructions": 434,
+      "base": 18
+    },
+    {
+      "id": "scored_0804",
+      "sample_instructions": 1187,
+      "trimmed_sample_instructions": 1187,
+      "selected_instructions": 362,
+      "base": 15
+    },
+    {
+      "id": "scored_0805",
+      "sample_instructions": 1780,
+      "trimmed_sample_instructions": 1780,
+      "selected_instructions": 551,
+      "base": 19
+    },
+    {
+      "id": "scored_0806",
+      "sample_instructions": 883,
+      "trimmed_sample_instructions": 883,
+      "selected_instructions": 270,
+      "base": 16
+    },
+    {
+      "id": "scored_0807",
+      "sample_instructions": 1499,
+      "trimmed_sample_instructions": 1499,
+      "selected_instructions": 456,
+      "base": 19
+    },
+    {
+      "id": "scored_0808",
+      "sample_instructions": 2469,
+      "trimmed_sample_instructions": 2469,
+      "selected_instructions": 737,
+      "base": 19
+    },
+    {
+      "id": "scored_0809",
+      "sample_instructions": 1575,
+      "trimmed_sample_instructions": 1575,
+      "selected_instructions": 492,
+      "base": 16
+    },
+    {
+      "id": "scored_0810",
+      "sample_instructions": 374,
+      "trimmed_sample_instructions": 374,
+      "selected_instructions": 95,
+      "base": 30
+    },
+    {
+      "id": "scored_0811",
+      "sample_instructions": 850,
+      "trimmed_sample_instructions": 850,
+      "selected_instructions": 247,
+      "base": 19
+    },
+    {
+      "id": "scored_0812",
+      "sample_instructions": 997,
+      "trimmed_sample_instructions": 997,
+      "selected_instructions": 292,
+      "base": 19
+    },
+    {
+      "id": "scored_0813",
+      "sample_instructions": 2200,
+      "trimmed_sample_instructions": 2200,
+      "selected_instructions": 695,
+      "base": 16
+    },
+    {
+      "id": "scored_0814",
+      "sample_instructions": 1913,
+      "trimmed_sample_instructions": 1913,
+      "selected_instructions": 587,
+      "base": 18
+    },
+    {
+      "id": "scored_0815",
+      "sample_instructions": 2283,
+      "trimmed_sample_instructions": 2283,
+      "selected_instructions": 704,
+      "base": 18
+    },
+    {
+      "id": "scored_0816",
+      "sample_instructions": 1098,
+      "trimmed_sample_instructions": 1098,
+      "selected_instructions": 334,
+      "base": 17
+    },
+    {
+      "id": "scored_0817",
+      "sample_instructions": 1785,
+      "trimmed_sample_instructions": 1785,
+      "selected_instructions": 529,
+      "base": 18
+    },
+    {
+      "id": "scored_0818",
+      "sample_instructions": 137,
+      "trimmed_sample_instructions": 137,
+      "selected_instructions": 51,
+      "base": 16
+    },
+    {
+      "id": "scored_0819",
+      "sample_instructions": 2293,
+      "trimmed_sample_instructions": 2293,
+      "selected_instructions": 707,
+      "base": 18
+    },
+    {
+      "id": "scored_0820",
+      "sample_instructions": 2327,
+      "trimmed_sample_instructions": 2327,
+      "selected_instructions": 722,
+      "base": 17
+    },
+    {
+      "id": "scored_0821",
+      "sample_instructions": 1001,
+      "trimmed_sample_instructions": 1001,
+      "selected_instructions": 309,
+      "base": 16
+    },
+    {
+      "id": "scored_0822",
+      "sample_instructions": 327,
+      "trimmed_sample_instructions": 327,
+      "selected_instructions": 102,
+      "base": 32
+    },
+    {
+      "id": "scored_0823",
+      "sample_instructions": 1947,
+      "trimmed_sample_instructions": 1947,
+      "selected_instructions": 624,
+      "base": 15
+    },
+    {
+      "id": "scored_0824",
+      "sample_instructions": 1412,
+      "trimmed_sample_instructions": 1412,
+      "selected_instructions": 456,
+      "base": 15
+    },
+    {
+      "id": "scored_0825",
+      "sample_instructions": 1243,
+      "trimmed_sample_instructions": 1243,
+      "selected_instructions": 386,
+      "base": 16
+    },
+    {
+      "id": "scored_0826",
+      "sample_instructions": 2141,
+      "trimmed_sample_instructions": 2141,
+      "selected_instructions": 646,
+      "base": 19
+    },
+    {
+      "id": "scored_0827",
+      "sample_instructions": 2018,
+      "trimmed_sample_instructions": 2018,
+      "selected_instructions": 660,
+      "base": 15
+    },
+    {
+      "id": "scored_0828",
+      "sample_instructions": 275,
+      "trimmed_sample_instructions": 275,
+      "selected_instructions": 95,
+      "base": 16
+    },
+    {
+      "id": "scored_0829",
+      "sample_instructions": 1743,
+      "trimmed_sample_instructions": 1743,
+      "selected_instructions": 541,
+      "base": 16
+    },
+    {
+      "id": "scored_0830",
+      "sample_instructions": 1086,
+      "trimmed_sample_instructions": 1086,
+      "selected_instructions": 1086,
+      "base": null
+    },
+    {
+      "id": "scored_0831",
+      "sample_instructions": 881,
+      "trimmed_sample_instructions": 881,
+      "selected_instructions": 268,
+      "base": 16
+    },
+    {
+      "id": "scored_0832",
+      "sample_instructions": 1870,
+      "trimmed_sample_instructions": 1870,
+      "selected_instructions": 604,
+      "base": 15
+    },
+    {
+      "id": "scored_0833",
+      "sample_instructions": 1323,
+      "trimmed_sample_instructions": 1323,
+      "selected_instructions": 403,
+      "base": 18
+    },
+    {
+      "id": "scored_0834",
+      "sample_instructions": 2127,
+      "trimmed_sample_instructions": 2127,
+      "selected_instructions": 634,
+      "base": 18
+    },
+    {
+      "id": "scored_0835",
+      "sample_instructions": 1144,
+      "trimmed_sample_instructions": 1144,
+      "selected_instructions": 338,
+      "base": 19
+    },
+    {
+      "id": "scored_0836",
+      "sample_instructions": 1880,
+      "trimmed_sample_instructions": 1880,
+      "selected_instructions": 593,
+      "base": 15
+    },
+    {
+      "id": "scored_0837",
+      "sample_instructions": 2324,
+      "trimmed_sample_instructions": 2324,
+      "selected_instructions": 754,
+      "base": 15
+    },
+    {
+      "id": "scored_0838",
+      "sample_instructions": 1403,
+      "trimmed_sample_instructions": 1403,
+      "selected_instructions": 414,
+      "base": 19
+    },
+    {
+      "id": "scored_0839",
+      "sample_instructions": 1738,
+      "trimmed_sample_instructions": 1738,
+      "selected_instructions": 540,
+      "base": 17
+    },
+    {
+      "id": "scored_0840",
+      "sample_instructions": 2363,
+      "trimmed_sample_instructions": 2363,
+      "selected_instructions": 755,
+      "base": 15
+    },
+    {
+      "id": "scored_0841",
+      "sample_instructions": 1911,
+      "trimmed_sample_instructions": 1911,
+      "selected_instructions": 573,
+      "base": 17
+    },
+    {
+      "id": "scored_0842",
+      "sample_instructions": 203,
+      "trimmed_sample_instructions": 203,
+      "selected_instructions": 68,
+      "base": 16
+    },
+    {
+      "id": "scored_0843",
+      "sample_instructions": 1394,
+      "trimmed_sample_instructions": 1394,
+      "selected_instructions": 417,
+      "base": 19
+    },
+    {
+      "id": "scored_0844",
+      "sample_instructions": 2538,
+      "trimmed_sample_instructions": 2538,
+      "selected_instructions": 788,
+      "base": 18
+    },
+    {
+      "id": "scored_0845",
+      "sample_instructions": 2218,
+      "trimmed_sample_instructions": 2218,
+      "selected_instructions": 674,
+      "base": 17
+    },
+    {
+      "id": "scored_0846",
+      "sample_instructions": 1095,
+      "trimmed_sample_instructions": 1095,
+      "selected_instructions": 1095,
+      "base": null
+    },
+    {
+      "id": "scored_0847",
+      "sample_instructions": 1759,
+      "trimmed_sample_instructions": 1759,
+      "selected_instructions": 537,
+      "base": 17
+    },
+    {
+      "id": "scored_0848",
+      "sample_instructions": 2484,
+      "trimmed_sample_instructions": 2484,
+      "selected_instructions": 752,
+      "base": 18
+    },
+    {
+      "id": "scored_0849",
+      "sample_instructions": 1937,
+      "trimmed_sample_instructions": 1937,
+      "selected_instructions": 612,
+      "base": 16
+    },
+    {
+      "id": "scored_0850",
+      "sample_instructions": 1801,
+      "trimmed_sample_instructions": 1801,
+      "selected_instructions": 553,
+      "base": 16
+    },
+    {
+      "id": "scored_0851",
+      "sample_instructions": 287,
+      "trimmed_sample_instructions": 287,
+      "selected_instructions": 81,
+      "base": 33
+    },
+    {
+      "id": "scored_0852",
+      "sample_instructions": 1734,
+      "trimmed_sample_instructions": 1734,
+      "selected_instructions": 544,
+      "base": 17
+    },
+    {
+      "id": "scored_0853",
+      "sample_instructions": 1830,
+      "trimmed_sample_instructions": 1830,
+      "selected_instructions": 562,
+      "base": 16
+    },
+    {
+      "id": "scored_0854",
+      "sample_instructions": 1646,
+      "trimmed_sample_instructions": 1646,
+      "selected_instructions": 506,
+      "base": 16
+    },
+    {
+      "id": "scored_0855",
+      "sample_instructions": 650,
+      "trimmed_sample_instructions": 650,
+      "selected_instructions": 183,
+      "base": 19
+    },
+    {
+      "id": "scored_0856",
+      "sample_instructions": 2147,
+      "trimmed_sample_instructions": 2147,
+      "selected_instructions": 633,
+      "base": 18
+    },
+    {
+      "id": "scored_0857",
+      "sample_instructions": 2356,
+      "trimmed_sample_instructions": 2356,
+      "selected_instructions": 740,
+      "base": 16
+    },
+    {
+      "id": "scored_0858",
+      "sample_instructions": 348,
+      "trimmed_sample_instructions": 348,
+      "selected_instructions": 104,
+      "base": 35
+    },
+    {
+      "id": "scored_0859",
+      "sample_instructions": 2203,
+      "trimmed_sample_instructions": 2203,
+      "selected_instructions": 695,
+      "base": 17
+    },
+    {
+      "id": "scored_0860",
+      "sample_instructions": 1364,
+      "trimmed_sample_instructions": 1364,
+      "selected_instructions": 414,
+      "base": 19
+    },
+    {
+      "id": "scored_0861",
+      "sample_instructions": 1597,
+      "trimmed_sample_instructions": 1597,
+      "selected_instructions": 488,
+      "base": 16
+    },
+    {
+      "id": "scored_0862",
+      "sample_instructions": 1982,
+      "trimmed_sample_instructions": 1982,
+      "selected_instructions": 636,
+      "base": 15
+    },
+    {
+      "id": "scored_0863",
+      "sample_instructions": 336,
+      "trimmed_sample_instructions": 336,
+      "selected_instructions": 95,
+      "base": 16
+    },
+    {
+      "id": "scored_0864",
+      "sample_instructions": 2028,
+      "trimmed_sample_instructions": 2028,
+      "selected_instructions": 810,
+      "base": 8
+    },
+    {
+      "id": "scored_0865",
+      "sample_instructions": 2385,
+      "trimmed_sample_instructions": 2385,
+      "selected_instructions": 756,
+      "base": 15
+    },
+    {
+      "id": "scored_0866",
+      "sample_instructions": 185,
+      "trimmed_sample_instructions": 185,
+      "selected_instructions": 67,
+      "base": 16
+    },
+    {
+      "id": "scored_0867",
+      "sample_instructions": 751,
+      "trimmed_sample_instructions": 751,
+      "selected_instructions": 211,
+      "base": 32
+    },
+    {
+      "id": "scored_0868",
+      "sample_instructions": 260,
+      "trimmed_sample_instructions": 260,
+      "selected_instructions": 260,
+      "base": null
+    },
+    {
+      "id": "scored_0869",
+      "sample_instructions": 1417,
+      "trimmed_sample_instructions": 1417,
+      "selected_instructions": 423,
+      "base": 19
+    },
+    {
+      "id": "scored_0870",
+      "sample_instructions": 2294,
+      "trimmed_sample_instructions": 2294,
+      "selected_instructions": 705,
+      "base": 17
+    },
+    {
+      "id": "scored_0871",
+      "sample_instructions": 1123,
+      "trimmed_sample_instructions": 1123,
+      "selected_instructions": 334,
+      "base": 19
+    },
+    {
+      "id": "scored_0872",
+      "sample_instructions": 1088,
+      "trimmed_sample_instructions": 1088,
+      "selected_instructions": 333,
+      "base": 16
+    },
+    {
+      "id": "scored_0873",
+      "sample_instructions": 277,
+      "trimmed_sample_instructions": 277,
+      "selected_instructions": 96,
+      "base": 33
+    },
+    {
+      "id": "scored_0874",
+      "sample_instructions": 316,
+      "trimmed_sample_instructions": 316,
+      "selected_instructions": 79,
+      "base": 34
+    },
+    {
+      "id": "scored_0875",
+      "sample_instructions": 1654,
+      "trimmed_sample_instructions": 1654,
+      "selected_instructions": 503,
+      "base": 18
+    },
+    {
+      "id": "scored_0876",
+      "sample_instructions": 2000,
+      "trimmed_sample_instructions": 2000,
+      "selected_instructions": 632,
+      "base": 16
+    },
+    {
+      "id": "scored_0877",
+      "sample_instructions": 481,
+      "trimmed_sample_instructions": 481,
+      "selected_instructions": 136,
+      "base": 30
+    },
+    {
+      "id": "scored_0878",
+      "sample_instructions": 1622,
+      "trimmed_sample_instructions": 1622,
+      "selected_instructions": 506,
+      "base": 16
+    },
+    {
+      "id": "scored_0879",
+      "sample_instructions": 1000,
+      "trimmed_sample_instructions": 1000,
+      "selected_instructions": 295,
+      "base": 18
+    },
+    {
+      "id": "scored_0880",
+      "sample_instructions": 255,
+      "trimmed_sample_instructions": 255,
+      "selected_instructions": 88,
+      "base": 16
+    },
+    {
+      "id": "scored_0881",
+      "sample_instructions": 874,
+      "trimmed_sample_instructions": 874,
+      "selected_instructions": 335,
+      "base": 8
+    },
+    {
+      "id": "scored_0882",
+      "sample_instructions": 199,
+      "trimmed_sample_instructions": 199,
+      "selected_instructions": 199,
+      "base": null
+    },
+    {
+      "id": "scored_0883",
+      "sample_instructions": 22,
+      "trimmed_sample_instructions": 22,
+      "selected_instructions": 11,
+      "base": 8
+    },
+    {
+      "id": "scored_0884",
+      "sample_instructions": 1136,
+      "trimmed_sample_instructions": 1136,
+      "selected_instructions": 346,
+      "base": 15
+    },
+    {
+      "id": "scored_0885",
+      "sample_instructions": 1622,
+      "trimmed_sample_instructions": 1622,
+      "selected_instructions": 532,
+      "base": 14
+    },
+    {
+      "id": "scored_0886",
+      "sample_instructions": 1788,
+      "trimmed_sample_instructions": 1788,
+      "selected_instructions": 586,
+      "base": 15
+    },
+    {
+      "id": "scored_0887",
+      "sample_instructions": 5,
+      "trimmed_sample_instructions": 5,
+      "selected_instructions": 5,
+      "base": null
+    },
+    {
+      "id": "scored_0888",
+      "sample_instructions": 1361,
+      "trimmed_sample_instructions": 1361,
+      "selected_instructions": 429,
+      "base": 16
+    },
+    {
+      "id": "scored_0889",
+      "sample_instructions": 1071,
+      "trimmed_sample_instructions": 1071,
+      "selected_instructions": 332,
+      "base": 16
+    },
+    {
+      "id": "scored_0890",
+      "sample_instructions": 887,
+      "trimmed_sample_instructions": 887,
+      "selected_instructions": 269,
+      "base": 16
+    },
+    {
+      "id": "scored_0891",
+      "sample_instructions": 1143,
+      "trimmed_sample_instructions": 1143,
+      "selected_instructions": 363,
+      "base": 15
+    },
+    {
+      "id": "scored_0892",
+      "sample_instructions": 116,
+      "trimmed_sample_instructions": 116,
+      "selected_instructions": 44,
+      "base": 8
+    },
+    {
+      "id": "scored_0893",
+      "sample_instructions": 1376,
+      "trimmed_sample_instructions": 1376,
+      "selected_instructions": 432,
+      "base": 16
+    },
+    {
+      "id": "scored_0894",
+      "sample_instructions": 1446,
+      "trimmed_sample_instructions": 1446,
+      "selected_instructions": 463,
+      "base": 15
+    },
+    {
+      "id": "scored_0895",
+      "sample_instructions": 1203,
+      "trimmed_sample_instructions": 1203,
+      "selected_instructions": 353,
+      "base": 18
+    },
+    {
+      "id": "scored_0896",
+      "sample_instructions": 2098,
+      "trimmed_sample_instructions": 2098,
+      "selected_instructions": 653,
+      "base": 16
+    },
+    {
+      "id": "scored_0897",
+      "sample_instructions": 300,
+      "trimmed_sample_instructions": 300,
+      "selected_instructions": 90,
+      "base": 32
+    },
+    {
+      "id": "scored_0898",
+      "sample_instructions": 756,
+      "trimmed_sample_instructions": 756,
+      "selected_instructions": 204,
+      "base": 30
+    },
+    {
+      "id": "scored_0899",
+      "sample_instructions": 2410,
+      "trimmed_sample_instructions": 2410,
+      "selected_instructions": 785,
+      "base": 15
+    },
+    {
+      "id": "scored_0900",
+      "sample_instructions": 1673,
+      "trimmed_sample_instructions": 1673,
+      "selected_instructions": 528,
+      "base": 16
+    },
+    {
+      "id": "scored_0901",
+      "sample_instructions": 110,
+      "trimmed_sample_instructions": 110,
+      "selected_instructions": 42,
+      "base": 12
+    },
+    {
+      "id": "scored_0902",
+      "sample_instructions": 2121,
+      "trimmed_sample_instructions": 2121,
+      "selected_instructions": 638,
+      "base": 18
+    },
+    {
+      "id": "scored_0903",
+      "sample_instructions": 1523,
+      "trimmed_sample_instructions": 1523,
+      "selected_instructions": 472,
+      "base": 17
+    },
+    {
+      "id": "scored_0904",
+      "sample_instructions": 2178,
+      "trimmed_sample_instructions": 2178,
+      "selected_instructions": 714,
+      "base": 14
+    },
+    {
+      "id": "scored_0905",
+      "sample_instructions": 2340,
+      "trimmed_sample_instructions": 2340,
+      "selected_instructions": 744,
+      "base": 15
+    },
+    {
+      "id": "scored_0906",
+      "sample_instructions": 2063,
+      "trimmed_sample_instructions": 2063,
+      "selected_instructions": 620,
+      "base": 18
+    },
+    {
+      "id": "scored_0907",
+      "sample_instructions": 1238,
+      "trimmed_sample_instructions": 1238,
+      "selected_instructions": 392,
+      "base": 14
+    },
+    {
+      "id": "scored_0908",
+      "sample_instructions": 230,
+      "trimmed_sample_instructions": 230,
+      "selected_instructions": 75,
+      "base": 16
+    },
+    {
+      "id": "scored_0909",
+      "sample_instructions": 1852,
+      "trimmed_sample_instructions": 1852,
+      "selected_instructions": 544,
+      "base": 18
+    },
+    {
+      "id": "scored_0910",
+      "sample_instructions": 233,
+      "trimmed_sample_instructions": 233,
+      "selected_instructions": 81,
+      "base": 16
+    },
+    {
+      "id": "scored_0911",
+      "sample_instructions": 793,
+      "trimmed_sample_instructions": 793,
+      "selected_instructions": 224,
+      "base": 29
+    },
+    {
+      "id": "scored_0912",
+      "sample_instructions": 2126,
+      "trimmed_sample_instructions": 2126,
+      "selected_instructions": 635,
+      "base": 18
+    },
+    {
+      "id": "scored_0913",
+      "sample_instructions": 206,
+      "trimmed_sample_instructions": 206,
+      "selected_instructions": 71,
+      "base": 12
+    },
+    {
+      "id": "scored_0914",
+      "sample_instructions": 306,
+      "trimmed_sample_instructions": 306,
+      "selected_instructions": 96,
+      "base": 32
+    },
+    {
+      "id": "scored_0915",
+      "sample_instructions": 1935,
+      "trimmed_sample_instructions": 1935,
+      "selected_instructions": 574,
+      "base": 18
+    },
+    {
+      "id": "scored_0916",
+      "sample_instructions": 2305,
+      "trimmed_sample_instructions": 2305,
+      "selected_instructions": 728,
+      "base": 15
+    },
+    {
+      "id": "scored_0917",
+      "sample_instructions": 2161,
+      "trimmed_sample_instructions": 2161,
+      "selected_instructions": 638,
+      "base": 19
+    },
+    {
+      "id": "scored_0918",
+      "sample_instructions": 2129,
+      "trimmed_sample_instructions": 2129,
+      "selected_instructions": 640,
+      "base": 18
+    },
+    {
+      "id": "scored_0919",
+      "sample_instructions": 1832,
+      "trimmed_sample_instructions": 1832,
+      "selected_instructions": 592,
+      "base": 15
+    },
+    {
+      "id": "scored_0920",
+      "sample_instructions": 1482,
+      "trimmed_sample_instructions": 1482,
+      "selected_instructions": 435,
+      "base": 18
+    },
+    {
+      "id": "scored_0921",
+      "sample_instructions": 1690,
+      "trimmed_sample_instructions": 1690,
+      "selected_instructions": 512,
+      "base": 17
+    },
+    {
+      "id": "scored_0922",
+      "sample_instructions": 171,
+      "trimmed_sample_instructions": 171,
+      "selected_instructions": 62,
+      "base": 16
+    },
+    {
+      "id": "scored_0923",
+      "sample_instructions": 2113,
+      "trimmed_sample_instructions": 2113,
+      "selected_instructions": 680,
+      "base": 15
+    },
+    {
+      "id": "scored_0924",
+      "sample_instructions": 1285,
+      "trimmed_sample_instructions": 1285,
+      "selected_instructions": 409,
+      "base": 15
+    },
+    {
+      "id": "scored_0925",
+      "sample_instructions": 2006,
+      "trimmed_sample_instructions": 2006,
+      "selected_instructions": 605,
+      "base": 18
+    },
+    {
+      "id": "scored_0926",
+      "sample_instructions": 222,
+      "trimmed_sample_instructions": 222,
+      "selected_instructions": 80,
+      "base": 16
+    },
+    {
+      "id": "scored_0927",
+      "sample_instructions": 1516,
+      "trimmed_sample_instructions": 1516,
+      "selected_instructions": 462,
+      "base": 16
+    },
+    {
+      "id": "scored_0928",
+      "sample_instructions": 221,
+      "trimmed_sample_instructions": 221,
+      "selected_instructions": 77,
+      "base": 16
+    },
+    {
+      "id": "scored_0929",
+      "sample_instructions": 1670,
+      "trimmed_sample_instructions": 1670,
+      "selected_instructions": 532,
+      "base": 15
+    },
+    {
+      "id": "scored_0930",
+      "sample_instructions": 835,
+      "trimmed_sample_instructions": 835,
+      "selected_instructions": 835,
+      "base": null
+    },
+    {
+      "id": "scored_0931",
+      "sample_instructions": 5,
+      "trimmed_sample_instructions": 5,
+      "selected_instructions": 5,
+      "base": null
+    },
+    {
+      "id": "scored_0932",
+      "sample_instructions": 2370,
+      "trimmed_sample_instructions": 2370,
+      "selected_instructions": 752,
+      "base": 16
+    },
+    {
+      "id": "scored_0933",
+      "sample_instructions": 1839,
+      "trimmed_sample_instructions": 1839,
+      "selected_instructions": 550,
+      "base": 19
+    },
+    {
+      "id": "scored_0934",
+      "sample_instructions": 1452,
+      "trimmed_sample_instructions": 1452,
+      "selected_instructions": 491,
+      "base": 12
+    },
+    {
+      "id": "scored_0935",
+      "sample_instructions": 1735,
+      "trimmed_sample_instructions": 1735,
+      "selected_instructions": 527,
+      "base": 16
+    },
+    {
+      "id": "scored_0936",
+      "sample_instructions": 1589,
+      "trimmed_sample_instructions": 1589,
+      "selected_instructions": 478,
+      "base": 17
+    },
+    {
+      "id": "scored_0937",
+      "sample_instructions": 222,
+      "trimmed_sample_instructions": 222,
+      "selected_instructions": 80,
+      "base": 37
+    },
+    {
+      "id": "scored_0938",
+      "sample_instructions": 2025,
+      "trimmed_sample_instructions": 2025,
+      "selected_instructions": 659,
+      "base": 15
+    },
+    {
+      "id": "scored_0939",
+      "sample_instructions": 2540,
+      "trimmed_sample_instructions": 2540,
+      "selected_instructions": 811,
+      "base": 15
+    },
+    {
+      "id": "scored_0940",
+      "sample_instructions": 1311,
+      "trimmed_sample_instructions": 1311,
+      "selected_instructions": 393,
+      "base": 19
+    },
+    {
+      "id": "scored_0941",
+      "sample_instructions": 2356,
+      "trimmed_sample_instructions": 2356,
+      "selected_instructions": 756,
+      "base": 15
+    },
+    {
+      "id": "scored_0942",
+      "sample_instructions": 1959,
+      "trimmed_sample_instructions": 1959,
+      "selected_instructions": 594,
+      "base": 16
+    },
+    {
+      "id": "scored_0943",
+      "sample_instructions": 884,
+      "trimmed_sample_instructions": 884,
+      "selected_instructions": 299,
+      "base": 12
+    },
+    {
+      "id": "scored_0944",
+      "sample_instructions": 2183,
+      "trimmed_sample_instructions": 2183,
+      "selected_instructions": 669,
+      "base": 18
+    },
+    {
+      "id": "scored_0945",
+      "sample_instructions": 263,
+      "trimmed_sample_instructions": 263,
+      "selected_instructions": 84,
+      "base": 33
+    },
+    {
+      "id": "scored_0946",
+      "sample_instructions": 2198,
+      "trimmed_sample_instructions": 2198,
+      "selected_instructions": 688,
+      "base": 17
+    },
+    {
+      "id": "scored_0947",
+      "sample_instructions": 891,
+      "trimmed_sample_instructions": 891,
+      "selected_instructions": 891,
+      "base": null
+    },
+    {
+      "id": "scored_0948",
+      "sample_instructions": 1322,
+      "trimmed_sample_instructions": 1322,
+      "selected_instructions": 430,
+      "base": 15
+    },
+    {
+      "id": "scored_0949",
+      "sample_instructions": 850,
+      "trimmed_sample_instructions": 850,
+      "selected_instructions": 258,
+      "base": 15
+    },
+    {
+      "id": "scored_0950",
+      "sample_instructions": 1429,
+      "trimmed_sample_instructions": 1429,
+      "selected_instructions": 446,
+      "base": 16
+    },
+    {
+      "id": "scored_0951",
+      "sample_instructions": 879,
+      "trimmed_sample_instructions": 879,
+      "selected_instructions": 265,
+      "base": 16
+    },
+    {
+      "id": "scored_0952",
+      "sample_instructions": 2120,
+      "trimmed_sample_instructions": 2120,
+      "selected_instructions": 638,
+      "base": 18
+    },
+    {
+      "id": "scored_0953",
+      "sample_instructions": 1843,
+      "trimmed_sample_instructions": 1843,
+      "selected_instructions": 600,
+      "base": 15
+    },
+    {
+      "id": "scored_0954",
+      "sample_instructions": 763,
+      "trimmed_sample_instructions": 763,
+      "selected_instructions": 229,
+      "base": 17
+    },
+    {
+      "id": "scored_0955",
+      "sample_instructions": 864,
+      "trimmed_sample_instructions": 864,
+      "selected_instructions": 270,
+      "base": 15
+    },
+    {
+      "id": "scored_0956",
+      "sample_instructions": 2254,
+      "trimmed_sample_instructions": 2254,
+      "selected_instructions": 726,
+      "base": 16
+    },
+    {
+      "id": "scored_0957",
+      "sample_instructions": 196,
+      "trimmed_sample_instructions": 196,
+      "selected_instructions": 71,
+      "base": 16
+    },
+    {
+      "id": "scored_0958",
+      "sample_instructions": 179,
+      "trimmed_sample_instructions": 179,
+      "selected_instructions": 65,
+      "base": 16
+    },
+    {
+      "id": "scored_0959",
+      "sample_instructions": 2379,
+      "trimmed_sample_instructions": 2379,
+      "selected_instructions": 749,
+      "base": 15
+    },
+    {
+      "id": "scored_0960",
+      "sample_instructions": 1275,
+      "trimmed_sample_instructions": 1275,
+      "selected_instructions": 400,
+      "base": 16
+    },
+    {
+      "id": "scored_0961",
+      "sample_instructions": 1255,
+      "trimmed_sample_instructions": 1255,
+      "selected_instructions": 380,
+      "base": 19
+    },
+    {
+      "id": "scored_0962",
+      "sample_instructions": 316,
+      "trimmed_sample_instructions": 316,
+      "selected_instructions": 91,
+      "base": 16
+    },
+    {
+      "id": "scored_0963",
+      "sample_instructions": 1241,
+      "trimmed_sample_instructions": 1241,
+      "selected_instructions": 384,
+      "base": 17
+    },
+    {
+      "id": "scored_0964",
+      "sample_instructions": 2073,
+      "trimmed_sample_instructions": 2073,
+      "selected_instructions": 667,
+      "base": 15
+    },
+    {
+      "id": "scored_0965",
+      "sample_instructions": 2038,
+      "trimmed_sample_instructions": 2038,
+      "selected_instructions": 660,
+      "base": 15
+    },
+    {
+      "id": "scored_0966",
+      "sample_instructions": 818,
+      "trimmed_sample_instructions": 818,
+      "selected_instructions": 251,
+      "base": 17
+    },
+    {
+      "id": "scored_0967",
+      "sample_instructions": 1047,
+      "trimmed_sample_instructions": 1047,
+      "selected_instructions": 312,
+      "base": 18
+    },
+    {
+      "id": "scored_0968",
+      "sample_instructions": 1637,
+      "trimmed_sample_instructions": 1637,
+      "selected_instructions": 493,
+      "base": 19
+    },
+    {
+      "id": "scored_0969",
+      "sample_instructions": 1528,
+      "trimmed_sample_instructions": 1528,
+      "selected_instructions": 466,
+      "base": 17
+    },
+    {
+      "id": "scored_0970",
+      "sample_instructions": 2317,
+      "trimmed_sample_instructions": 2317,
+      "selected_instructions": 753,
+      "base": 15
+    },
+    {
+      "id": "scored_0971",
+      "sample_instructions": 116,
+      "trimmed_sample_instructions": 116,
+      "selected_instructions": 45,
+      "base": 8
+    },
+    {
+      "id": "scored_0972",
+      "sample_instructions": 1217,
+      "trimmed_sample_instructions": 1217,
+      "selected_instructions": 452,
+      "base": 10
+    },
+    {
+      "id": "scored_0973",
+      "sample_instructions": 1119,
+      "trimmed_sample_instructions": 1119,
+      "selected_instructions": 335,
+      "base": 18
+    },
+    {
+      "id": "scored_0974",
+      "sample_instructions": 2348,
+      "trimmed_sample_instructions": 2348,
+      "selected_instructions": 754,
+      "base": 15
+    },
+    {
+      "id": "scored_0975",
+      "sample_instructions": 1459,
+      "trimmed_sample_instructions": 1459,
+      "selected_instructions": 472,
+      "base": 15
+    },
+    {
+      "id": "scored_0976",
+      "sample_instructions": 1300,
+      "trimmed_sample_instructions": 1300,
+      "selected_instructions": 376,
+      "base": 18
+    },
+    {
+      "id": "scored_0977",
+      "sample_instructions": 1641,
+      "trimmed_sample_instructions": 1641,
+      "selected_instructions": 494,
+      "base": 19
+    },
+    {
+      "id": "scored_0978",
+      "sample_instructions": 1045,
+      "trimmed_sample_instructions": 1045,
+      "selected_instructions": 321,
+      "base": 17
+    },
+    {
+      "id": "scored_0979",
+      "sample_instructions": 1763,
+      "trimmed_sample_instructions": 1763,
+      "selected_instructions": 541,
+      "base": 19
+    },
+    {
+      "id": "scored_0980",
+      "sample_instructions": 1332,
+      "trimmed_sample_instructions": 1332,
+      "selected_instructions": 424,
+      "base": 15
+    },
+    {
+      "id": "scored_0981",
+      "sample_instructions": 195,
+      "trimmed_sample_instructions": 195,
+      "selected_instructions": 64,
+      "base": 16
+    },
+    {
+      "id": "scored_0982",
+      "sample_instructions": 2765,
+      "trimmed_sample_instructions": 2765,
+      "selected_instructions": 860,
+      "base": 16
+    },
+    {
+      "id": "scored_0983",
+      "sample_instructions": 1561,
+      "trimmed_sample_instructions": 1561,
+      "selected_instructions": 486,
+      "base": 15
+    },
+    {
+      "id": "scored_0984",
+      "sample_instructions": 1402,
+      "trimmed_sample_instructions": 1402,
+      "selected_instructions": 425,
+      "base": 17
+    },
+    {
+      "id": "scored_0985",
+      "sample_instructions": 1345,
+      "trimmed_sample_instructions": 1345,
+      "selected_instructions": 395,
+      "base": 19
+    },
+    {
+      "id": "scored_0986",
+      "sample_instructions": 1705,
+      "trimmed_sample_instructions": 1705,
+      "selected_instructions": 532,
+      "base": 17
+    },
+    {
+      "id": "scored_0987",
+      "sample_instructions": 1687,
+      "trimmed_sample_instructions": 1687,
+      "selected_instructions": 506,
+      "base": 18
+    },
+    {
+      "id": "scored_0988",
+      "sample_instructions": 2026,
+      "trimmed_sample_instructions": 2026,
+      "selected_instructions": 661,
+      "base": 15
+    },
+    {
+      "id": "scored_0989",
+      "sample_instructions": 709,
+      "trimmed_sample_instructions": 709,
+      "selected_instructions": 197,
+      "base": 32
+    },
+    {
+      "id": "scored_0990",
+      "sample_instructions": 1815,
+      "trimmed_sample_instructions": 1815,
+      "selected_instructions": 558,
+      "base": 16
+    },
+    {
+      "id": "scored_0991",
+      "sample_instructions": 1785,
+      "trimmed_sample_instructions": 1785,
+      "selected_instructions": 531,
+      "base": 18
+    },
+    {
+      "id": "scored_0992",
+      "sample_instructions": 2616,
+      "trimmed_sample_instructions": 2616,
+      "selected_instructions": 830,
+      "base": 16
+    },
+    {
+      "id": "scored_0993",
+      "sample_instructions": 2284,
+      "trimmed_sample_instructions": 2284,
+      "selected_instructions": 713,
+      "base": 17
+    },
+    {
+      "id": "scored_0994",
+      "sample_instructions": 1787,
+      "trimmed_sample_instructions": 1787,
+      "selected_instructions": 590,
+      "base": 15
+    },
+    {
+      "id": "scored_0995",
+      "sample_instructions": 1696,
+      "trimmed_sample_instructions": 1696,
+      "selected_instructions": 540,
+      "base": 15
+    },
+    {
+      "id": "scored_0996",
+      "sample_instructions": 1385,
+      "trimmed_sample_instructions": 1385,
+      "selected_instructions": 430,
+      "base": 17
+    },
+    {
+      "id": "scored_0997",
+      "sample_instructions": 1493,
+      "trimmed_sample_instructions": 1493,
+      "selected_instructions": 456,
+      "base": 17
+    },
+    {
+      "id": "scored_0998",
+      "sample_instructions": 2111,
+      "trimmed_sample_instructions": 2111,
+      "selected_instructions": 670,
+      "base": 15
+    },
+    {
+      "id": "scored_0999",
+      "sample_instructions": 1215,
+      "trimmed_sample_instructions": 1215,
+      "selected_instructions": 349,
+      "base": 18
+    },
+    {
+      "id": "scored_1000",
+      "sample_instructions": 2346,
+      "trimmed_sample_instructions": 2346,
+      "selected_instructions": 756,
+      "base": 15
+    }
+  ]
+}

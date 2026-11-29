@@ -1,0 +1,35 @@
+[{"stream_name":"stderr","time":8.966780831,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.966843368,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.966850341,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.966853726,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.744601556,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.74464117,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.744647063,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.74465164,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.101873539,"data":"1000 puzzles, 26,902 targets, 4 workers\n"}
+,{"stream_name":"stdout","time":11.127800402,"data":"Writing solver.cpp\n"}
+,{"stream_name":"stdout","time":16.754447103,"data":"solver compiled\r\n"}
+,{"stream_name":"stdout","time":1932.720260381,"data":"setting 0 (w=8 o=2 pal=1): solved 1000/1000, score so far 181,205, improved 0, 1916s\n"}
+,{"stream_name":"stdout","time":3454.71455728,"data":"setting 1 (w=16 o=2 pal=2): solved 1000/1000, score so far 178,711, improved 434, 1522s\n"}
+,{"stream_name":"stdout","time":5537.21032939,"data":"setting 2 (w=16 o=2 pal=1): solved 1000/1000, score so far 178,215, improved 194, 2082s\n"}
+,{"stream_name":"stdout","time":7981.080102117,"data":"setting 3 (w=32 o=2 pal=1): solved 1000/1000, score so far 177,762, improved 177, 2444s\n"}
+,{"stream_name":"stdout","time":9549.903397567,"data":"setting 4 (w=8 o=2 pal=0): solved 1000/1000, score so far 174,383, improved 520, 1569s\n"}
+,{"stream_name":"stdout","time":10054.610769444,"data":"setting 5 (w=12 o=0 pal=1): solved 1000/1000, score so far 174,371, improved 4, 505s\n"}
+,{"stream_name":"stdout","time":11410.717117267,"data":"setting 6 (w=16 o=2 pal=1): solved 1000/1000, score so far 173,808, improved 144, 1356s\n"}
+,{"stream_name":"stdout","time":11917.700209689,"data":"setting 7 (w=12 o=1 pal=1): solved 1000/1000, score so far 173,808, improved 0, 507s\n"}
+,{"stream_name":"stdout","time":11917.70026138,"data":"portfolio done: 1000/1000 solved, 11901s\n"}
+,{"stream_name":"stdout","time":11917.86004315,"data":"all 1000 programs replayed and valid\n"}
+,{"stream_name":"stdout","time":11917.860086308,"data":"guaranteed-valid fallback programs used: 0\n"}
+,{"stream_name":"stdout","time":11917.860092715,"data":"TOTAL SCORE: 173,808 instructions\n"}
+,{"stream_name":"stdout","time":11917.860242419,"data":"lower bound (one instruction per uncovered target): 26,898\n"}
+,{"stream_name":"stdout","time":11918.063434583,"data":"wrote /kaggle/working/submission.csv (2.8 MB)\n"}
+,{"stream_name":"stdout","time":11918.169925428,"data":"submission ready - open the Outputs tab and Submit to the competition\n"}
+,{"stream_name":"stderr","time":11922.023140322,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11922.023191483,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11922.295154158,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11922.295195195,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11923.375932917,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11923.479809218,"data":"[NbConvertApp] Writing 45046 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":11926.856709559,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11927.70514702,"data":"[NbConvertApp] Writing 469930 bytes to __results__.html\n"}
+]

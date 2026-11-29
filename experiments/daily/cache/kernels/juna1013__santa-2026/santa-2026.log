@@ -1,0 +1,28 @@
+[{"stream_name":"stderr","time":8.263550291,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.263629175,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.263637448,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.263641933,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.975009460999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.975056142,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.975063258,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.975067651,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.945753718,"data":"sample total: 1490379 (期待値 1,490,379)\n"}
+,{"stream_name":"stdout","time":21.304192084,"data":"予測と実測が一致しないパズル数: 0\n"}
+,{"stream_name":"stdout","time":37.573069783,"data":"合計命令数  加算・乗算のみ: 390679  / 加減乗除: 341451  / 良いほうを採用: 341446\n"}
+,{"stream_name":"stdout","time":37.573122142,"data":"加減乗除のほうが短いパズル数: 994\n"}
+,{"stream_name":"stdout","time":532.131928739,"data":"total: 288757\n"}
+,{"stream_name":"stdout","time":532.132188188,"data":"1     15\n"}
+,{"stream_name":"stdout","time":532.132199236,"data":"2      1\n"}
+,{"stream_name":"stdout","time":532.132269452,"data":"4     30\n"}
+,{"stream_name":"stdout","time":532.132276604,"data":"5     90\n"}
+,{"stream_name":"stdout","time":532.132281452,"data":"6    864\n"}
+,{"stream_name":"stdout","time":532.132286264,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stderr","time":535.588043734,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":535.588088063,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":535.757542174,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":535.757580081,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":536.684829877,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":536.790081607,"data":"[NbConvertApp] Writing 46775 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":539.98632308,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":540.737288818,"data":"[NbConvertApp] Writing 396167 bytes to __results__.html\n"}
+]

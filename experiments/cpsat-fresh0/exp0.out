@@ -1,0 +1,2 @@
+Running as unit: run-rba1d2d20385c4b6197ab06cbecf2bab8.scope; invocation ID: e000cc3d93b54144ac1178823da6d672
+Experiment 0: passed {'bank': {'puzzles': 1000, 'saved': 0, 'cpu_hours': 0.3125111111111096, 'historical_rows_without_cpu': 0, 'accepted_sources': [], 'selected_recipe_counts': {'bank': 127249}, 'matched': 1000}}

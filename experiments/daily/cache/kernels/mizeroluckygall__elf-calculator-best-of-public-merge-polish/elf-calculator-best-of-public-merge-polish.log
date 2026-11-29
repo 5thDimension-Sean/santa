@@ -1,0 +1,44 @@
+[{"stream_name":"stderr","time":10.853759413,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.853824413,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.853828613,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.853832083,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.609785972,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.609823582,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.609827212,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.609836582,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.94544924,"data":"puzzles: /kaggle/input/competitions/santa-2026/puzzles.csv | cores: 4\n"}
+,{"stream_name":"stdout","time":17.354051393,"data":" 1000 valid programs, 1000 new best  \u003c- /kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":17.702204112,"data":" 1000 valid programs, 1000 new best  \u003c- /kaggle/input/datasets/konbu17/santa-2026-elf-calculator-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":17.990205411,"data":" 1000 valid programs,  960 new best  \u003c- /kaggle/input/notebooks/bikrambasnet1/santa-2026-arithmetic-graph-rewrites/submission.csv\n"}
+,{"stream_name":"stdout","time":18.305937602,"data":" 1000 valid programs,  661 new best  \u003c- /kaggle/input/notebooks/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-047/submission.csv\n"}
+,{"stream_name":"stdout","time":18.616985755,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-047/submission_live_merge.csv\n"}
+,{"stream_name":"stdout","time":18.934558825,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/hanifnoerrofiq/santa-2026-elf-calculator-verified-portfolio/submission.csv\n"}
+,{"stream_name":"stdout","time":19.280554265,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/ishankarnick/santa-2026-frontier-programs-132-678/submission.csv\n"}
+,{"stream_name":"stdout","time":19.56066767,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/kindasomethin/santa-2026-exact-portfolio-frontier-138084/submission.csv\n"}
+,{"stream_name":"stdout","time":19.879772588,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/kmmmvs/analysis-santa-2026/submission.csv\n"}
+,{"stream_name":"stdout","time":20.167056708,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/kmmmvs/santa-2026-verified-best-of-merge/submission.csv\n"}
+,{"stream_name":"stdout","time":20.470447026,"data":" 1000 valid programs,    1 new best  \u003c- /kaggle/input/notebooks/ozertuu/santa-2026-starter-notebook/submission.csv\n"}
+,{"stream_name":"stdout","time":20.788812275,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/romanrozen/santa-2026-icefire-strong-start/submission.csv\n"}
+,{"stream_name":"stdout","time":21.140587022,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/royalacecat/santa-2026-public-frontier-lb-135-895/submission.csv\n"}
+,{"stream_name":"stdout","time":21.222629848,"data":" 1000 valid programs,    0 new best  \u003c- /kaggle/input/notebooks/sacuscreed/public-merge/submission.csv\n"}
+,{"stream_name":"stdout","time":21.222678578,"data":"\n"}
+,{"stream_name":"stdout","time":21.222710768,"data":"starting point: 132,505 instructions\n"}
+,{"stream_name":"stdout","time":23.812088669,"data":"window compiled\n"}
+,{"stream_name":"stdout","time":26.634227104,"data":"suffix compiled\n"}
+,{"stream_name":"stdout","time":69.580807,"data":"window + suffix                          best so far   132,505  (  0 puzzles improved,   0.8 min)\n"}
+,{"stream_name":"stdout","time":69.59670227,"data":"step                                         total      time\n"}
+,{"stream_name":"stdout","time":69.59676351,"data":"best attached programs                     132,505      0.0m\n"}
+,{"stream_name":"stdout","time":69.59677288,"data":"window + suffix                            132,505      0.8m\n"}
+,{"stream_name":"stdout","time":69.596777419,"data":"\n"}
+,{"stream_name":"stdout","time":69.596781879,"data":"132,505 -\u003e 132,505  (0 fewer instructions, 1 minutes in total)\n"}
+,{"stream_name":"stdout","time":69.992400644,"data":"verified 1,000 programs | total 132,505 instructions | longest program 277\n"}
+,{"stream_name":"stdout","time":69.992522244,"data":"written: /kaggle/working/submission.csv and /kaggle/working/submission.zip\n"}
+,{"stream_name":"stderr","time":73.204326426,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":73.204438316,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":73.407762624,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":73.407796604,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":74.29535642,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":74.375567168,"data":"[NbConvertApp] Writing 50363 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":77.244723652,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":77.813524474,"data":"[NbConvertApp] Writing 373052 bytes to __results__.html\n"}
+]

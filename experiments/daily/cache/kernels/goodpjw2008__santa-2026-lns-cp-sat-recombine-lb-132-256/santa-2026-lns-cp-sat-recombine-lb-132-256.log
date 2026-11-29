@@ -1,0 +1,41 @@
+[{"stream_name":"stderr","time":10.362713995,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.362791165,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.362803765,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.362807825,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.112439139,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.112476829,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.112481419,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.112485319,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.841732802,"data":"referee self-test passed\n"}
+,{"stream_name":"stdout","time":17.323361414,"data":"per-puzzle best over all sources: 132,256 instructions\n"}
+,{"stream_name":"stdout","time":17.323397714,"data":"source of the shortest program per puzzle (ties credited to public notebooks): [('public_frontier', 999), ('our_programs', 1)]\n"}
+,{"stream_name":"stdout","time":25.582201614,"data":"compiled /kaggle/working/elfopt | 855 lines of C++\n"}
+,{"stream_name":"stdout","time":186.30998888,"data":"demo: 32 puzzles x 20s on 4 workers in 161s -\u003e 0 instructions saved\n"}
+,{"stream_name":"stdout","time":186.3100326,"data":"scored_0904 106 -\u003e 106 evals 26963 acc 8019 strict 0 pair 31 help 6271 rejP 0 rejPs 0 kicks 10 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31003931,"data":"scored_0632 184 -\u003e 184 evals 965 acc 219 strict 0 pair 0 help 211 rejP 0 rejPs 0 kicks 0 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31004446,"data":"scored_0117 188 -\u003e 188 evals 1630 acc 404 strict 0 pair 0 help 388 rejP 13 rejPs 0 kicks 0 t 20.1\n"}
+,{"stream_name":"stdout","time":186.31004907,"data":"scored_0518 195 -\u003e 195 evals 2540 acc 743 strict 0 pair 0 help 735 rejP 4 rejPs 0 kicks 0 t 20.2\n"}
+,{"stream_name":"stdout","time":186.31005427,"data":"scored_0697 93 -\u003e 93 evals 14930 acc 4439 strict 0 pair 25 help 3149 rejP 0 rejPs 0 kicks 3 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31006,"data":"scored_0037 190 -\u003e 190 evals 1270 acc 339 strict 0 pair 0 help 338 rejP 0 rejPs 0 kicks 0 t 20.1\n"}
+,{"stream_name":"stdout","time":186.31006518,"data":"scored_0608 145 -\u003e 145 evals 8361 acc 2490 strict 0 pair 0 help 2465 rejP 0 rejPs 0 kicks 0 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31006964,"data":"scored_0641 110 -\u003e 110 evals 11045 acc 3242 strict 2 pair 0 help 2858 rejP 0 rejPs 0 kicks 3 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31007434,"data":"scored_0188 93 -\u003e 93 evals 43982 acc 12820 strict 0 pair 53 help 9711 rejP 0 rejPs 0 kicks 15 t 20.0\n"}
+,{"stream_name":"stdout","time":186.3100789,"data":"scored_0753 89 -\u003e 89 evals 11910 acc 3410 strict 0 pair 0 help 1942 rejP 0 rejPs 0 kicks 8 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31008379,"data":"scored_0310 105 -\u003e 105 evals 10386 acc 2994 strict 0 pair 1 help 1487 rejP 0 rejPs 0 kicks 8 t 20.0\n"}
+,{"stream_name":"stdout","time":186.31008878,"data":"scored_0738 97 -\u003e 97 evals 20708 acc 5991 strict 0 pair 0 help 4558 rejP 0 rejPs 0 kicks 6 t 20.0\n"}
+,{"stream_name":"stdout","time":189.736544594,"data":"submission.csv            : 1000 programs, all valid, total = 132,256 instructions (= title score)\n"}
+,{"stream_name":"stdout","time":189.736599904,"data":"submission_live_merge.csv : 1000 programs, all valid, total = 132,256 instructions (ours + live public + demo)\n"}
+,{"stream_name":"stderr","time":193.136601172,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":193.136639632,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":193.318966195,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":193.319002085,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":194.168977537,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":194.271666842,"data":"[NbConvertApp] Writing 2169223 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":196.964692052,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":197.636968231,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":197.637004891,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":197.637387582,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":197.637433902,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":197.637719372,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":197.638083652,"data":"[NbConvertApp] Writing 480528 bytes to __results__.html\n"}
+]

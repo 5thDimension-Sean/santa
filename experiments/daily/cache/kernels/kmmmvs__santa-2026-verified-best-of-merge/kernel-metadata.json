@@ -1,0 +1,35 @@
+{
+  "id": "kmmmvs/santa-2026-verified-best-of-merge",
+  "id_no": 146108006,
+  "title": "Santa 2026 Verified Best-of Merge",
+  "code_file": "santa-2026-verified-best-of-merge.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "kmmmvs/santa-2026-improver-programs"
+  ],
+  "kernel_sources": [
+    "asteriospanoras/santa-2026-best-public-score-dataset-fails",
+    "romanrozen/santa-2026-icefire-strong-start",
+    "wangjakie/santa-2026-gpu-recipe-fusion-and-dag-search",
+    "mizeroluckygall/elf-calculator-best-of-public-merge-polish",
+    "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256",
+    "kindasomethin/santa-2026-exact-portfolio-frontier-128173",
+    "amanatar/santa-2026-fast-validator-eda-sota-baseline",
+    "royalacecat/santa-2026-public-frontier-score-127-359",
+    "ozertuu/santa-2026-multi-engine-frontier-lb-127-305",
+    "ishankarnick/santa-2026-frontier-programs-126-834"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

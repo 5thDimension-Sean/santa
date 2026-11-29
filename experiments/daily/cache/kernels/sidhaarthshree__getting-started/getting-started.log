@@ -1,0 +1,29 @@
+[{"stream_name":"stderr","time":12.338114404,"data":"0.01s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.338176236,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.338182786,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.33818663,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.460064892,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.460118978,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.460125193,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.460129426,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.098255971,"data":"Environment initialized successfully!\n"}
+,{"stream_name":"stdout","time":20.135995027,"data":"✅ Referee unit test passed! Program cost: 3 instructions.\n"}
+,{"stream_name":"stdout","time":20.265548323,"data":"Loading puzzles from: /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":20.265593679,"data":"Total Puzzles: 1000\n"}
+,{"stream_name":"stdout","time":24.046924823,"data":"EDA plots generated and displayed successfully!\n"}
+,{"stream_name":"stdout","time":24.146863446,"data":"Solved puzzle scored_0001 using Binary Doubling: 2341 instructions.\n"}
+,{"stream_name":"stdout","time":30.055200051,"data":"Successfully solved and verified all 1000 puzzles!\n"}
+,{"stream_name":"stdout","time":30.055244973,"data":"Total Instructions: 1,490,376\n"}
+,{"stream_name":"stdout","time":30.055250089,"data":"Average instructions per puzzle: 1490.4\n"}
+,{"stream_name":"stdout","time":30.720580551,"data":"✅ Submission successfully saved to /kaggle/working/submission.csv with shape (1000, 2)\n"}
+,{"stream_name":"stderr","time":35.282144247,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":35.282183745,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":35.536882701,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":35.536919628,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36.774635286,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36.909758464,"data":"[NbConvertApp] Writing 687143 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":40.580131656,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":41.480725222,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":41.480763062,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":41.481452662,"data":"[NbConvertApp] Writing 379454 bytes to __results__.html\n"}
+]

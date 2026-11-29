@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":8.912709208,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.912809091,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.91281608,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.912820941,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.706545639,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.706584672,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.706591039,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.706596135,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.059167433,"data":"Libraries imported successfully!\n"}
+,{"stream_name":"stdout","time":15.307021113,"data":"Puzzles Path: /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/puzzles.csv\n"}
+,{"stream_name":"stdout","time":15.307063151,"data":"Loaded 1000 puzzles.\n"}
+,{"stream_name":"stdout","time":15.307069093,"data":"Sample puzzle (scored_0001):\n"}
+,{"stream_name":"stdout","time":15.307073836,"data":"  Registers: 48, Starts: [631, 889, 1205, 1563], Targets: 32, Value Limit: 1,445,817,928,925,762\n"}
+,{"stream_name":"stdout","time":15.335079226,"data":"Referee engine compiled and verified!\n"}
+,{"stream_name":"stdout","time":15.440790833,"data":"Discovered 22 candidate CSVs:\n"}
+,{"stream_name":"stdout","time":15.440820835,"data":"  /kaggle/input/santa-2026-verified-programs/best_programs.csv\n"}
+,{"stream_name":"stdout","time":15.44082666,"data":"  /kaggle/input/santa-2026-rudolph-programs/rudolph_programs.csv\n"}
+,{"stream_name":"stdout","time":15.440831408,"data":"  /kaggle/input/santa-2026-hyperwalk-programs-127988/best_programs.csv\n"}
+,{"stream_name":"stdout","time":15.440835899,"data":"  /kaggle/input/santa-2026-hyperwalk-programs-127988/public_baseline_127992.csv\n"}
+,{"stream_name":"stdout","time":15.440840838,"data":"  /kaggle/input/santa-2026-basin-lineage-programs/sources.csv\n"}
+,{"stream_name":"stdout","time":15.440890333,"data":"  /kaggle/input/santa-2026-basin-lineage-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":15.440895228,"data":"  /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv\n"}
+,{"stream_name":"stdout","time":15.440899963,"data":"  /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/experiments.csv\n"}
+,{"stream_name":"stdout","time":15.440904958,"data":"  /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/headroom_independent_build.csv\n"}
+,{"stream_name":"stdout","time":15.440909913,"data":"  /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/public_day_ago.csv\n"}
+,{"stream_name":"stdout","time":15.440913178,"data":"  /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/public_lineage.csv\n"}
+,{"stream_name":"stdout","time":15.440916255,"data":"  /kaggle/input/santa-2026-verified-programs-127360/programs.csv\n"}
+,{"stream_name":"stdout","time":15.440919257000001,"data":"  /kaggle/input/santa-2026-dag-lns-programs/frontier_20nov.csv\n"}
+,{"stream_name":"stdout","time":15.440923448,"data":"  /kaggle/input/santa-2026-dag-lns-programs/frontier_22nov.csv\n"}
+,{"stream_name":"stdout","time":15.440948461,"data":"  /kaggle/input/santa-2026-dag-lns-programs/our_programs.csv\n"}
+,{"stream_name":"stdout","time":15.440953946,"data":"  /kaggle/input/santa-2026-dag-lns-programs/public_frontier.csv\n"}
+,{"stream_name":"stdout","time":15.440959091,"data":"  /kaggle/input/santa-2026-elf-calculator-127841/submission_127841.csv\n"}
+,{"stream_name":"stdout","time":15.440963975,"data":"  /kaggle/input/santa-2026-elf-r27-frontier/submission.csv\n"}
+,{"stream_name":"stdout","time":15.440968698,"data":"  /kaggle/input/santa-2026-value-graph-lns-programs/best_programs.csv\n"}
+,{"stream_name":"stdout","time":15.440973465,"data":"  /kaggle/input/santa-2026-arithmetic-program-atlas/submission (34).csv\n"}
+,{"stream_name":"stdout","time":15.440978261,"data":"  /kaggle/input/santa-2026-frontier-programs/sources.csv\n"}
+,{"stream_name":"stdout","time":15.440982987,"data":"  /kaggle/input/santa-2026-frontier-programs/submission.csv\n"}
+,{"stream_name":"stdout","time":15.440987721,"data":"Loading Base Bank: /kaggle/input/santa-2026-dag-lns-programs/our_programs.csv\n"}
+,{"stream_name":"stdout","time":15.609163889,"data":"  Base Bank score: 127,203 instructions\n"}
+,{"stream_name":"stdout","time":19.259319088,"data":"\n"}
+,{"stream_name":"stdout","time":19.259357627,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":19.259363532,"data":"SYNTHESIZED ENVELOPE SCORE: 127,203 INSTRUCTIONS\n"}
+,{"stream_name":"stdout","time":19.259368555000002,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":20.357714752,"data":"Starting 100% strict verification across all 1,000 puzzles...\n"}
+,{"stream_name":"stdout","time":20.35776659,"data":"\n"}
+,{"stream_name":"stdout","time":20.357772061,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":20.357777001,"data":"VERIFICATION SUCCESSFUL: ALL 1,000 PUZZLES COMPLIANT\n"}
+,{"stream_name":"stdout","time":20.357781486,"data":"TOTAL SCORE: 127,203 INSTRUCTIONS\n"}
+,{"stream_name":"stdout","time":20.35778656,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":20.357789988,"data":"Successfully exported submission.csv (1.95 MB)\n"}
+,{"stream_name":"stdout","time":20.357793056,"data":"Max cell size: 3,909 bytes (Kaggle limit: 131,072 bytes)\n"}
+,{"stream_name":"stderr","time":24.005647081,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24.00568254,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24.191540816,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24.191569947,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":25.193104469,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":25.302599551,"data":"[NbConvertApp] Writing 131551 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":28.748970535,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.550106077,"data":"[NbConvertApp] Writing 444657 bytes to __results__.html\n"}
+]

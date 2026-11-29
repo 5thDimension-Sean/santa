@@ -1,0 +1,93 @@
+[{"stream_name":"stderr","time":11.839216406,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.839374236,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.839389489,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.839394011,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.756376885,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.756422268,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.756426689,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.756430317,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.145058502,"data":"[2026-11-27 19:57:08] Cloud Worker started.\n"}
+,{"stream_name":"stdout","time":17.975230434,"data":"Loaded 1000 competition puzzles.\n"}
+,{"stream_name":"stdout","time":17.975273364,"data":"Discovered 23 candidate bank CSVs in cloud input.\n"}
+,{"stream_name":"stdout","time":23.544639112,"data":"Verified Baseline Score: 127,202 instructions across 1000 puzzles.\n"}
+,{"stream_name":"stdout","time":23.761247057,"data":"[2026-11-27 19:57:16] Saved: 127,202 instructions -\u003e /kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":30.910421911,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":30.910460294,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stderr","time":31.113553292,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":31.113588462,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stderr","time":31.113595339,"data":"\n"}
+,{"stream_name":"stderr","time":31.113600067,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":31.113625558,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stdout","time":31.681414862,"data":"Assigned 60 puzzles (lengths 210 to 198)\n"}
+,{"stream_name":"stdout","time":31.681447411,"data":"Allocating up to 300s per puzzle with 4 parallel CP-SAT workers.\n"}
+,{"stream_name":"stdout","time":31.681451006,"data":"[2026-11-27 19:57:24] [1/60] Optimizing scored_0209 (current len: 210, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681511981,"data":"[2026-11-27 19:57:24] [2/60] Optimizing scored_0813 (current len: 210, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681532751,"data":"[2026-11-27 19:57:24] [3/60] Optimizing scored_0859 (current len: 210, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681536574,"data":"[2026-11-27 19:57:24] [4/60] Optimizing scored_0403 (current len: 209, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681539749,"data":"[2026-11-27 19:57:24] [5/60] Optimizing scored_0552 (current len: 209, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681557758,"data":"[2026-11-27 19:57:24] [6/60] Optimizing scored_0145 (current len: 208, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681560927,"data":"[2026-11-27 19:57:24] [7/60] Optimizing scored_0159 (current len: 208, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.68156375,"data":"[2026-11-27 19:57:24] [8/60] Optimizing scored_0899 (current len: 208, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681566627,"data":"[2026-11-27 19:57:24] [9/60] Optimizing scored_0328 (current len: 207, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681569354,"data":"[2026-11-27 19:57:24] [10/60] Optimizing scored_0526 (current len: 207, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681572151,"data":"[2026-11-27 19:57:24] [11/60] Optimizing scored_0776 (current len: 207, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681574889,"data":"[2026-11-27 19:57:24] [12/60] Optimizing scored_0788 (current len: 207, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681577746,"data":"[2026-11-27 19:57:24] [13/60] Optimizing scored_0170 (current len: 206, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681580443,"data":"[2026-11-27 19:57:24] [14/60] Optimizing scored_0208 (current len: 206, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681583125,"data":"[2026-11-27 19:57:24] [15/60] Optimizing scored_0263 (current len: 206, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681585812,"data":"[2026-11-27 19:57:24] [16/60] Optimizing scored_0565 (current len: 206, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681588564,"data":"[2026-11-27 19:57:24] [17/60] Optimizing scored_0057 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.68159124,"data":"[2026-11-27 19:57:24] [18/60] Optimizing scored_0106 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681593928,"data":"[2026-11-27 19:57:24] [19/60] Optimizing scored_0283 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681596615,"data":"[2026-11-27 19:57:24] [20/60] Optimizing scored_0319 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681599628,"data":"[2026-11-27 19:57:24] [21/60] Optimizing scored_0333 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.681605474,"data":"[2026-11-27 19:57:24] [22/60] Optimizing scored_0580 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897258301,"data":"[2026-11-27 19:57:24] [23/60] Optimizing scored_0647 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897322302,"data":"[2026-11-27 19:57:24] [24/60] Optimizing scored_0702 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897328692,"data":"[2026-11-27 19:57:24] [25/60] Optimizing scored_0856 (current len: 205, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897332924,"data":"[2026-11-27 19:57:24] [26/60] Optimizing scored_0254 (current len: 204, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897337116,"data":"[2026-11-27 19:57:24] [27/60] Optimizing scored_0819 (current len: 204, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897341484000002,"data":"[2026-11-27 19:57:24] [28/60] Optimizing scored_0918 (current len: 204, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897345506,"data":"[2026-11-27 19:57:24] [29/60] Optimizing scored_0004 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897349715,"data":"[2026-11-27 19:57:24] [30/60] Optimizing scored_0179 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897372487,"data":"[2026-11-27 19:57:24] [31/60] Optimizing scored_0454 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897378041,"data":"[2026-11-27 19:57:24] [32/60] Optimizing scored_0845 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897382256,"data":"[2026-11-27 19:57:24] [33/60] Optimizing scored_0902 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897386347,"data":"[2026-11-27 19:57:24] [34/60] Optimizing scored_0912 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.89739044,"data":"[2026-11-27 19:57:24] [35/60] Optimizing scored_0952 (current len: 203, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897394464,"data":"[2026-11-27 19:57:24] [36/60] Optimizing scored_0043 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897398621,"data":"[2026-11-27 19:57:24] [37/60] Optimizing scored_0594 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897403242,"data":"[2026-11-27 19:57:24] [38/60] Optimizing scored_0664 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897413084,"data":"[2026-11-27 19:57:24] [39/60] Optimizing scored_0766 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897416174,"data":"[2026-11-27 19:57:24] [40/60] Optimizing scored_0834 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897418895,"data":"[2026-11-27 19:57:24] [41/60] Optimizing scored_0932 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897421608,"data":"[2026-11-27 19:57:24] [42/60] Optimizing scored_0946 (current len: 202, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897424453,"data":"[2026-11-27 19:57:24] [43/60] Optimizing scored_0033 (current len: 201, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897428323,"data":"[2026-11-27 19:57:24] [44/60] Optimizing scored_0074 (current len: 201, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":31.897435177,"data":"[2026-11-27 19:57:24] [45/60] Optimizing scored_0112 (current len: 201, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217429977,"data":"[2026-11-27 19:57:24] [46/60] Optimizing scored_0119 (current len: 201, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217461067,"data":"[2026-11-27 19:57:24] [47/60] Optimizing scored_0514 (current len: 201, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217466327,"data":"[2026-11-27 19:57:24] [48/60] Optimizing scored_0342 (current len: 200, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217475974,"data":"[2026-11-27 19:57:24] [49/60] Optimizing scored_0527 (current len: 200, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.21749438,"data":"[2026-11-27 19:57:24] [50/60] Optimizing scored_0790 (current len: 200, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217499339,"data":"[2026-11-27 19:57:24] [51/60] Optimizing scored_0198 (current len: 199, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217504261,"data":"[2026-11-27 19:57:24] [52/60] Optimizing scored_0230 (current len: 199, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217509153,"data":"[2026-11-27 19:57:24] [53/60] Optimizing scored_0285 (current len: 199, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217514159,"data":"[2026-11-27 19:57:24] [54/60] Optimizing scored_0494 (current len: 199, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217518874,"data":"[2026-11-27 19:57:24] [55/60] Optimizing scored_0857 (current len: 199, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217523588,"data":"[2026-11-27 19:57:24] [56/60] Optimizing scored_0115 (current len: 198, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217539605,"data":"[2026-11-27 19:57:24] [57/60] Optimizing scored_0133 (current len: 198, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217543844,"data":"[2026-11-27 19:57:24] [58/60] Optimizing scored_0262 (current len: 198, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217547902,"data":"[2026-11-27 19:57:24] [59/60] Optimizing scored_0452 (current len: 198, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.217551935,"data":"[2026-11-27 19:57:24] [60/60] Optimizing scored_0993 (current len: 198, elapsed: 0.3m)...\n"}
+,{"stream_name":"stdout","time":32.243921832,"data":"[2026-11-27 19:57:25] Saved: 127,202 instructions -\u003e /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":32.243963616,"data":"Finished! Total improvements: 0. Final Score: 127,202 instructions.\n"}
+,{"stream_name":"stderr","time":36.192694461,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":36.192734749,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":36.422314864,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":36.422350468,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":37.502006258,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":37.600949130000004,"data":"[NbConvertApp] Writing 18070 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":41.170892211,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":41.888286699,"data":"[NbConvertApp] Writing 322632 bytes to __results__.html\n"}
+]

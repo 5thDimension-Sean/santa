@@ -1,0 +1,27 @@
+{
+  "puzzles": 1000,
+  "total_instructions": 132070,
+  "max_instructions": 277,
+  "max_program_bytes": 3977,
+  "all_valid": true,
+  "embedded_score": 132070,
+  "saved_vs_embedded": 0,
+  "supplied_score": 132071,
+  "mode": "search",
+  "saved_vs_supplied": 1,
+  "completed_jobs": 1314,
+  "errors": [],
+  "budget_timeouts": [
+    {
+      "id": "scored_0692",
+      "kind": "bridge"
+    },
+    {
+      "id": "scored_0712",
+      "kind": "bridge"
+    }
+  ],
+  "seconds": 1803.172,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "uploaded_to_kaggle": false
+}

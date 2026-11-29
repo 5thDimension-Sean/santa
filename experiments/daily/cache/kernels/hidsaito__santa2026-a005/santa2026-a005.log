@@ -1,0 +1,21 @@
+[{"stream_name":"stderr","time":8.726816627,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.726877495,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.72688289,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.726885683,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.51384042,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.513875408,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.513880962,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.513885389,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.176713295,"data":"A004: 138,328 instructions | 15 shorter rows\n"}
+,{"stream_name":"stdout","time":12.17675849,"data":"A005: 138,290 instructions | 35 shorter rows\n"}
+,{"stream_name":"stdout","time":12.263222641,"data":"Final: 138,290 instructions | 1,000 verified puzzles | 52 below A004\n"}
+,{"stream_name":"stdout","time":12.263268974,"data":"Submission SHA-256: 23334d06aa4e33f429a780c9a486ab8495389f05a4bfb7edea66643d468143ba\n"}
+,{"stream_name":"stderr","time":15.639184752,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15.639232024,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.833835157,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.833874615,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.785750294,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16.882801234,"data":"[NbConvertApp] Writing 128939 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":20.169511078,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20.991651814,"data":"[NbConvertApp] Writing 522761 bytes to __results__.html\n"}
+]

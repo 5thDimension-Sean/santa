@@ -1,0 +1,25 @@
+[{"stream_name":"stderr","time":11.856961571,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.857014271,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.857021728,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.857027227,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.769821861,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.769951916,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.769974754,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.769981082,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.894540584,"data":"Loaded 1,000 puzzles from /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":15.094540522,"data":"Reading candidate file: /kaggle/input/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv\n"}
+,{"stream_name":"stdout","time":16.111393614,"data":"Reading candidate file: /kaggle/input/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints/submission_137738.csv\n"}
+,{"stream_name":"stdout","time":16.319314975,"data":"Stage 1 (Exact Portfolio Merge): 135,891 instructions across 1,000 puzzles\n"}
+,{"stream_name":"stdout","time":296.63486089,"data":"Stage 2 (MILP Paired Helpers): 135,885 instructions (saved 6) in 280.2s\n"}
+,{"stream_name":"stdout","time":453.467070262,"data":"Stage 3 (Cost-Aware C++ Alloc): 135,885 instructions (total saved vs merge: 6) in 156.4s\n"}
+,{"stream_name":"stdout","time":453.467241852,"data":"Sources: {'portfolio_merge': 995, 'milp_paired': 5}\n"}
+,{"stream_name":"stdout","time":453.468395764,"data":"VERIFIED 1,000 programs | Total instructions: 135,885\n"}
+,{"stream_name":"stderr","time":457.015413745,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":457.015446142,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":457.228744194,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":457.228779975,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":458.291783975,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":458.387691772,"data":"[NbConvertApp] Writing 45356 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":461.979513095,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":462.846066455,"data":"[NbConvertApp] Writing 452620 bytes to __results__.html\n"}
+]

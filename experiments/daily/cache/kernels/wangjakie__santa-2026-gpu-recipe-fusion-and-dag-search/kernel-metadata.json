@@ -1,0 +1,26 @@
+{
+  "id": "wangjakie/santa-2026-gpu-recipe-fusion-and-dag-search",
+  "id_no": 146140466,
+  "title": "Santa 2026 | GPU Recipe Fusion and DAG Search",
+  "code_file": "santa-2026-gpu-recipe-fusion-and-dag-search.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs",
+    "asteriospanoras/santa-2026-elf-programs-and-experiments"
+  ],
+  "kernel_sources": [
+    "romanrozen/santa-2026-icefire-strong-start"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,85 @@
+[{"stream_name":"stderr","time":10.111618453,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.111714226,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.111723091,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.111726847,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.998072486,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.998123733,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.998130668,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.998135474,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.085849038,"data":"Puzzles: (1000, 5) Sample: (1000, 2)\n"}
+,{"stream_name":"stdout","time":17.951168612,"data":"Baseline instructions: 1490379\n"}
+,{"stream_name":"stdout","time":17.951233961,"data":"Baseline valid: 1000 /1000\n"}
+,{"stream_name":"stdout","time":17.951241328000002,"data":"Errors: []\n"}
+,{"stream_name":"stdout","time":238.819851793,"data":"Optimized 20/1000 | elapsed: 220.6s | avg/puzzle: 11.03s\n"}
+,{"stream_name":"stdout","time":463.909320062,"data":"Optimized 40/1000 | elapsed: 445.7s | avg/puzzle: 11.14s\n"}
+,{"stream_name":"stdout","time":677.131481652,"data":"Optimized 60/1000 | elapsed: 658.9s | avg/puzzle: 10.98s\n"}
+,{"stream_name":"stdout","time":903.204698665,"data":"Optimized 80/1000 | elapsed: 884.9s | avg/puzzle: 11.06s\n"}
+,{"stream_name":"stdout","time":1108.907764992,"data":"Optimized 100/1000 | elapsed: 1090.7s | avg/puzzle: 10.91s\n"}
+,{"stream_name":"stdout","time":1345.613282713,"data":"Optimized 120/1000 | elapsed: 1327.4s | avg/puzzle: 11.06s\n"}
+,{"stream_name":"stdout","time":1526.622758292,"data":"Optimized 140/1000 | elapsed: 1508.4s | avg/puzzle: 10.77s\n"}
+,{"stream_name":"stdout","time":1760.652692069,"data":"Optimized 160/1000 | elapsed: 1742.4s | avg/puzzle: 10.89s\n"}
+,{"stream_name":"stdout","time":2028.375611161,"data":"Optimized 180/1000 | elapsed: 2010.2s | avg/puzzle: 11.17s\n"}
+,{"stream_name":"stdout","time":2254.169265844,"data":"Optimized 200/1000 | elapsed: 2236.0s | avg/puzzle: 11.18s\n"}
+,{"stream_name":"stdout","time":2500.930818921,"data":"Optimized 220/1000 | elapsed: 2482.7s | avg/puzzle: 11.29s\n"}
+,{"stream_name":"stdout","time":2711.347291904,"data":"Optimized 240/1000 | elapsed: 2693.2s | avg/puzzle: 11.22s\n"}
+,{"stream_name":"stdout","time":2932.36487471,"data":"Optimized 260/1000 | elapsed: 2914.1s | avg/puzzle: 11.21s\n"}
+,{"stream_name":"stdout","time":3169.384944928,"data":"Optimized 280/1000 | elapsed: 3151.2s | avg/puzzle: 11.25s\n"}
+,{"stream_name":"stdout","time":3372.083195933,"data":"Optimized 300/1000 | elapsed: 3353.9s | avg/puzzle: 11.18s\n"}
+,{"stream_name":"stdout","time":3602.347218179,"data":"Optimized 320/1000 | elapsed: 3584.1s | avg/puzzle: 11.20s\n"}
+,{"stream_name":"stdout","time":3877.046440182,"data":"Optimized 340/1000 | elapsed: 3858.8s | avg/puzzle: 11.35s\n"}
+,{"stream_name":"stdout","time":4107.03156824,"data":"Optimized 360/1000 | elapsed: 4088.8s | avg/puzzle: 11.36s\n"}
+,{"stream_name":"stdout","time":4333.449447989,"data":"Optimized 380/1000 | elapsed: 4315.2s | avg/puzzle: 11.36s\n"}
+,{"stream_name":"stdout","time":4537.764316242,"data":"Optimized 400/1000 | elapsed: 4519.6s | avg/puzzle: 11.30s\n"}
+,{"stream_name":"stdout","time":4775.818890313,"data":"Optimized 420/1000 | elapsed: 4757.6s | avg/puzzle: 11.33s\n"}
+,{"stream_name":"stdout","time":5022.008401729,"data":"Optimized 440/1000 | elapsed: 5003.8s | avg/puzzle: 11.37s\n"}
+,{"stream_name":"stdout","time":5252.244810399,"data":"Optimized 460/1000 | elapsed: 5234.0s | avg/puzzle: 11.38s\n"}
+,{"stream_name":"stdout","time":5446.960118402,"data":"Optimized 480/1000 | elapsed: 5428.8s | avg/puzzle: 11.31s\n"}
+,{"stream_name":"stdout","time":5666.002516007,"data":"Optimized 500/1000 | elapsed: 5647.8s | avg/puzzle: 11.30s\n"}
+,{"stream_name":"stdout","time":5898.496853295,"data":"Optimized 520/1000 | elapsed: 5880.3s | avg/puzzle: 11.31s\n"}
+,{"stream_name":"stdout","time":6132.886209125,"data":"Optimized 540/1000 | elapsed: 6114.7s | avg/puzzle: 11.32s\n"}
+,{"stream_name":"stdout","time":6322.511387759,"data":"Optimized 560/1000 | elapsed: 6304.3s | avg/puzzle: 11.26s\n"}
+,{"stream_name":"stdout","time":6556.477385394,"data":"Optimized 580/1000 | elapsed: 6538.3s | avg/puzzle: 11.27s\n"}
+,{"stream_name":"stdout","time":6762.601226812,"data":"Optimized 600/1000 | elapsed: 6744.4s | avg/puzzle: 11.24s\n"}
+,{"stream_name":"stdout","time":6979.023683098,"data":"Optimized 620/1000 | elapsed: 6960.8s | avg/puzzle: 11.23s\n"}
+,{"stream_name":"stdout","time":7204.976791589,"data":"Optimized 640/1000 | elapsed: 7186.8s | avg/puzzle: 11.23s\n"}
+,{"stream_name":"stdout","time":7421.612627947,"data":"Optimized 660/1000 | elapsed: 7403.4s | avg/puzzle: 11.22s\n"}
+,{"stream_name":"stdout","time":7650.774970797,"data":"Optimized 680/1000 | elapsed: 7632.6s | avg/puzzle: 11.22s\n"}
+,{"stream_name":"stdout","time":7912.644982413,"data":"Optimized 700/1000 | elapsed: 7894.4s | avg/puzzle: 11.28s\n"}
+,{"stream_name":"stdout","time":8142.467098896,"data":"Optimized 720/1000 | elapsed: 8124.3s | avg/puzzle: 11.28s\n"}
+,{"stream_name":"stdout","time":8375.440627191,"data":"Optimized 740/1000 | elapsed: 8357.2s | avg/puzzle: 11.29s\n"}
+,{"stream_name":"stdout","time":8626.236418957,"data":"Optimized 760/1000 | elapsed: 8608.0s | avg/puzzle: 11.33s\n"}
+,{"stream_name":"stdout","time":8873.851098724,"data":"Optimized 780/1000 | elapsed: 8855.6s | avg/puzzle: 11.35s\n"}
+,{"stream_name":"stdout","time":9107.939037855,"data":"Optimized 800/1000 | elapsed: 9089.7s | avg/puzzle: 11.36s\n"}
+,{"stream_name":"stdout","time":9332.983726961,"data":"Optimized 820/1000 | elapsed: 9314.8s | avg/puzzle: 11.36s\n"}
+,{"stream_name":"stdout","time":9574.424934,"data":"Optimized 840/1000 | elapsed: 9556.2s | avg/puzzle: 11.38s\n"}
+,{"stream_name":"stdout","time":9795.655066192,"data":"Optimized 860/1000 | elapsed: 9777.5s | avg/puzzle: 11.37s\n"}
+,{"stream_name":"stdout","time":9961.753110925,"data":"Optimized 880/1000 | elapsed: 9943.6s | avg/puzzle: 11.30s\n"}
+,{"stream_name":"stdout","time":10151.45279845,"data":"Optimized 900/1000 | elapsed: 10133.2s | avg/puzzle: 11.26s\n"}
+,{"stream_name":"stdout","time":10354.53392996,"data":"Optimized 920/1000 | elapsed: 10336.3s | avg/puzzle: 11.24s\n"}
+,{"stream_name":"stdout","time":10561.967518747,"data":"Optimized 940/1000 | elapsed: 10543.8s | avg/puzzle: 11.22s\n"}
+,{"stream_name":"stdout","time":10773.308373554,"data":"Optimized 960/1000 | elapsed: 10755.1s | avg/puzzle: 11.20s\n"}
+,{"stream_name":"stdout","time":10990.180752212,"data":"Optimized 980/1000 | elapsed: 10972.0s | avg/puzzle: 11.20s\n"}
+,{"stream_name":"stdout","time":11235.851907955,"data":"Optimized 1000/1000 | elapsed: 11217.9s | avg/puzzle: 11.22s\n"}
+,{"stream_name":"stdout","time":11235.851952597,"data":"Elapsed seconds: 11217.87\n"}
+,{"stream_name":"stdout","time":11235.851960092,"data":"Candidate errors: []\n"}
+,{"stream_name":"stdout","time":11238.762582249,"data":"Official sample baseline instructions: 1490379\n"}
+,{"stream_name":"stdout","time":11238.762641894,"data":"ELF-X v2007 selected instructions: 363733\n"}
+,{"stream_name":"stdout","time":11238.762647329,"data":"Puzzles improved vs sample: 998 /1000\n"}
+,{"stream_name":"stdout","time":11238.762650664,"data":"Instructions saved: 1126646\n"}
+,{"stream_name":"stdout","time":11238.762654047,"data":"Reduction percent: 75.59 %\n"}
+,{"stream_name":"stdout","time":11239.216305519,"data":"Saved /kaggle/working/submission_v2007.csv\n"}
+,{"stream_name":"stdout","time":11239.216362441,"data":"Saved /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":11240.235778954,"data":"Rows: 1000\n"}
+,{"stream_name":"stdout","time":11240.235814928,"data":"Valid programs: 1000 /1000\n"}
+,{"stream_name":"stdout","time":11240.235820899,"data":"Verified instruction total: 363733\n"}
+,{"stream_name":"stdout","time":11240.235825935,"data":"Errors: []\n"}
+,{"stream_name":"stdout","time":11240.235830528,"data":"ELF-X v2007 READY — /kaggle/working/submission.csv is locally verified.\n"}
+,{"stream_name":"stderr","time":11244.232865822,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11244.23290738,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11244.437712739,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11244.43774342,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11245.442198045,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11245.560219259,"data":"[NbConvertApp] Writing 138463 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":11249.101205457,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11250.297731944,"data":"[NbConvertApp] Writing 753963 bytes to __results__.html\n"}
+]

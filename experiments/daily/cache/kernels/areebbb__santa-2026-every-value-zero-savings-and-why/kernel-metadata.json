@@ -1,0 +1,33 @@
+{
+  "id": "areebbb/santa-2026-every-value-zero-savings-and-why",
+  "id_no": 146745456,
+  "title": "Santa 2026 | Every Value, Zero Savings (and Why)",
+  "code_file": "santa-2026-every-value-zero-savings-and-why.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "goodpjw2008/santa-2026-dag-lns-programs",
+    "pardheev/santa-2026-elf-calculator-132997",
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "ishankarnick/santa-2026-frontier-programs",
+    "alexchilton/santa-2026-rudolph-programs",
+    "ozertuu/santa-2026-verified-programs"
+  ],
+  "kernel_sources": [
+    "pardheev/130-196-best-public-score-santa-2026",
+    "deleted/146842889",
+    "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-834",
+    "ishankarnick/santa-2026-frontier-programs-126-834"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

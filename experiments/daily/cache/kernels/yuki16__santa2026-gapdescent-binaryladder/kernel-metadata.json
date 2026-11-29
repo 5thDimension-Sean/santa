@@ -1,0 +1,21 @@
+{
+  "id": "yuki16/santa2026-gapdescent-binaryladder",
+  "id_no": 145689998,
+  "title": "Santa2026_GapDescent_BinaryLadder",
+  "code_file": "santa2026-gapdescent-binaryladder.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

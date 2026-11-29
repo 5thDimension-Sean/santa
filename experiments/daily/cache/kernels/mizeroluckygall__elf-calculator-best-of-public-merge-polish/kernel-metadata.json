@@ -1,0 +1,37 @@
+{
+  "id": "mizeroluckygall/elf-calculator-best-of-public-merge-polish",
+  "id_no": 145929949,
+  "title": "Elf Calculator | Best-of-Public Merge + Polish",
+  "code_file": "elf-calculator-best-of-public-merge-polish.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "konbu17/santa-2026-elf-calculator-programs"
+  ],
+  "kernel_sources": [
+    "bikrambasnet1/santa-2026-arithmetic-graph-rewrites",
+    "romanrozen/santa-2026-icefire-strong-start",
+    "kindasomethin/santa-2026-exact-portfolio-frontier-128173",
+    "kmmmvs/santa-2026-verified-best-of-merge",
+    "hanifnoerrofiq/santa-2026-elf-calculator-verified-portfolio",
+    "sacuscreed/public-merge",
+    "ishankarnick/santa-2026-frontier-programs-126-835",
+    "royalacecat/santa-2026-public-frontier-score-127-359",
+    "kmmmvs/analysis-santa-2026",
+    "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256",
+    "ozertuu/santa-2026-multi-engine-frontier-lb-127-305",
+    "pardheev/132-354-best-public-score-santa-2026",
+    "asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

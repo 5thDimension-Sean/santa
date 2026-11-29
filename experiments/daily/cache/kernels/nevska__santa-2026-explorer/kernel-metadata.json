@@ -1,0 +1,29 @@
+{
+  "id": "nevska/santa-2026-explorer",
+  "id_no": 146254917,
+  "title": "Santa 2026 Explorer",
+  "code_file": "santa-2026-explorer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "data visualization",
+    "beginner",
+    "simulations",
+    "exploratory data analysis",
+    "advanced"
+  ],
+  "dataset_sources": [
+    "nevska/santa-2026-explorer-files"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

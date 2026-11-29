@@ -1,0 +1,3 @@
+Running as unit: run-ra2a93c99134c4ad9811ee0182a15855c.scope; invocation ID: e2d169e8d07a44c1a17380a282a5d8a4
+Experiment 0: passed {'bank': {'puzzles': 1000, 'saved': 0, 'cpu_hours': 0.3125111111111096, 'historical_rows_without_cpu': 0, 'accepted_sources': [], 'selected_recipe_counts': {'bank': 127249}, 'matched': 1000}}
+Experiment 1: gate closed {'control': {'puzzles': 1, 'saved': 0, 'cpu_hours': 0.2501694444444445, 'historical_rows_without_cpu': 0, 'accepted_sources': [], 'selected_recipe_counts': {'orig': 239}, 'matched': 0}}

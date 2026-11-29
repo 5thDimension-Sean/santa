@@ -1,0 +1,514 @@
+[{"stream_name":"stderr","time":8.699426333,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.699492233,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.699497944,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.699502217,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.466681204,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.466733373,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.466739928,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.46674436,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.366579732,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":14.366629849,"data":"SANTA 2026 — DATASET OVERVIEW\n"}
+,{"stream_name":"stdout","time":14.366637039,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":14.366641609,"data":"\n"}
+,{"stream_name":"stdout","time":14.366646216,"data":"Scored puzzles:\n"}
+,{"stream_name":"stdout","time":14.366650742,"data":"Shape: (1000, 5)\n"}
+,{"stream_name":"stdout","time":14.366655359,"data":"Columns: ['id', 'starting_values', 'targets', 'value_limit', 'registers']\n"}
+,{"stream_name":"stdout","time":14.366659762,"data":"\n"}
+,{"stream_name":"stdout","time":14.366663857,"data":"Practice puzzles:\n"}
+,{"stream_name":"stdout","time":14.366668217,"data":"Shape: (200, 8)\n"}
+,{"stream_name":"stdout","time":14.366672227,"data":"Columns: ['id', 'starting_values', 'targets', 'value_limit', 'registers', 'family', 'design_tier', 'lower_bound']\n"}
+,{"stream_name":"stdout","time":14.366676317,"data":"\n"}
+,{"stream_name":"stdout","time":14.366680279,"data":"Sample submission:\n"}
+,{"stream_name":"stdout","time":14.36668422,"data":"Shape: (1000, 2)\n"}
+,{"stream_name":"stdout","time":14.366688329,"data":"Columns: ['id', 'program']\n"}
+,{"stream_name":"stdout","time":14.366692452,"data":"\n"}
+,{"stream_name":"stdout","time":14.366697121,"data":"Missing values:\n"}
+,{"stream_name":"stdout","time":14.366701609,"data":"Scored   : 0\n"}
+,{"stream_name":"stdout","time":14.366705365,"data":"Practice : 0\n"}
+,{"stream_name":"stdout","time":14.366709535,"data":"Submission: 0\n"}
+,{"stream_name":"stdout","time":14.366713724,"data":"\n"}
+,{"stream_name":"stdout","time":14.366718102,"data":"First scored puzzles:\n"}
+,{"stream_name":"stdout","time":14.374758777,"data":"\n"}
+,{"stream_name":"stdout","time":14.374796843,"data":"First practice puzzles:\n"}
+,{"stream_name":"stdout","time":14.380670229,"data":"\n"}
+,{"stream_name":"stdout","time":14.380716907,"data":"Sample submission preview:\n"}
+,{"stream_name":"stdout","time":14.485814967,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":14.485863482,"data":"PUZZLE STRUCTURE ANALYSIS\n"}
+,{"stream_name":"stdout","time":14.485870284,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":14.498170917,"data":"\n"}
+,{"stream_name":"stdout","time":14.498208551,"data":"Practice puzzle families:\n"}
+,{"stream_name":"stdout","time":14.503736368,"data":"\n"}
+,{"stream_name":"stdout","time":14.503786506,"data":"Practice difficulty tiers:\n"}
+,{"stream_name":"stdout","time":14.506403464,"data":"\n"}
+,{"stream_name":"stdout","time":14.506429632,"data":"Example parsed puzzle:\n"}
+,{"stream_name":"stdout","time":14.506434768,"data":"ID              : scored_0001\n"}
+,{"stream_name":"stdout","time":14.506439466,"data":"Starting values : [631, 889, 1205, 1563]\n"}
+,{"stream_name":"stdout","time":14.506444386,"data":"Number targets  : 32\n"}
+,{"stream_name":"stdout","time":14.506448938,"data":"Targets at start: 0\n"}
+,{"stream_name":"stdout","time":14.506453457,"data":"Need to generate: 32\n"}
+,{"stream_name":"stdout","time":14.506458114,"data":"Value limit     : 1445817928925762\n"}
+,{"stream_name":"stdout","time":15.427656882,"data":"Validator created successfully!\n"}
+,{"stream_name":"stdout","time":18.378922488,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":18.37897317,"data":"OFFICIAL BASELINE VALIDATION\n"}
+,{"stream_name":"stdout","time":18.378980336,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":18.378985385,"data":"Programs checked : 1000\n"}
+,{"stream_name":"stdout","time":18.378989696,"data":"Valid programs   : 1000\n"}
+,{"stream_name":"stdout","time":18.378994228,"data":"Invalid programs : 0\n"}
+,{"stream_name":"stdout","time":18.378998556,"data":"\n"}
+,{"stream_name":"stdout","time":18.379002682,"data":"BASELINE SCORE\n"}
+,{"stream_name":"stdout","time":18.379006632,"data":"Total instructions: 1490379\n"}
+,{"stream_name":"stdout","time":18.379010997,"data":"Average instructions per puzzle: 1490.38\n"}
+,{"stream_name":"stdout","time":18.379015216,"data":"Minimum instructions: 3\n"}
+,{"stream_name":"stdout","time":18.379019348,"data":"Maximum instructions: 2873\n"}
+,{"stream_name":"stdout","time":18.379023905,"data":"\n"}
+,{"stream_name":"stdout","time":18.379028406,"data":"Instruction efficiency:\n"}
+,{"stream_name":"stdout","time":18.381860725,"data":"\n"}
+,{"stream_name":"stdout","time":18.381902142,"data":"✓ All 1,000 official baseline programs passed our validator.\n"}
+,{"stream_name":"stdout","time":19.331979987,"data":"10 longest baseline programs:\n"}
+,{"stream_name":"stdout","time":20.460791487,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":20.460842158,"data":"BASELINE ARITHMETIC OPERATION ANALYSIS\n"}
+,{"stream_name":"stdout","time":20.460847788,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":20.662005759,"data":"Total instructions analyzed: 1490379\n"}
+,{"stream_name":"stdout","time":20.670335854,"data":"\n"}
+,{"stream_name":"stdout","time":20.670372641,"data":"Average operations per puzzle:\n"}
+,{"stream_name":"stdout","time":20.791711836,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":20.791748379,"data":"BASELINE CONSTRUCTION TRACE\n"}
+,{"stream_name":"stdout","time":20.791754154,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":20.791759212,"data":"Puzzle ID       : scored_0001\n"}
+,{"stream_name":"stdout","time":20.791763646,"data":"Starting values : [631, 889, 1205, 1563]\n"}
+,{"stream_name":"stdout","time":20.791768403,"data":"Number targets  : 32\n"}
+,{"stream_name":"stdout","time":20.791772651,"data":"Program length  : 2341\n"}
+,{"stream_name":"stdout","time":20.794143178,"data":"\n"}
+,{"stream_name":"stdout","time":20.794181747,"data":"First 40 instructions:\n"}
+,{"stream_name":"stdout","time":20.794188367,"data":"Targets reached: 0\n"}
+,{"stream_name":"stdout","time":22.617371322,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":22.617421509,"data":"TARGET-HIT EFFICIENCY\n"}
+,{"stream_name":"stdout","time":22.617428296,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":22.617433683,"data":"Total instructions       : 1490379\n"}
+,{"stream_name":"stdout","time":22.617438382,"data":"First-time target hits   : 26898\n"}
+,{"stream_name":"stdout","time":22.61744297,"data":"Intermediate instructions: 1463481\n"}
+,{"stream_name":"stdout","time":22.617447407,"data":"Target-hit percentage    : 1.80%\n"}
+,{"stream_name":"stdout","time":22.617451516,"data":"Average instructions per generated target: 55.41\n"}
+,{"stream_name":"stdout","time":22.617455977,"data":"\n"}
+,{"stream_name":"stdout","time":22.617460239,"data":"Per-puzzle efficiency summary:\n"}
+,{"stream_name":"stdout","time":24.472486869,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":24.472528043,"data":"TARGET-PRODUCING OPERATIONS\n"}
+,{"stream_name":"stdout","time":24.472534401,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":24.475250726,"data":"Total first-time targets: 26898\n"}
+,{"stream_name":"stdout","time":24.475305451,"data":"\n"}
+,{"stream_name":"stdout","time":24.475313026,"data":"All first-time targets produced by multiplication: False\n"}
+,{"stream_name":"stdout","time":26.406435049,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":26.406479689,"data":"MULTIPLICATION PATTERN ANALYSIS\n"}
+,{"stream_name":"stdout","time":26.406484198,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":26.406487637,"data":"Total multiplication instructions: 26898\n"}
+,{"stream_name":"stdout","time":26.406498185,"data":"1 × 1 multiplications: 26898\n"}
+,{"stream_name":"stdout","time":26.406508788,"data":"Percentage that are 1 × 1: \n"}
+,{"stream_name":"stdout","time":26.40651324,"data":"    100.00%\n"}
+,{"stream_name":"stdout","time":26.406517787,"data":"    \n"}
+,{"stream_name":"stdout","time":26.406522124,"data":"\n"}
+,{"stream_name":"stdout","time":26.406526344,"data":"Most common multiplication patterns:\n"}
+,{"stream_name":"stdout","time":26.41391575,"data":"\n"}
+,{"stream_name":"stdout","time":26.413964168,"data":"First 15 multiplication instructions:\n"}
+,{"stream_name":"stdout","time":27.244216957,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":27.244261287,"data":"BINARY BASELINE RECONSTRUCTION\n"}
+,{"stream_name":"stdout","time":27.244268275,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":27.244294704,"data":"Actual total instructions   : 1490379\n"}
+,{"stream_name":"stdout","time":27.244299584,"data":"Predicted total instructions: 1490375\n"}
+,{"stream_name":"stdout","time":27.244304144,"data":"Total difference            : 4\n"}
+,{"stream_name":"stdout","time":27.244308697,"data":"Exact puzzle matches        : 996 / 1000\n"}
+,{"stream_name":"stdout","time":27.244313281,"data":"\n"}
+,{"stream_name":"stdout","time":27.244317717,"data":"Difference summary:\n"}
+,{"stream_name":"stdout","time":27.250425511,"data":"\n"}
+,{"stream_name":"stdout","time":27.250471269,"data":"First 10 puzzles:\n"}
+,{"stream_name":"stdout","time":27.301450007,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":27.301507887,"data":"BASELINE RECONSTRUCTION EXCEPTIONS\n"}
+,{"stream_name":"stdout","time":27.301514241,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":27.30745676,"data":"\n"}
+,{"stream_name":"stdout","time":27.30749896,"data":"Detailed puzzle information:\n"}
+,{"stream_name":"stdout","time":27.307505207,"data":"\n"}
+,{"stream_name":"stdout","time":27.307509581,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":27.307514187,"data":"Puzzle ID       : scored_0061\n"}
+,{"stream_name":"stdout","time":27.307518542,"data":"Starting values : [1, 5]\n"}
+,{"stream_name":"stdout","time":27.307523294,"data":"Targets         : [2, 3, 4, 8]\n"}
+,{"stream_name":"stdout","time":27.30752784,"data":"Contains 1 in starting values: True\n"}
+,{"stream_name":"stdout","time":27.307532445,"data":"Contains 1 as target: False\n"}
+,{"stream_name":"stdout","time":27.307536847,"data":"Actual cost     : 13\n"}
+,{"stream_name":"stdout","time":27.307540928,"data":"Predicted cost  : 12\n"}
+,{"stream_name":"stdout","time":27.307544622,"data":"Difference      : 1\n"}
+,{"stream_name":"stdout","time":27.307548844,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":27.307553325,"data":"Puzzle ID       : scored_0348\n"}
+,{"stream_name":"stdout","time":27.307557768,"data":"Starting values : [1]\n"}
+,{"stream_name":"stdout","time":27.307561825,"data":"Targets         : [1, 2, 5]\n"}
+,{"stream_name":"stdout","time":27.307565811,"data":"Contains 1 in starting values: True\n"}
+,{"stream_name":"stdout","time":27.307570251,"data":"Contains 1 as target: True\n"}
+,{"stream_name":"stdout","time":27.307574444,"data":"Actual cost     : 7\n"}
+,{"stream_name":"stdout","time":27.307578768,"data":"Predicted cost  : 6\n"}
+,{"stream_name":"stdout","time":27.307583892,"data":"Difference      : 1\n"}
+,{"stream_name":"stdout","time":27.307588298,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":27.307592764,"data":"Puzzle ID       : scored_0490\n"}
+,{"stream_name":"stdout","time":27.307597277,"data":"Starting values : [1, 16]\n"}
+,{"stream_name":"stdout","time":27.307601722,"data":"Targets         : [4, 12, 13]\n"}
+,{"stream_name":"stdout","time":27.307606607,"data":"Contains 1 in starting values: True\n"}
+,{"stream_name":"stdout","time":27.307610312,"data":"Contains 1 as target: False\n"}
+,{"stream_name":"stdout","time":27.307614083,"data":"Actual cost     : 15\n"}
+,{"stream_name":"stdout","time":27.30761831,"data":"Predicted cost  : 14\n"}
+,{"stream_name":"stdout","time":27.307622462,"data":"Difference      : 1\n"}
+,{"stream_name":"stdout","time":27.30762629,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":27.307630384,"data":"Puzzle ID       : scored_0600\n"}
+,{"stream_name":"stdout","time":27.307634645,"data":"Starting values : [1, 2]\n"}
+,{"stream_name":"stdout","time":27.307638855,"data":"Targets         : [5, 6]\n"}
+,{"stream_name":"stdout","time":27.30764311,"data":"Contains 1 in starting values: True\n"}
+,{"stream_name":"stdout","time":27.307647641,"data":"Contains 1 as target: False\n"}
+,{"stream_name":"stdout","time":27.307670288,"data":"Actual cost     : 9\n"}
+,{"stream_name":"stdout","time":27.307675122,"data":"Predicted cost  : 8\n"}
+,{"stream_name":"stdout","time":27.307679794,"data":"Difference      : 1\n"}
+,{"stream_name":"stdout","time":28.19678274,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":28.196821704,"data":"EXACT BASELINE RECONSTRUCTION\n"}
+,{"stream_name":"stdout","time":28.196828114,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":28.196833123,"data":"Actual total    : 1490379\n"}
+,{"stream_name":"stdout","time":28.196837842,"data":"Predicted total : 1490379\n"}
+,{"stream_name":"stdout","time":28.196842432,"data":"Total difference: 0\n"}
+,{"stream_name":"stdout","time":28.196846982,"data":"Exact matches   : 1000 / 1000\n"}
+,{"stream_name":"stdout","time":28.391258704,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":28.391324331,"data":"NAF COST EXPERIMENT — PRACTICE PUZZLES\n"}
+,{"stream_name":"stdout","time":28.391332145,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":28.391337424,"data":"Targets analysed : 5288\n"}
+,{"stream_name":"stdout","time":28.391342876,"data":"Binary cost      : 302797\n"}
+,{"stream_name":"stdout","time":28.391347721,"data":"NAF cost         : 274771\n"}
+,{"stream_name":"stdout","time":28.391352561,"data":"Potential saving : 28026\n"}
+,{"stream_name":"stdout","time":28.391357048,"data":"Improved targets : 4801\n"}
+,{"stream_name":"stdout","time":28.391361588,"data":"Equal targets    : 375\n"}
+,{"stream_name":"stdout","time":28.39136553,"data":"Worse targets    : 112\n"}
+,{"stream_name":"stdout","time":28.391369858,"data":"\n"}
+,{"stream_name":"stdout","time":28.39137387,"data":"Saving statistics:\n"}
+,{"stream_name":"stdout","time":28.399298145,"data":"\n"}
+,{"stream_name":"stdout","time":28.399351342,"data":"Top 15 potential improvements:\n"}
+,{"stream_name":"stdout","time":29.069074165,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.06912238,"data":"VERSION 1 HYBRID SOLVER — PRACTICE VALIDATION\n"}
+,{"stream_name":"stdout","time":29.069130091,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.069135507,"data":"Puzzles tested : 200\n"}
+,{"stream_name":"stdout","time":29.069140208,"data":"Valid programs : 199\n"}
+,{"stream_name":"stdout","time":29.069144534,"data":"Invalid programs: 1\n"}
+,{"stream_name":"stdout","time":29.069149222,"data":"\n"}
+,{"stream_name":"stdout","time":29.069153772,"data":"Baseline instructions: 302997\n"}
+,{"stream_name":"stdout","time":29.069158401,"data":"Hybrid instructions  : 274857\n"}
+,{"stream_name":"stdout","time":29.069163035,"data":"Instructions saved   : 28140\n"}
+,{"stream_name":"stdout","time":29.069167427,"data":"Reduction            : 9.29%\n"}
+,{"stream_name":"stdout","time":29.069172137,"data":"\n"}
+,{"stream_name":"stdout","time":29.069176637,"data":"Savings by puzzle family:\n"}
+,{"stream_name":"stdout","time":29.077644183,"data":"\n"}
+,{"stream_name":"stdout","time":29.077683631,"data":"Largest puzzle-level savings:\n"}
+,{"stream_name":"stdout","time":29.084851819,"data":"\n"}
+,{"stream_name":"stdout","time":29.084936766,"data":"INVALID PROGRAMS:\n"}
+,{"stream_name":"stdout","time":29.138707258,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.138768634,"data":"INVALID PUZZLE DIAGNOSIS\n"}
+,{"stream_name":"stdout","time":29.138775694,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.138780608,"data":"Puzzle ID       : practice_0072\n"}
+,{"stream_name":"stdout","time":29.138784966,"data":"Family          : tiny\n"}
+,{"stream_name":"stdout","time":29.138789316,"data":"Starting values : [2, 10]\n"}
+,{"stream_name":"stdout","time":29.138793813,"data":"Targets         : [4, 6, 12, 15]\n"}
+,{"stream_name":"stdout","time":29.138798376,"data":"Value limit     : 15\n"}
+,{"stream_name":"stdout","time":29.138802946,"data":"Program length  : 19\n"}
+,{"stream_name":"stdout","time":29.138807663,"data":"\n"}
+,{"stream_name":"stdout","time":29.138812081,"data":"LIMIT EXCEEDED\n"}
+,{"stream_name":"stdout","time":29.138816573,"data":"Step        : 18\n"}
+,{"stream_name":"stdout","time":29.138821426,"data":"Instruction : ['+', 3, 3, 3]\n"}
+,{"stream_name":"stdout","time":29.138825858,"data":"Operation   : 8 + 8\n"}
+,{"stream_name":"stdout","time":29.138830706,"data":"Result      : 16\n"}
+,{"stream_name":"stdout","time":29.138835046,"data":"Value limit : 15\n"}
+,{"stream_name":"stdout","time":29.138839641,"data":"Excess      : 1\n"}
+,{"stream_name":"stdout","time":29.189235523,"data":"Limit-aware hybrid solver created successfully!\n"}
+,{"stream_name":"stdout","time":29.933597112,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.933646078,"data":"VERSION 1.1 — LIMIT-AWARE HYBRID VALIDATION\n"}
+,{"stream_name":"stdout","time":29.933653911,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":29.933659169,"data":"Puzzles tested : 200\n"}
+,{"stream_name":"stdout","time":29.933663578,"data":"Valid programs : 200\n"}
+,{"stream_name":"stdout","time":29.933667846,"data":"Invalid programs: 0\n"}
+,{"stream_name":"stdout","time":29.933672707,"data":"\n"}
+,{"stream_name":"stdout","time":29.933676458,"data":"Baseline instructions: 302997\n"}
+,{"stream_name":"stdout","time":29.933680473,"data":"Hybrid instructions  : 274860\n"}
+,{"stream_name":"stdout","time":29.933684386,"data":"Instructions saved   : 28137\n"}
+,{"stream_name":"stdout","time":29.933688447,"data":"Reduction            : 9.29%\n"}
+,{"stream_name":"stdout","time":29.933692532,"data":"Improved puzzles     : 185\n"}
+,{"stream_name":"stdout","time":29.93369731,"data":"Equal puzzles        : 15\n"}
+,{"stream_name":"stdout","time":29.933701933000002,"data":"Worse puzzles        : 0\n"}
+,{"stream_name":"stdout","time":29.93370657,"data":"\n"}
+,{"stream_name":"stdout","time":29.93371108,"data":"✓ All practice programs passed the validator.\n"}
+,{"stream_name":"stdout","time":34.603310679,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":34.60336613,"data":"VERSION 1.1 — SCORED PUZZLE VALIDATION\n"}
+,{"stream_name":"stdout","time":34.603373544,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":34.603384349,"data":"Puzzles tested : 1000\n"}
+,{"stream_name":"stdout","time":34.603388701,"data":"Valid programs : 1000\n"}
+,{"stream_name":"stdout","time":34.603393449,"data":"Invalid programs: 0\n"}
+,{"stream_name":"stdout","time":34.603397773,"data":"\n"}
+,{"stream_name":"stdout","time":34.603401722,"data":"Official baseline : 1490379\n"}
+,{"stream_name":"stdout","time":34.603405832,"data":"Version 1.1       : 1352461\n"}
+,{"stream_name":"stdout","time":34.603428033,"data":"Instructions saved: 137918\n"}
+,{"stream_name":"stdout","time":34.603433035,"data":"Reduction         : 9.25%\n"}
+,{"stream_name":"stdout","time":34.603437309,"data":"\n"}
+,{"stream_name":"stdout","time":34.603441264,"data":"Improved puzzles  : 984\n"}
+,{"stream_name":"stdout","time":34.603445443,"data":"Equal puzzles     : 16\n"}
+,{"stream_name":"stdout","time":34.603449813,"data":"Worse puzzles     : 0\n"}
+,{"stream_name":"stdout","time":34.603453937,"data":"\n"}
+,{"stream_name":"stdout","time":34.603457719,"data":"✓ All 1,000 scored programs passed the validator.\n"}
+,{"stream_name":"stdout","time":34.603462159,"data":"\n"}
+,{"stream_name":"stdout","time":34.603466755,"data":"Largest instruction savings:\n"}
+,{"stream_name":"stdout","time":35.091883622,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":35.091936982,"data":"CROSS-TARGET REUSE POTENTIAL\n"}
+,{"stream_name":"stdout","time":35.091942213,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":35.091946429,"data":"Target pairs analysed : 5088\n"}
+,{"stream_name":"stdout","time":35.091950638,"data":"Pairs with savings   : 3747\n"}
+,{"stream_name":"stdout","time":35.091954505,"data":"Equal-cost pairs     : 427\n"}
+,{"stream_name":"stdout","time":35.091958423,"data":"Worse reuse pairs    : 914\n"}
+,{"stream_name":"stdout","time":35.091962265,"data":"Total positive saving: 22533\n"}
+,{"stream_name":"stdout","time":35.091966182,"data":"\n"}
+,{"stream_name":"stdout","time":35.091981666,"data":"Potential savings by family:\n"}
+,{"stream_name":"stdout","time":35.101385731,"data":"\n"}
+,{"stream_name":"stdout","time":35.10145963,"data":"Top 15 reuse opportunities:\n"}
+,{"stream_name":"stdout","time":35.196066688,"data":"Version 2 cross-target solver created successfully!\n"}
+,{"stream_name":"stdout","time":36.129990135,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.130035916,"data":"VERSION 2 — PRACTICE VALIDATION\n"}
+,{"stream_name":"stdout","time":36.130043332,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.13004842,"data":"Puzzles tested : 200\n"}
+,{"stream_name":"stdout","time":36.13005242,"data":"Valid programs : 200\n"}
+,{"stream_name":"stdout","time":36.130056465,"data":"Invalid programs: 0\n"}
+,{"stream_name":"stdout","time":36.130060705,"data":"\n"}
+,{"stream_name":"stdout","time":36.130064605,"data":"Official baseline : 302997\n"}
+,{"stream_name":"stdout","time":36.130069062,"data":"Version 1.1       : 274860\n"}
+,{"stream_name":"stdout","time":36.130073037,"data":"Version 2         : 257415\n"}
+,{"stream_name":"stdout","time":36.130077007,"data":"\n"}
+,{"stream_name":"stdout","time":36.13008074,"data":"Saved vs baseline : 45582\n"}
+,{"stream_name":"stdout","time":36.130084783,"data":"Saved vs V1.1     : 17445\n"}
+,{"stream_name":"stdout","time":36.130088738,"data":"Reduction vs baseline: 15.04%\n"}
+,{"stream_name":"stdout","time":36.130093187,"data":"\n"}
+,{"stream_name":"stdout","time":36.13009758,"data":"Improved vs V1.1: 189\n"}
+,{"stream_name":"stdout","time":36.130101517,"data":"Equal to V1.1   : 8\n"}
+,{"stream_name":"stdout","time":36.130105577,"data":"Worse than V1.1 : 3\n"}
+,{"stream_name":"stdout","time":36.130109441,"data":"\n"}
+,{"stream_name":"stdout","time":36.130113427,"data":"✓ All Version 2 practice programs passed the validator.\n"}
+,{"stream_name":"stdout","time":36.130138141,"data":"\n"}
+,{"stream_name":"stdout","time":36.130143145,"data":"Best Version 2 improvements:\n"}
+,{"stream_name":"stdout","time":36.851009862,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.851057033000004,"data":"BEST-OF-V1.1/V2 — PRACTICE SUMMARY\n"}
+,{"stream_name":"stdout","time":36.851064125,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.851069388,"data":"Version 1.1 selected : 11\n"}
+,{"stream_name":"stdout","time":36.851074032,"data":"Version 2 selected   : 189\n"}
+,{"stream_name":"stdout","time":36.85107868,"data":"\n"}
+,{"stream_name":"stdout","time":36.851083092,"data":"Version 1.1 total    : 274860\n"}
+,{"stream_name":"stdout","time":36.851087578,"data":"Raw Version 2 total  : 257415\n"}
+,{"stream_name":"stdout","time":36.85109216,"data":"Best-of total        : 257412\n"}
+,{"stream_name":"stdout","time":36.851096224,"data":"\n"}
+,{"stream_name":"stdout","time":36.851100205,"data":"Saved vs V1.1       : 17448\n"}
+,{"stream_name":"stdout","time":36.851104381,"data":"Saved vs baseline   : 45585\n"}
+,{"stream_name":"stdout","time":36.851108898,"data":"Reduction vs baseline: 15.04%\n"}
+,{"stream_name":"stdout","time":44.007525309,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":44.007583108,"data":"VERSION 2 — SCORED PUZZLE VALIDATION\n"}
+,{"stream_name":"stdout","time":44.007590805,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":44.007596732,"data":"Puzzles tested : 1000\n"}
+,{"stream_name":"stdout","time":44.007602673,"data":"Valid programs : 1000\n"}
+,{"stream_name":"stdout","time":44.007608154,"data":"Invalid programs: 0\n"}
+,{"stream_name":"stdout","time":44.007613517,"data":"\n"}
+,{"stream_name":"stdout","time":44.007618952,"data":"Official baseline : 1490379\n"}
+,{"stream_name":"stdout","time":44.007624689,"data":"Version 1.1       : 1352461\n"}
+,{"stream_name":"stdout","time":44.007629879,"data":"Version 2 Best    : 1262896\n"}
+,{"stream_name":"stdout","time":44.007634966,"data":"\n"}
+,{"stream_name":"stdout","time":44.007640298,"data":"Saved vs baseline : 227483\n"}
+,{"stream_name":"stdout","time":44.007645807,"data":"Saved vs V1.1     : 89565\n"}
+,{"stream_name":"stdout","time":44.007651434,"data":"Reduction vs baseline: 15.26%\n"}
+,{"stream_name":"stdout","time":44.007656672,"data":"\n"}
+,{"stream_name":"stdout","time":44.007662019,"data":"Strategy selection:\n"}
+,{"stream_name":"stdout","time":44.007667171,"data":"strategy\n"}
+,{"stream_name":"stdout","time":44.007672437,"data":"V2-Reuse       978\n"}
+,{"stream_name":"stdout","time":44.007677444,"data":"V1.1-Hybrid     22\n"}
+,{"stream_name":"stdout","time":44.007682744,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":44.007687991,"data":"\n"}
+,{"stream_name":"stdout","time":44.007693245,"data":"Improved vs V1.1: 978\n"}
+,{"stream_name":"stdout","time":44.007698481,"data":"Equal to V1.1   : 22\n"}
+,{"stream_name":"stdout","time":44.00770351,"data":"\n"}
+,{"stream_name":"stdout","time":44.007708871,"data":"✓ All 1,000 Version 2 programs passed the validator.\n"}
+,{"stream_name":"stdout","time":44.007714527,"data":"\n"}
+,{"stream_name":"stdout","time":44.007719832,"data":"Largest Version 2 improvements:\n"}
+,{"stream_name":"stdout","time":46.474296817,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":46.474360103,"data":"FINAL SUBMISSION CHECK\n"}
+,{"stream_name":"stdout","time":46.474366728,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":46.47437186,"data":"Rows              : 1000\n"}
+,{"stream_name":"stdout","time":46.474376582,"data":"Valid programs    : 1000\n"}
+,{"stream_name":"stdout","time":46.474381096,"data":"Invalid programs  : 0\n"}
+,{"stream_name":"stdout","time":46.474385643,"data":"Duplicate IDs     : 0\n"}
+,{"stream_name":"stdout","time":46.474390095,"data":"Missing programs  : 0\n"}
+,{"stream_name":"stdout","time":46.47439447,"data":"\n"}
+,{"stream_name":"stdout","time":46.474398823,"data":"Columns           : ['id', 'program']\n"}
+,{"stream_name":"stdout","time":46.474403103,"data":"ID order matches  : True\n"}
+,{"stream_name":"stdout","time":46.474407349,"data":"\n"}
+,{"stream_name":"stdout","time":46.474411477,"data":"Total instructions: 1262896\n"}
+,{"stream_name":"stdout","time":46.474415987,"data":"Max program chars : 28921\n"}
+,{"stream_name":"stdout","time":46.474420543,"data":"128 KiB limit OK  : True\n"}
+,{"stream_name":"stdout","time":46.474425031,"data":"\n"}
+,{"stream_name":"stdout","time":46.47442936,"data":"✓ Every final program passed validation.\n"}
+,{"stream_name":"stdout","time":46.474434713,"data":"\n"}
+,{"stream_name":"stdout","time":46.474438982,"data":"Submission preview:\n"}
+,{"stream_name":"stdout","time":46.7757485,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":46.7757843,"data":"SUBMISSION FILE CREATED\n"}
+,{"stream_name":"stdout","time":46.775790468,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":46.775794559,"data":"Path : /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":46.775797636,"data":"Rows : 1000\n"}
+,{"stream_name":"stdout","time":46.775800752,"data":"Total instructions: 1262896\n"}
+,{"stream_name":"stdout","time":46.775803894,"data":"\n"}
+,{"stream_name":"stdout","time":46.775806898,"data":"✓ submission.csv is ready for Kaggle.\n"}
+,{"stream_name":"stdout","time":47.624106578,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":47.624159622,"data":"STARTING-VALUE ANCHOR POTENTIAL\n"}
+,{"stream_name":"stdout","time":47.624166789,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":47.624179364,"data":"Targets analysed       : 5288\n"}
+,{"stream_name":"stdout","time":47.624183994,"data":"Targets with savings   : 1009\n"}
+,{"stream_name":"stdout","time":47.624188398,"data":"Percentage useful      : 19.08%\n"}
+,{"stream_name":"stdout","time":47.624192488,"data":"Total potential saving : 1219\n"}
+,{"stream_name":"stdout","time":47.624196821,"data":"Average useful saving  : 1.21\n"}
+,{"stream_name":"stdout","time":47.624200873,"data":"Maximum target saving  : 4\n"}
+,{"stream_name":"stdout","time":47.624205259,"data":"\n"}
+,{"stream_name":"stdout","time":47.624209104,"data":"Potential savings by family:\n"}
+,{"stream_name":"stdout","time":47.636254661,"data":"\n"}
+,{"stream_name":"stdout","time":47.63631549,"data":"Top 15 starting-value opportunities:\n"}
+,{"stream_name":"stdout","time":47.961399374,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":47.961435877,"data":"MULTIPLICATION REUSE POTENTIAL\n"}
+,{"stream_name":"stdout","time":47.961458123,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":47.96146343,"data":"Targets analysed       : 5288\n"}
+,{"stream_name":"stdout","time":47.961467824,"data":"Targets with shortcut  : 2\n"}
+,{"stream_name":"stdout","time":47.961472527,"data":"Percentage useful      : 0.04%\n"}
+,{"stream_name":"stdout","time":47.961477011,"data":"Total potential saving : 6\n"}
+,{"stream_name":"stdout","time":47.961481689,"data":"Average useful saving  : 3.00\n"}
+,{"stream_name":"stdout","time":47.961486199,"data":"Maximum target saving  : 4\n"}
+,{"stream_name":"stdout","time":47.961490752,"data":"\n"}
+,{"stream_name":"stdout","time":47.961495188,"data":"Potential savings by family:\n"}
+,{"stream_name":"stdout","time":47.969192215,"data":"\n"}
+,{"stream_name":"stdout","time":47.969231376,"data":"Top 15 multiplication opportunities:\n"}
+,{"stream_name":"stdout","time":52.525799885,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":52.525850332,"data":"GREEDY TARGET-ORDERING POTENTIAL\n"}
+,{"stream_name":"stdout","time":52.525855021,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":52.525858527,"data":"Puzzles analysed : 200\n"}
+,{"stream_name":"stdout","time":52.525861571,"data":"Greedy better    : 5\n"}
+,{"stream_name":"stdout","time":52.525865802,"data":"Equal            : 16\n"}
+,{"stream_name":"stdout","time":52.525870262,"data":"Greedy worse     : 179\n"}
+,{"stream_name":"stdout","time":52.525874778,"data":"Net saving       : -5482\n"}
+,{"stream_name":"stdout","time":52.525879239,"data":"Positive saving  : 15\n"}
+,{"stream_name":"stdout","time":52.525883823,"data":"\n"}
+,{"stream_name":"stdout","time":52.525888058,"data":"Results by family:\n"}
+,{"stream_name":"stdout","time":52.533447076,"data":"\n"}
+,{"stream_name":"stdout","time":52.533494355,"data":"Top 15 improvements:\n"}
+,{"stream_name":"stdout","time":55.09685148,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":55.09690138,"data":"MULTI-TARGET ANCHOR POTENTIAL\n"}
+,{"stream_name":"stdout","time":55.096908293,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":55.096913466,"data":"Puzzles analysed : 200\n"}
+,{"stream_name":"stdout","time":55.096918324,"data":"Improved puzzles : 183\n"}
+,{"stream_name":"stdout","time":55.096922926,"data":"Equal puzzles    : 17\n"}
+,{"stream_name":"stdout","time":55.096927553,"data":"Total potential saving: 3715\n"}
+,{"stream_name":"stdout","time":55.096932124,"data":"Maximum puzzle saving: 41\n"}
+,{"stream_name":"stdout","time":55.096936612,"data":"\n"}
+,{"stream_name":"stdout","time":55.096941011,"data":"Potential by family:\n"}
+,{"stream_name":"stdout","time":55.104932816,"data":"\n"}
+,{"stream_name":"stdout","time":55.104982005,"data":"Top 15 opportunities:\n"}
+,{"stream_name":"stdout","time":55.185224259,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":55.185260816,"data":"MULTI-ANCHOR REGISTER FEASIBILITY\n"}
+,{"stream_name":"stdout","time":55.185267583,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":55.185293908,"data":"Practice puzzles : 200\n"}
+,{"stream_name":"stdout","time":55.185298902,"data":"Fit within 48    : 200\n"}
+,{"stream_name":"stdout","time":55.18530338,"data":"Exceed 48        : 0\n"}
+,{"stream_name":"stdout","time":55.185326786,"data":"Maximum required : 40\n"}
+,{"stream_name":"stdout","time":55.185344117,"data":"Average required : 31.85\n"}
+,{"stream_name":"stdout","time":55.18534914,"data":"\n"}
+,{"stream_name":"stdout","time":55.185353622,"data":"Highest register requirements:\n"}
+,{"stream_name":"stdout","time":55.246139858,"data":"Version 3 multi-anchor solver created successfully!\n"}
+,{"stream_name":"stdout","time":60.518405691,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":60.518457391,"data":"VERSION 3 — PRACTICE VALIDATION\n"}
+,{"stream_name":"stdout","time":60.518465055,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":60.51846867,"data":"Valid programs   : 200 / 200\n"}
+,{"stream_name":"stdout","time":60.518471911,"data":"Invalid programs : 0\n"}
+,{"stream_name":"stdout","time":60.518474991,"data":"\n"}
+,{"stream_name":"stdout","time":60.518477886,"data":"Instruction totals\n"}
+,{"stream_name":"stdout","time":60.518481051,"data":"----------------------------------------\n"}
+,{"stream_name":"stdout","time":60.518484131,"data":"Version 1.1 : 274,860\n"}
+,{"stream_name":"stdout","time":60.518487041,"data":"Version 2   : 257,412\n"}
+,{"stream_name":"stdout","time":60.51848992,"data":"Version 3   : 248,612\n"}
+,{"stream_name":"stdout","time":60.518492731,"data":"\n"}
+,{"stream_name":"stdout","time":60.518495559,"data":"Saved vs V2 : 8,800\n"}
+,{"stream_name":"stdout","time":60.51849853,"data":"Reduction vs V2: 3.42%\n"}
+,{"stream_name":"stdout","time":60.518501396,"data":"\n"}
+,{"stream_name":"stdout","time":60.518504231,"data":"V3 better : 192\n"}
+,{"stream_name":"stdout","time":60.518507148,"data":"Equal     : 8\n"}
+,{"stream_name":"stdout","time":60.518510078,"data":"V3 worse  : 0\n"}
+,{"stream_name":"stdout","time":60.518512977,"data":"\n"}
+,{"stream_name":"stdout","time":60.518515773,"data":"Results by family:\n"}
+,{"stream_name":"stdout","time":60.528633737,"data":"\n"}
+,{"stream_name":"stdout","time":60.528669929,"data":"Top 15 V3 improvements:\n"}
+,{"stream_name":"stdout","time":82.72258405,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":82.722644328,"data":"VERSION 3 — SCORED PUZZLE VALIDATION\n"}
+,{"stream_name":"stdout","time":82.722650631,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":82.722655,"data":"Valid programs   : 1000 / 1000\n"}
+,{"stream_name":"stdout","time":82.722659154,"data":"Invalid programs : 0\n"}
+,{"stream_name":"stdout","time":82.722662988,"data":"\n"}
+,{"stream_name":"stdout","time":82.72266654,"data":"Instruction totals\n"}
+,{"stream_name":"stdout","time":82.722670178,"data":"----------------------------------------\n"}
+,{"stream_name":"stdout","time":82.722673818,"data":"Official baseline : 1,490,379\n"}
+,{"stream_name":"stdout","time":82.722677467,"data":"Version 2         : 1,262,896\n"}
+,{"stream_name":"stdout","time":82.722681024,"data":"Version 3         : 1,218,514\n"}
+,{"stream_name":"stdout","time":82.722684574,"data":"\n"}
+,{"stream_name":"stdout","time":82.72268805,"data":"Saved vs V2       : 44,382\n"}
+,{"stream_name":"stdout","time":82.722691671,"data":"Reduction vs V2   : 3.51%\n"}
+,{"stream_name":"stdout","time":82.722695208,"data":"Reduction vs baseline: 18.24%\n"}
+,{"stream_name":"stdout","time":82.722698831,"data":"\n"}
+,{"stream_name":"stdout","time":82.722715304,"data":"V3 better : 993\n"}
+,{"stream_name":"stdout","time":82.722718608,"data":"Equal     : 7\n"}
+,{"stream_name":"stdout","time":82.722721497,"data":"V3 worse  : 0\n"}
+,{"stream_name":"stdout","time":82.72272427,"data":"\n"}
+,{"stream_name":"stdout","time":82.722727005,"data":"Maximum puzzle saving: 76\n"}
+,{"stream_name":"stdout","time":82.722730028,"data":"\n"}
+,{"stream_name":"stdout","time":82.722732768,"data":"Top 15 V3 improvements:\n"}
+,{"stream_name":"stdout","time":83.574394966,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":83.574441187,"data":"VERSION 3 — FINAL SAFETY CHECK\n"}
+,{"stream_name":"stdout","time":83.574448181,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":83.574453006,"data":"Programs checked : 1000\n"}
+,{"stream_name":"stdout","time":83.574457805,"data":"Instruction limit OK : 1000 / 1000\n"}
+,{"stream_name":"stdout","time":83.57446206,"data":"128 KiB limit OK     : 1000 / 1000\n"}
+,{"stream_name":"stdout","time":83.57446652,"data":"\n"}
+,{"stream_name":"stdout","time":83.574470499,"data":"Maximum instructions : 2346\n"}
+,{"stream_name":"stdout","time":83.574475079,"data":"Maximum program bytes: 34,387\n"}
+,{"stream_name":"stdout","time":83.574479136,"data":"Maximum program KiB  : 33.58\n"}
+,{"stream_name":"stdout","time":83.574482954,"data":"\n"}
+,{"stream_name":"stdout","time":83.574486938,"data":"Total instructions   : 1,218,514\n"}
+,{"stream_name":"stdout","time":83.574491189,"data":"\n"}
+,{"stream_name":"stdout","time":83.574495453,"data":"Largest 10 programs:\n"}
+,{"stream_name":"stdout","time":84.666524454,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":84.666557741,"data":"VERSION 3 — SUBMISSION FILE\n"}
+,{"stream_name":"stdout","time":84.666563307,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":84.666566623,"data":"Rows       : 1000\n"}
+,{"stream_name":"stdout","time":84.666569696,"data":"Columns    : ['id', 'program']\n"}
+,{"stream_name":"stdout","time":84.666572896,"data":"Missing programs: 0\n"}
+,{"stream_name":"stdout","time":84.666575803,"data":"Duplicate IDs   : 0\n"}
+,{"stream_name":"stdout","time":84.666578834,"data":"ID order matches sample: True\n"}
+,{"stream_name":"stdout","time":84.680657433,"data":"\n"}
+,{"stream_name":"stdout","time":84.680690698,"data":"Saved successfully:\n"}
+,{"stream_name":"stdout","time":84.680696544,"data":"/kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":84.680701496,"data":"\n"}
+,{"stream_name":"stdout","time":84.680706216,"data":"Expected competition score: 1,218,514\n"}
+,{"stream_name":"stdout","time":87.208488428,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":87.20853862,"data":"FINAL SUBMISSION — READ-BACK VALIDATION\n"}
+,{"stream_name":"stdout","time":87.208546366,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":87.208551725,"data":"Rows          : 1000\n"}
+,{"stream_name":"stdout","time":87.208556495,"data":"Valid programs: 1000\n"}
+,{"stream_name":"stdout","time":87.208560925,"data":"Invalid       : 0\n"}
+,{"stream_name":"stdout","time":87.208565377,"data":"Total instructions: 1,218,514\n"}
+,{"stream_name":"stdout","time":87.208569825,"data":"Expected score     : 1,218,514\n"}
+,{"stream_name":"stdout","time":87.208574123,"data":"Score matches      : True\n"}
+,{"stream_name":"stdout","time":87.208596972,"data":"Ready to submit    : True\n"}
+,{"stream_name":"stderr","time":91.550527157,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":91.550575756,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":91.773212985,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":91.77325755,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":92.767531449,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":92.968440066,"data":"[NbConvertApp] Writing 1028566 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":96.382569297,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":97.615702803,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":97.615741281,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":97.616020302,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":97.616311007,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":97.616599914,"data":"[NbConvertApp] Writing 823386 bytes to __results__.html\n"}
+]

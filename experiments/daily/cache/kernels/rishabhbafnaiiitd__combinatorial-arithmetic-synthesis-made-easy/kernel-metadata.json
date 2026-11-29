@@ -1,0 +1,26 @@
+{
+  "id": "rishabhbafnaiiitd/combinatorial-arithmetic-synthesis-made-easy",
+  "id_no": 145888849,
+  "title": "Combinatorial Arithmetic Synthesis Made Easy \ud83d\ude80",
+  "code_file": "combinatorial-arithmetic-synthesis-made-easy.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "optimization",
+    "mathematics"
+  ],
+  "dataset_sources": [
+    "rishabhbafnaiiitd/santa-2026-optimal-programs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

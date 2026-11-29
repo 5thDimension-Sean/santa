@@ -1,0 +1,5189 @@
+{
+  "A004_score": 138342,
+  "score": 138290,
+  "valid": 1000,
+  "score_saved": 52,
+  "submission_sha256": "23334d06aa4e33f429a780c9a486ab8495389f05a4bfb7edea66643d468143ba",
+  "trials": {
+    "beam_single": {
+      "description": "単独の出力を逆向きビームで再構築",
+      "score": 138337,
+      "input_score": 138342,
+      "tested": 1000,
+      "rebuilds": 5160,
+      "improved_puzzles": 5,
+      "settings": {
+        "label": "beam_single",
+        "group_size": 1,
+        "groups": 5,
+        "pool": 118,
+        "width": 8,
+        "seed": 0,
+        "workers": 8,
+        "limit": 1000,
+        "allowance": 0,
+        "anchor": [],
+        "basic": false
+      },
+      "same_length_alternatives": 0
+    },
+    "beam_pair": {
+      "description": "2出力を両順序で再構築",
+      "score": 138336,
+      "input_score": 138342,
+      "tested": 1000,
+      "rebuilds": 8624,
+      "improved_puzzles": 6,
+      "settings": {
+        "label": "beam_pair",
+        "group_size": 2,
+        "groups": 6,
+        "pool": 96,
+        "width": 8,
+        "seed": 0,
+        "workers": 7,
+        "limit": 1000,
+        "allowance": 0,
+        "anchor": [],
+        "basic": false
+      },
+      "same_length_alternatives": 0
+    },
+    "shared_anchor": {
+      "description": "2出力の中間値を同時に逆算し、順次再構築とも比較",
+      "score": 138322,
+      "input_score": 138333,
+      "tested": 1000,
+      "rebuilds": 16316,
+      "improved_puzzles": 10,
+      "settings": {
+        "label": "shared_anchor",
+        "group_size": 2,
+        "groups": 12,
+        "pool": 132,
+        "width": 14,
+        "seed": 0,
+        "workers": 8,
+        "limit": 1000,
+        "allowance": 1,
+        "anchor": [
+          "beam_single",
+          "beam_pair"
+        ],
+        "basic": false,
+        "joint": true,
+        "engine": "BeamRepairV2.exe"
+      },
+      "same_length_alternatives": 551
+    },
+    "beam_triple": {
+      "description": "共有枝を持つ3出力を再構築",
+      "score": 138328,
+      "input_score": 138333,
+      "tested": 1000,
+      "rebuilds": 12651,
+      "improved_puzzles": 4,
+      "settings": {
+        "label": "beam_triple",
+        "group_size": 3,
+        "groups": 7,
+        "pool": 102,
+        "width": 10,
+        "seed": 17,
+        "workers": 7,
+        "limit": 1000,
+        "allowance": 0,
+        "anchor": [
+          "beam_single",
+          "beam_pair"
+        ],
+        "basic": false,
+        "joint": false,
+        "engine": "BeamRepairV2.exe"
+      },
+      "same_length_alternatives": 0
+    },
+    "scaled_beam": {
+      "description": "商の候補範囲を拡張し、積を作ってから割る式を追加",
+      "score": 138327,
+      "input_score": 138333,
+      "tested": 1000,
+      "rebuilds": 5164,
+      "improved_puzzles": 6,
+      "settings": {
+        "label": "scaled_beam",
+        "group_size": 1,
+        "groups": 5,
+        "pool": 175,
+        "width": 12,
+        "seed": 23,
+        "workers": 6,
+        "limit": 1000,
+        "allowance": 1,
+        "anchor": [
+          "beam_single",
+          "beam_pair"
+        ],
+        "basic": false,
+        "joint": false,
+        "wider": true,
+        "engine": "BeamRepairV3.exe"
+      },
+      "same_length_alternatives": 444
+    },
+    "recombine": {
+      "description": "同コストの候補を含め、CP-SATで依存グラフを組み合わせ",
+      "score": 138318,
+      "input_score": 138323,
+      "tested": 456,
+      "rebuilds": 456,
+      "improved_puzzles": 5,
+      "settings": {
+        "cp_sat_seconds": 1.25
+      },
+      "same_length_alternatives": 0
+    },
+    "recombine_full": {
+      "description": "追加候補を含め、順序を固定してグラフを組み合わせ",
+      "score": 138308,
+      "input_score": 138308,
+      "tested": 642,
+      "rebuilds": 642,
+      "improved_puzzles": 0,
+      "settings": {
+        "label": "recombine_full",
+        "mode": "ceiling",
+        "seconds": 0.65,
+        "anchor": [
+          "recombine"
+        ]
+      },
+      "same_length_alternatives": 0
+    },
+    "recombine_rank": {
+      "description": "追加候補を含め、順序の入れ替えも許してグラフを組み合わせ",
+      "score": 138301,
+      "input_score": 138308,
+      "tested": 642,
+      "rebuilds": 642,
+      "improved_puzzles": 7,
+      "settings": {
+        "label": "recombine_rank",
+        "mode": "rank",
+        "seconds": 1.05,
+        "anchor": [
+          "recombine"
+        ]
+      },
+      "same_length_alternatives": 0
+    }
+  },
+  "sources": {
+    "A004_SHA256": "f1d01d0ad40dc6779d8c43b488423e5296cdc0b4c754205bf3cb6f9b03447e17",
+    "seed_SHA256": "edb7b064cdecc8aa7ed0eef0895e46e04d75a7ba27616de8365d80927504148b",
+    "Panoras public experiments": "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments/versions/8",
+    "Juan-Severiano arithmetic solver": "https://github.com/Juan-Severiano/santa-2026"
+  },
+  "rows": {
+    "scored_0001": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0002": {
+      "source": "Panoras dataset V8",
+      "instructions": 247,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0003": {
+      "source": "Panoras dataset V8",
+      "instructions": 213,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0004": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Ertugrul Ozer, Deep Cone & Joint Scaffold Optimizer"
+    },
+    "scored_0005": {
+      "source": "Panoras dataset V8",
+      "instructions": 48,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0006": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0007": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0008": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0009": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0010": {
+      "source": "Panoras dataset V8",
+      "instructions": 180,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0011": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0012": {
+      "source": "Panoras dataset V8",
+      "instructions": 181,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0013": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0014": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0015": {
+      "source": "Panoras dataset V8",
+      "instructions": 220,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0016": {
+      "source": "Panoras dataset V8",
+      "instructions": 162,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0017": {
+      "source": "Panoras dataset V8",
+      "instructions": 129,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0018": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0019": {
+      "source": "Panoras dataset V8",
+      "instructions": 24,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0020": {
+      "source": "Panoras dataset V8",
+      "instructions": 243,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0021": {
+      "source": "Panoras dataset V8",
+      "instructions": 41,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0022": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0023": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0024": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0025": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0026": {
+      "source": "Panoras dataset V8",
+      "instructions": 181,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0027": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0028": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0029": {
+      "source": "Panoras dataset V8",
+      "instructions": 39,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0030": {
+      "source": "Panoras dataset V8",
+      "instructions": 199,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0031": {
+      "source": "Panoras dataset V8",
+      "instructions": 247,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0032": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0033": {
+      "source": "Panoras dataset V8",
+      "instructions": 209,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0034": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0035": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0036": {
+      "source": "Panoras dataset V8",
+      "instructions": 233,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0037": {
+      "source": "Panoras dataset V8",
+      "instructions": 196,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0038": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0039": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0040": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0041": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0042": {
+      "source": "Panoras dataset V8",
+      "instructions": 165,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0043": {
+      "source": "Panoras dataset V8",
+      "instructions": 213,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0044": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0045": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0046": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0047": {
+      "source": "Panoras dataset V8",
+      "instructions": 169,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0048": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0049": {
+      "source": "recombine_rank",
+      "instructions": 161,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0050": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0051": {
+      "source": "Panoras dataset V8",
+      "instructions": 279,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0052": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Ertugrul Ozer, 138,867 SOTA Verified Portfolio"
+    },
+    "scored_0053": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0054": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0055": {
+      "source": "Panoras dataset V8",
+      "instructions": 80,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0056": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0057": {
+      "source": "Panoras dataset V8",
+      "instructions": 214,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0058": {
+      "source": "Panoras dataset V8",
+      "instructions": 266,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0059": {
+      "source": "Panoras dataset V8",
+      "instructions": 139,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0060": {
+      "source": "Panoras dataset V8",
+      "instructions": 253,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0061": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (beam portfolio)"
+    },
+    "scored_0062": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0063": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0064": {
+      "source": "Panoras dataset V8",
+      "instructions": 129,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0065": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0066": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0067": {
+      "source": "Panoras dataset V8",
+      "instructions": 257,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0068": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0069": {
+      "source": "Panoras dataset V8",
+      "instructions": 273,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0070": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0071": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0072": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0073": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0074": {
+      "source": "Panoras dataset V8",
+      "instructions": 208,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0075": {
+      "source": "Panoras dataset V8",
+      "instructions": 255,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0076": {
+      "source": "Panoras dataset V8",
+      "instructions": 145,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0077": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0078": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0079": {
+      "source": "Panoras dataset V8",
+      "instructions": 154,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0080": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0081": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0082": {
+      "source": "Panoras dataset V8",
+      "instructions": 96,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0083": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0084": {
+      "source": "Panoras dataset V8",
+      "instructions": 40,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0085": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0086": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0087": {
+      "source": "Panoras dataset V8",
+      "instructions": 242,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0088": {
+      "source": "Panoras dataset V8",
+      "instructions": 204,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0089": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0090": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0091": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0092": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0093": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0094": {
+      "source": "Panoras dataset V8",
+      "instructions": 254,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0095": {
+      "source": "Panoras dataset V8",
+      "instructions": 34,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0096": {
+      "source": "Panoras dataset V8",
+      "instructions": 173,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0097": {
+      "source": "Panoras dataset V8",
+      "instructions": 96,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0098": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0099": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0100": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0101": {
+      "source": "Panoras dataset V8",
+      "instructions": 126,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0102": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0103": {
+      "source": "Panoras dataset V8",
+      "instructions": 42,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0104": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0105": {
+      "source": "beam_pair",
+      "instructions": 152,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0106": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0107": {
+      "source": "Panoras dataset V8",
+      "instructions": 245,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0108": {
+      "source": "Panoras dataset V8",
+      "instructions": 180,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0109": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0110": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0111": {
+      "source": "Panoras dataset V8",
+      "instructions": 211,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0112": {
+      "source": "Panoras dataset V8",
+      "instructions": 214,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0113": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0114": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0115": {
+      "source": "Panoras dataset V8",
+      "instructions": 206,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0116": {
+      "source": "Panoras dataset V8",
+      "instructions": 87,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0117": {
+      "source": "Panoras dataset V8",
+      "instructions": 190,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0118": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0119": {
+      "source": "Panoras dataset V8",
+      "instructions": 219,
+      "seed_credit": "Sargis Khachatryan, Shared Helpers + Chain Resynthesis"
+    },
+    "scored_0120": {
+      "source": "Panoras dataset V8",
+      "instructions": 198,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0121": {
+      "source": "Panoras dataset V8",
+      "instructions": 48,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0122": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0123": {
+      "source": "Panoras dataset V8",
+      "instructions": 215,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0124": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0125": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0126": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0127": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0128": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Ángel Jacinto Sánchez Ruiz, Public Merge"
+    },
+    "scored_0129": {
+      "source": "Panoras dataset V8",
+      "instructions": 268,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0130": {
+      "source": "Panoras dataset V8",
+      "instructions": 24,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0131": {
+      "source": "Panoras dataset V8",
+      "instructions": 96,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0132": {
+      "source": "Panoras dataset V8",
+      "instructions": 105,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0133": {
+      "source": "Panoras dataset V8",
+      "instructions": 225,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0134": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0135": {
+      "source": "Panoras dataset V8",
+      "instructions": 95,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0136": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0137": {
+      "source": "Panoras dataset V8",
+      "instructions": 54,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0138": {
+      "source": "Panoras dataset V8",
+      "instructions": 96,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0139": {
+      "source": "Panoras dataset V8",
+      "instructions": 179,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0140": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0141": {
+      "source": "Panoras dataset V8",
+      "instructions": 134,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0142": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0143": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0144": {
+      "source": "Panoras dataset V8",
+      "instructions": 119,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0145": {
+      "source": "Panoras dataset V8",
+      "instructions": 217,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0146": {
+      "source": "Panoras dataset V8",
+      "instructions": 261,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0147": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0148": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0149": {
+      "source": "Panoras dataset V8",
+      "instructions": 17,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0150": {
+      "source": "Panoras dataset V8",
+      "instructions": 165,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0151": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0152": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0153": {
+      "source": "Panoras dataset V8",
+      "instructions": 107,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0154": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0155": {
+      "source": "Panoras dataset V8",
+      "instructions": 223,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0156": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0157": {
+      "source": "Panoras dataset V8",
+      "instructions": 157,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0158": {
+      "source": "Panoras dataset V8",
+      "instructions": 153,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0159": {
+      "source": "Panoras dataset V8",
+      "instructions": 223,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0160": {
+      "source": "Panoras dataset V8",
+      "instructions": 186,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0161": {
+      "source": "Panoras dataset V8",
+      "instructions": 161,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0162": {
+      "source": "recombine",
+      "instructions": 180,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0163": {
+      "source": "Panoras dataset V8",
+      "instructions": 248,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0164": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0165": {
+      "source": "Panoras dataset V8",
+      "instructions": 242,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0166": {
+      "source": "Panoras dataset V8",
+      "instructions": 206,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0167": {
+      "source": "Panoras dataset V8",
+      "instructions": 251,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0168": {
+      "source": "Panoras dataset V8",
+      "instructions": 266,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0169": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0170": {
+      "source": "Panoras dataset V8",
+      "instructions": 225,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0171": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0172": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0173": {
+      "source": "Panoras dataset V8",
+      "instructions": 184,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0174": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0175": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0176": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0177": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0178": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0179": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0180": {
+      "source": "Panoras dataset V8",
+      "instructions": 86,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0181": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0182": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0183": {
+      "source": "Panoras dataset V8",
+      "instructions": 277,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0184": {
+      "source": "Panoras dataset V8",
+      "instructions": 134,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0185": {
+      "source": "Panoras dataset V8",
+      "instructions": 145,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0186": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0187": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0188": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0189": {
+      "source": "Panoras dataset V8",
+      "instructions": 139,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0190": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0191": {
+      "source": "Panoras dataset V8",
+      "instructions": 105,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0192": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0193": {
+      "source": "Panoras dataset V8",
+      "instructions": 126,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0194": {
+      "source": "Panoras dataset V8",
+      "instructions": 157,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0195": {
+      "source": "Panoras dataset V8",
+      "instructions": 126,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0196": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0197": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0198": {
+      "source": "Panoras dataset V8",
+      "instructions": 217,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0199": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0200": {
+      "source": "Panoras dataset V8",
+      "instructions": 103,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0201": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0202": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0203": {
+      "source": "A004",
+      "instructions": 216,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0204": {
+      "source": "Panoras dataset V8",
+      "instructions": 218,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0205": {
+      "source": "Panoras dataset V8",
+      "instructions": 131,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0206": {
+      "source": "Panoras dataset V8",
+      "instructions": 158,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0207": {
+      "source": "Panoras dataset V8",
+      "instructions": 222,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0208": {
+      "source": "beam_single",
+      "instructions": 228,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0209": {
+      "source": "Panoras dataset V8",
+      "instructions": 218,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0210": {
+      "source": "Panoras dataset V8",
+      "instructions": 92,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0211": {
+      "source": "Panoras dataset V8",
+      "instructions": 38,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0212": {
+      "source": "Panoras dataset V8",
+      "instructions": 20,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0213": {
+      "source": "Panoras dataset V8",
+      "instructions": 100,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0214": {
+      "source": "Panoras dataset V8",
+      "instructions": 159,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0215": {
+      "source": "Panoras dataset V8",
+      "instructions": 162,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0216": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0217": {
+      "source": "Panoras dataset V8",
+      "instructions": 235,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0218": {
+      "source": "Panoras dataset V8",
+      "instructions": 278,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0219": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0220": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0221": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0222": {
+      "source": "Panoras dataset V8",
+      "instructions": 33,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0223": {
+      "source": "Panoras dataset V8",
+      "instructions": 205,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0224": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0225": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0226": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0227": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0228": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0229": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0230": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0231": {
+      "source": "Panoras dataset V8",
+      "instructions": 179,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0232": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0233": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0234": {
+      "source": "Panoras dataset V8",
+      "instructions": 179,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0235": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0236": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0237": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0238": {
+      "source": "Panoras dataset V8",
+      "instructions": 145,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0239": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0240": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0241": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0242": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0243": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0244": {
+      "source": "Panoras dataset V8",
+      "instructions": 189,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0245": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0246": {
+      "source": "A004",
+      "instructions": 117,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0247": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0248": {
+      "source": "Panoras dataset V8",
+      "instructions": 173,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0249": {
+      "source": "Panoras dataset V8",
+      "instructions": 256,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0250": {
+      "source": "Panoras dataset V8",
+      "instructions": 21,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0251": {
+      "source": "Panoras dataset V8",
+      "instructions": 211,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0252": {
+      "source": "Panoras dataset V8",
+      "instructions": 66,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0253": {
+      "source": "Panoras dataset V8",
+      "instructions": 79,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0254": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0255": {
+      "source": "Panoras dataset V8",
+      "instructions": 271,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0256": {
+      "source": "Panoras dataset V8",
+      "instructions": 86,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0257": {
+      "source": "scaled_beam",
+      "instructions": 197,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0258": {
+      "source": "Panoras dataset V8",
+      "instructions": 273,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0259": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0260": {
+      "source": "Panoras dataset V8",
+      "instructions": 90,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0261": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0262": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0263": {
+      "source": "Panoras dataset V8",
+      "instructions": 234,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0264": {
+      "source": "Panoras dataset V8",
+      "instructions": 214,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0265": {
+      "source": "Panoras dataset V8",
+      "instructions": 192,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0266": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0267": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0268": {
+      "source": "Panoras dataset V8",
+      "instructions": 201,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0269": {
+      "source": "Panoras dataset V8",
+      "instructions": 273,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0270": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0271": {
+      "source": "Panoras dataset V8",
+      "instructions": 41,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0272": {
+      "source": "Panoras dataset V8",
+      "instructions": 22,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0273": {
+      "source": "Panoras dataset V8",
+      "instructions": 181,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0274": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0275": {
+      "source": "Panoras dataset V8",
+      "instructions": 146,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0276": {
+      "source": "Panoras dataset V8",
+      "instructions": 74,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0277": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0278": {
+      "source": "Panoras dataset V8",
+      "instructions": 82,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0279": {
+      "source": "Panoras dataset V8",
+      "instructions": 256,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0280": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0281": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0282": {
+      "source": "Panoras dataset V8",
+      "instructions": 45,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0283": {
+      "source": "Panoras dataset V8",
+      "instructions": 215,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0284": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0285": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0286": {
+      "source": "Panoras dataset V8",
+      "instructions": 133,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0287": {
+      "source": "Panoras dataset V8",
+      "instructions": 191,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0288": {
+      "source": "Panoras dataset V8",
+      "instructions": 138,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0289": {
+      "source": "Panoras dataset V8",
+      "instructions": 20,
+      "seed_credit": "konbu17 dataset (register-aware beam)"
+    },
+    "scored_0290": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0291": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0292": {
+      "source": "Panoras dataset V8",
+      "instructions": 52,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0293": {
+      "source": "Panoras dataset V8",
+      "instructions": 190,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0294": {
+      "source": "Panoras dataset V8",
+      "instructions": 157,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0295": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0296": {
+      "source": "Panoras dataset V8",
+      "instructions": 42,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0297": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0298": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0299": {
+      "source": "Panoras dataset V8",
+      "instructions": 92,
+      "seed_credit": "Ertugrul Ozer, Deep Cone & Joint Scaffold Optimizer"
+    },
+    "scored_0300": {
+      "source": "Panoras dataset V8",
+      "instructions": 40,
+      "seed_credit": "konbu17 dataset (register re-allocation)"
+    },
+    "scored_0301": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0302": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0303": {
+      "source": "Panoras dataset V8",
+      "instructions": 198,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0304": {
+      "source": "Panoras dataset V8",
+      "instructions": 154,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0305": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0306": {
+      "source": "Panoras dataset V8",
+      "instructions": 258,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0307": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0308": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0309": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0310": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0311": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0312": {
+      "source": "Panoras dataset V8",
+      "instructions": 246,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0313": {
+      "source": "Panoras dataset V8",
+      "instructions": 174,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0314": {
+      "source": "Panoras dataset V8",
+      "instructions": 187,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0315": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0316": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0317": {
+      "source": "Panoras dataset V8",
+      "instructions": 179,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0318": {
+      "source": "Panoras dataset V8",
+      "instructions": 177,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0319": {
+      "source": "Panoras dataset V8",
+      "instructions": 222,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0320": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0321": {
+      "source": "Panoras dataset V8",
+      "instructions": 278,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0322": {
+      "source": "Panoras dataset V8",
+      "instructions": 177,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0323": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0324": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0325": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0326": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0327": {
+      "source": "Panoras dataset V8",
+      "instructions": 133,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0328": {
+      "source": "Panoras dataset V8",
+      "instructions": 229,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0329": {
+      "source": "Panoras dataset V8",
+      "instructions": 132,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0330": {
+      "source": "Panoras dataset V8",
+      "instructions": 126,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0331": {
+      "source": "Panoras dataset V8",
+      "instructions": 248,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0332": {
+      "source": "Panoras dataset V8",
+      "instructions": 149,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0333": {
+      "source": "A004",
+      "instructions": 214,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0334": {
+      "source": "Panoras dataset V8",
+      "instructions": 229,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0335": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0336": {
+      "source": "Panoras dataset V8",
+      "instructions": 155,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0337": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0338": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0339": {
+      "source": "Panoras dataset V8",
+      "instructions": 95,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0340": {
+      "source": "Panoras dataset V8",
+      "instructions": 106,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0341": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0342": {
+      "source": "Panoras dataset V8",
+      "instructions": 216,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0343": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0344": {
+      "source": "Panoras dataset V8",
+      "instructions": 161,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0345": {
+      "source": "Panoras dataset V8",
+      "instructions": 198,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0346": {
+      "source": "Panoras dataset V8",
+      "instructions": 169,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0347": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0348": {
+      "source": "Panoras dataset V8",
+      "instructions": 3,
+      "seed_credit": "konbu17 dataset (beam portfolio)"
+    },
+    "scored_0349": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0350": {
+      "source": "Panoras dataset V8",
+      "instructions": 54,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0351": {
+      "source": "Panoras dataset V8",
+      "instructions": 157,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0352": {
+      "source": "Panoras dataset V8",
+      "instructions": 228,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0353": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0354": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0355": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0356": {
+      "source": "Panoras dataset V8",
+      "instructions": 85,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0357": {
+      "source": "Panoras dataset V8",
+      "instructions": 231,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0358": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0359": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0360": {
+      "source": "Panoras dataset V8",
+      "instructions": 130,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0361": {
+      "source": "recombine_rank",
+      "instructions": 136,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0362": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0363": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0364": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0365": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0366": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0367": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0368": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0369": {
+      "source": "Panoras dataset V8",
+      "instructions": 235,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0370": {
+      "source": "A004",
+      "instructions": 262,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0371": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0372": {
+      "source": "Panoras dataset V8",
+      "instructions": 119,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0373": {
+      "source": "Panoras dataset V8",
+      "instructions": 219,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0374": {
+      "source": "Panoras dataset V8",
+      "instructions": 217,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0375": {
+      "source": "Panoras dataset V8",
+      "instructions": 207,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0376": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0377": {
+      "source": "Panoras dataset V8",
+      "instructions": 91,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0378": {
+      "source": "Panoras dataset V8",
+      "instructions": 87,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0379": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0380": {
+      "source": "Panoras dataset V8",
+      "instructions": 158,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0381": {
+      "source": "Panoras dataset V8",
+      "instructions": 201,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0382": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0383": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0384": {
+      "source": "Panoras dataset V8",
+      "instructions": 149,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0385": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0386": {
+      "source": "scaled_beam",
+      "instructions": 189,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0387": {
+      "source": "Panoras dataset V8",
+      "instructions": 23,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0388": {
+      "source": "Panoras dataset V8",
+      "instructions": 18,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0389": {
+      "source": "A004",
+      "instructions": 172,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0390": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0391": {
+      "source": "Panoras dataset V8",
+      "instructions": 207,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0392": {
+      "source": "Panoras dataset V8",
+      "instructions": 105,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0393": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0394": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0395": {
+      "source": "Panoras dataset V8",
+      "instructions": 89,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0396": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0397": {
+      "source": "Panoras dataset V8",
+      "instructions": 192,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0398": {
+      "source": "Panoras dataset V8",
+      "instructions": 204,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0399": {
+      "source": "Panoras dataset V8",
+      "instructions": 21,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0400": {
+      "source": "Panoras dataset V8",
+      "instructions": 221,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0401": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0402": {
+      "source": "Panoras dataset V8",
+      "instructions": 95,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0403": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0404": {
+      "source": "Panoras dataset V8",
+      "instructions": 106,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0405": {
+      "source": "Panoras dataset V8",
+      "instructions": 270,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0406": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0407": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0408": {
+      "source": "Panoras dataset V8",
+      "instructions": 165,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0409": {
+      "source": "Panoras dataset V8",
+      "instructions": 22,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0410": {
+      "source": "Panoras dataset V8",
+      "instructions": 180,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0411": {
+      "source": "Panoras dataset V8",
+      "instructions": 180,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0412": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0413": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0414": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0415": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0416": {
+      "source": "Panoras dataset V8",
+      "instructions": 165,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0417": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0418": {
+      "source": "beam_single",
+      "instructions": 122,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0419": {
+      "source": "Panoras dataset V8",
+      "instructions": 23,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0420": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0421": {
+      "source": "Panoras dataset V8",
+      "instructions": 119,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0422": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0423": {
+      "source": "Panoras dataset V8",
+      "instructions": 94,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0424": {
+      "source": "Panoras dataset V8",
+      "instructions": 222,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0425": {
+      "source": "beam_triple",
+      "instructions": 25,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0426": {
+      "source": "Panoras dataset V8",
+      "instructions": 141,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0427": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0428": {
+      "source": "Panoras dataset V8",
+      "instructions": 209,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0429": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0430": {
+      "source": "Panoras dataset V8",
+      "instructions": 88,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0431": {
+      "source": "Panoras dataset V8",
+      "instructions": 83,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0432": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0433": {
+      "source": "Panoras dataset V8",
+      "instructions": 132,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0434": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0435": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0436": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0437": {
+      "source": "A004",
+      "instructions": 141,
+      "seed_credit": "Kozykorpesh, Santa LB [138358]"
+    },
+    "scored_0438": {
+      "source": "Panoras dataset V8",
+      "instructions": 198,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0439": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0440": {
+      "source": "Panoras dataset V8",
+      "instructions": 188,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0441": {
+      "source": "A004",
+      "instructions": 178,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0442": {
+      "source": "Panoras dataset V8",
+      "instructions": 173,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0443": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0444": {
+      "source": "Panoras dataset V8",
+      "instructions": 239,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0445": {
+      "source": "Panoras dataset V8",
+      "instructions": 232,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0446": {
+      "source": "Panoras dataset V8",
+      "instructions": 244,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0447": {
+      "source": "Panoras dataset V8",
+      "instructions": 221,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0448": {
+      "source": "Panoras dataset V8",
+      "instructions": 205,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0449": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0450": {
+      "source": "Panoras dataset V8",
+      "instructions": 276,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0451": {
+      "source": "beam_triple",
+      "instructions": 117,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0452": {
+      "source": "Panoras dataset V8",
+      "instructions": 206,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0453": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0454": {
+      "source": "Panoras dataset V8",
+      "instructions": 205,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0455": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0456": {
+      "source": "A004",
+      "instructions": 119,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0457": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0458": {
+      "source": "Panoras dataset V8",
+      "instructions": 150,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0459": {
+      "source": "Panoras dataset V8",
+      "instructions": 82,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0460": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0461": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0462": {
+      "source": "Panoras dataset V8",
+      "instructions": 119,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0463": {
+      "source": "Panoras dataset V8",
+      "instructions": 107,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0464": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0465": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "Roman Rozen, IceFire Strong Start"
+    },
+    "scored_0466": {
+      "source": "Panoras dataset V8",
+      "instructions": 186,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0467": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0468": {
+      "source": "Panoras dataset V8",
+      "instructions": 154,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0469": {
+      "source": "Panoras dataset V8",
+      "instructions": 85,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0470": {
+      "source": "Panoras dataset V8",
+      "instructions": 254,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0471": {
+      "source": "Panoras dataset V8",
+      "instructions": 100,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0472": {
+      "source": "Panoras dataset V8",
+      "instructions": 21,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0473": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0474": {
+      "source": "Panoras dataset V8",
+      "instructions": 86,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0475": {
+      "source": "Panoras dataset V8",
+      "instructions": 196,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0476": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0477": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0478": {
+      "source": "Panoras dataset V8",
+      "instructions": 80,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0479": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0480": {
+      "source": "Panoras dataset V8",
+      "instructions": 150,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0481": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0482": {
+      "source": "Panoras dataset V8",
+      "instructions": 184,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0483": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0484": {
+      "source": "Panoras dataset V8",
+      "instructions": 133,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0485": {
+      "source": "Panoras dataset V8",
+      "instructions": 2,
+      "seed_credit": "konbu17 dataset (beam portfolio)"
+    },
+    "scored_0486": {
+      "source": "Panoras dataset V8",
+      "instructions": 107,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0487": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0488": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0489": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0490": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0491": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0492": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0493": {
+      "source": "Panoras dataset V8",
+      "instructions": 228,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0494": {
+      "source": "shared_anchor",
+      "instructions": 215,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0495": {
+      "source": "A004",
+      "instructions": 98,
+      "seed_credit": "Asterios Panoras, Atakan Aldemir's multiplier-frontier optimizer re-run on the merged public set"
+    },
+    "scored_0496": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0497": {
+      "source": "Panoras dataset V8",
+      "instructions": 170,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0498": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0499": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0500": {
+      "source": "Panoras dataset V8",
+      "instructions": 83,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0501": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0502": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0503": {
+      "source": "Panoras dataset V8",
+      "instructions": 83,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0504": {
+      "source": "Panoras dataset V8",
+      "instructions": 186,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0505": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0506": {
+      "source": "Panoras dataset V8",
+      "instructions": 120,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0507": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0508": {
+      "source": "Panoras dataset V8",
+      "instructions": 201,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0509": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0510": {
+      "source": "Panoras dataset V8",
+      "instructions": 93,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0511": {
+      "source": "Panoras dataset V8",
+      "instructions": 244,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0512": {
+      "source": "recombine",
+      "instructions": 134,
+      "seed_credit": "Atakan Aldemir, Santa 2026 | Joint Recipes for Large Puzzles"
+    },
+    "scored_0513": {
+      "source": "Panoras dataset V8",
+      "instructions": 152,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0514": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0515": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0516": {
+      "source": "recombine",
+      "instructions": 159,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0517": {
+      "source": "Panoras dataset V8",
+      "instructions": 159,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0518": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0519": {
+      "source": "Panoras dataset V8",
+      "instructions": 91,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0520": {
+      "source": "Panoras dataset V8",
+      "instructions": 175,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0521": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Atakan Aldemir, Santa 2026 | Joint Recipes for Large Puzzles"
+    },
+    "scored_0522": {
+      "source": "Panoras dataset V8",
+      "instructions": 90,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0523": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0524": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0525": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0526": {
+      "source": "Panoras dataset V8",
+      "instructions": 214,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0527": {
+      "source": "Panoras dataset V8",
+      "instructions": 216,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0528": {
+      "source": "Panoras dataset V8",
+      "instructions": 133,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0529": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0530": {
+      "source": "Panoras dataset V8",
+      "instructions": 158,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0531": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0532": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0533": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0534": {
+      "source": "Panoras dataset V8",
+      "instructions": 130,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0535": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0536": {
+      "source": "Panoras dataset V8",
+      "instructions": 244,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0537": {
+      "source": "Panoras dataset V8",
+      "instructions": 2,
+      "seed_credit": "konbu17 dataset (beam portfolio)"
+    },
+    "scored_0538": {
+      "source": "Panoras dataset V8",
+      "instructions": 173,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0539": {
+      "source": "Panoras dataset V8",
+      "instructions": 93,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0540": {
+      "source": "Panoras dataset V8",
+      "instructions": 169,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0541": {
+      "source": "Panoras dataset V8",
+      "instructions": 54,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0542": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0543": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0544": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0545": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0546": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0547": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0548": {
+      "source": "Panoras dataset V8",
+      "instructions": 36,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0549": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0550": {
+      "source": "Panoras dataset V8",
+      "instructions": 91,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0551": {
+      "source": "Panoras dataset V8",
+      "instructions": 173,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0552": {
+      "source": "Panoras dataset V8",
+      "instructions": 215,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0553": {
+      "source": "Panoras dataset V8",
+      "instructions": 168,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0554": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0555": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0556": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0557": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0558": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0559": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0560": {
+      "source": "Panoras dataset V8",
+      "instructions": 32,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0561": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0562": {
+      "source": "Panoras dataset V8",
+      "instructions": 91,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0563": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0564": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0565": {
+      "source": "Panoras dataset V8",
+      "instructions": 215,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0566": {
+      "source": "Panoras dataset V8",
+      "instructions": 22,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0567": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0568": {
+      "source": "Panoras dataset V8",
+      "instructions": 119,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0569": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0570": {
+      "source": "Panoras dataset V8",
+      "instructions": 84,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0571": {
+      "source": "Panoras dataset V8",
+      "instructions": 191,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0572": {
+      "source": "Panoras dataset V8",
+      "instructions": 225,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0573": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0574": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0575": {
+      "source": "recombine",
+      "instructions": 109,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0576": {
+      "source": "Panoras dataset V8",
+      "instructions": 162,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0577": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0578": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0579": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0580": {
+      "source": "Panoras dataset V8",
+      "instructions": 222,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0581": {
+      "source": "Panoras dataset V8",
+      "instructions": 249,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0582": {
+      "source": "Panoras dataset V8",
+      "instructions": 178,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0583": {
+      "source": "Panoras dataset V8",
+      "instructions": 34,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0584": {
+      "source": "Panoras dataset V8",
+      "instructions": 45,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0585": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0586": {
+      "source": "Panoras dataset V8",
+      "instructions": 87,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0587": {
+      "source": "Panoras dataset V8",
+      "instructions": 152,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0588": {
+      "source": "Panoras dataset V8",
+      "instructions": 138,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0589": {
+      "source": "Panoras dataset V8",
+      "instructions": 88,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0590": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0591": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0592": {
+      "source": "Panoras dataset V8",
+      "instructions": 204,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0593": {
+      "source": "Panoras dataset V8",
+      "instructions": 229,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0594": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0595": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0596": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0597": {
+      "source": "Panoras dataset V8",
+      "instructions": 3,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0598": {
+      "source": "Panoras dataset V8",
+      "instructions": 84,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0599": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0600": {
+      "source": "Panoras dataset V8",
+      "instructions": 3,
+      "seed_credit": "konbu17 dataset (beam portfolio)"
+    },
+    "scored_0601": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0602": {
+      "source": "Panoras dataset V8",
+      "instructions": 100,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0603": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0604": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0605": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0606": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0607": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0608": {
+      "source": "Panoras dataset V8",
+      "instructions": 152,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0609": {
+      "source": "Panoras dataset V8",
+      "instructions": 150,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0610": {
+      "source": "scaled_beam",
+      "instructions": 266,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0611": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0612": {
+      "source": "Panoras dataset V8",
+      "instructions": 257,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0613": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0614": {
+      "source": "Panoras dataset V8",
+      "instructions": 20,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0615": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0616": {
+      "source": "beam_triple",
+      "instructions": 117,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0617": {
+      "source": "Panoras dataset V8",
+      "instructions": 102,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0618": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0619": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0620": {
+      "source": "Panoras dataset V8",
+      "instructions": 34,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0621": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0622": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0623": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0624": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0625": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "Atakan Aldemir, Santa 2026 | Joint Recipes for Large Puzzles"
+    },
+    "scored_0626": {
+      "source": "Panoras dataset V8",
+      "instructions": 168,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0627": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0628": {
+      "source": "Panoras dataset V8",
+      "instructions": 205,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0629": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0630": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0631": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0632": {
+      "source": "Panoras dataset V8",
+      "instructions": 188,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0633": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0634": {
+      "source": "Panoras dataset V8",
+      "instructions": 165,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0635": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0636": {
+      "source": "Panoras dataset V8",
+      "instructions": 251,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0637": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0638": {
+      "source": "Panoras dataset V8",
+      "instructions": 271,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0639": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0640": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0641": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0642": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0643": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0644": {
+      "source": "Panoras dataset V8",
+      "instructions": 144,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0645": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0646": {
+      "source": "Panoras dataset V8",
+      "instructions": 129,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0647": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0648": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0649": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0650": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0651": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0652": {
+      "source": "Panoras dataset V8",
+      "instructions": 94,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0653": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0654": {
+      "source": "Panoras dataset V8",
+      "instructions": 31,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0655": {
+      "source": "Panoras dataset V8",
+      "instructions": 257,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0656": {
+      "source": "Panoras dataset V8",
+      "instructions": 32,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0657": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0658": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0659": {
+      "source": "Panoras dataset V8",
+      "instructions": 87,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0660": {
+      "source": "recombine_rank",
+      "instructions": 173,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0661": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0662": {
+      "source": "Panoras dataset V8",
+      "instructions": 168,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0663": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0664": {
+      "source": "Panoras dataset V8",
+      "instructions": 206,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0665": {
+      "source": "Panoras dataset V8",
+      "instructions": 97,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0666": {
+      "source": "Panoras dataset V8",
+      "instructions": 149,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0667": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0668": {
+      "source": "recombine_rank",
+      "instructions": 121,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0669": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0670": {
+      "source": "recombine_rank",
+      "instructions": 177,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0671": {
+      "source": "Panoras dataset V8",
+      "instructions": 191,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0672": {
+      "source": "Panoras dataset V8",
+      "instructions": 56,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0673": {
+      "source": "Panoras dataset V8",
+      "instructions": 168,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0674": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0675": {
+      "source": "Panoras dataset V8",
+      "instructions": 138,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0676": {
+      "source": "Panoras dataset V8",
+      "instructions": 6,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0677": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0678": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0679": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0680": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0681": {
+      "source": "Panoras dataset V8",
+      "instructions": 204,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0682": {
+      "source": "Panoras dataset V8",
+      "instructions": 264,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0683": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0684": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0685": {
+      "source": "Panoras dataset V8",
+      "instructions": 174,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0686": {
+      "source": "Panoras dataset V8",
+      "instructions": 95,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0687": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0688": {
+      "source": "Panoras dataset V8",
+      "instructions": 161,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0689": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0690": {
+      "source": "Panoras dataset V8",
+      "instructions": 261,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0691": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0692": {
+      "source": "Panoras dataset V8",
+      "instructions": 197,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0693": {
+      "source": "beam_pair",
+      "instructions": 121,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0694": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0695": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Atakan Aldemir, Santa 2026 | Joint Recipes for Large Puzzles"
+    },
+    "scored_0696": {
+      "source": "Panoras dataset V8",
+      "instructions": 82,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0697": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0698": {
+      "source": "Panoras dataset V8",
+      "instructions": 226,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0699": {
+      "source": "Panoras dataset V8",
+      "instructions": 140,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0700": {
+      "source": "Panoras dataset V8",
+      "instructions": 170,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0701": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0702": {
+      "source": "Panoras dataset V8",
+      "instructions": 208,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0703": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0704": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "Ertugrul Ozer, 138,867 SOTA Verified Portfolio"
+    },
+    "scored_0705": {
+      "source": "Panoras dataset V8",
+      "instructions": 132,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0706": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0707": {
+      "source": "Panoras dataset V8",
+      "instructions": 91,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0708": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0709": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0710": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0711": {
+      "source": "Panoras dataset V8",
+      "instructions": 21,
+      "seed_credit": "konbu17 dataset (exact program rewrites)"
+    },
+    "scored_0712": {
+      "source": "Panoras dataset V8",
+      "instructions": 187,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0713": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0714": {
+      "source": "shared_anchor",
+      "instructions": 174,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0715": {
+      "source": "Panoras dataset V8",
+      "instructions": 155,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0716": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0717": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0718": {
+      "source": "Panoras dataset V8",
+      "instructions": 136,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0719": {
+      "source": "Panoras dataset V8",
+      "instructions": 247,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0720": {
+      "source": "Panoras dataset V8",
+      "instructions": 31,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0721": {
+      "source": "Panoras dataset V8",
+      "instructions": 4,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0722": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0723": {
+      "source": "Panoras dataset V8",
+      "instructions": 102,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0724": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0725": {
+      "source": "Panoras dataset V8",
+      "instructions": 218,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0726": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0727": {
+      "source": "Panoras dataset V8",
+      "instructions": 77,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0728": {
+      "source": "Panoras dataset V8",
+      "instructions": 255,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0729": {
+      "source": "Panoras dataset V8",
+      "instructions": 276,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0730": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0731": {
+      "source": "Panoras dataset V8",
+      "instructions": 153,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0732": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0733": {
+      "source": "Panoras dataset V8",
+      "instructions": 95,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0734": {
+      "source": "Panoras dataset V8",
+      "instructions": 148,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0735": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0736": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0737": {
+      "source": "recombine_rank",
+      "instructions": 114,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0738": {
+      "source": "A004",
+      "instructions": 102,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0739": {
+      "source": "Panoras dataset V8",
+      "instructions": 149,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0740": {
+      "source": "A004",
+      "instructions": 131,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0741": {
+      "source": "Panoras dataset V8",
+      "instructions": 136,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0742": {
+      "source": "Panoras dataset V8",
+      "instructions": 181,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0743": {
+      "source": "Panoras dataset V8",
+      "instructions": 106,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0744": {
+      "source": "Panoras dataset V8",
+      "instructions": 275,
+      "seed_credit": "Asterios Panoras, helper-group joint rebuild (elf_tools/elf_pair.cpp, based on Nilanjan_Saha123 suffix rebuilder)"
+    },
+    "scored_0745": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0746": {
+      "source": "Panoras dataset V8",
+      "instructions": 131,
+      "seed_credit": "Kozykorpesh, Santa LB [138358]"
+    },
+    "scored_0747": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0748": {
+      "source": "Panoras dataset V8",
+      "instructions": 228,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0749": {
+      "source": "Panoras dataset V8",
+      "instructions": 94,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0750": {
+      "source": "Panoras dataset V8",
+      "instructions": 112,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0751": {
+      "source": "Panoras dataset V8",
+      "instructions": 209,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0752": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0753": {
+      "source": "Panoras dataset V8",
+      "instructions": 96,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0754": {
+      "source": "Panoras dataset V8",
+      "instructions": 170,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0755": {
+      "source": "Panoras dataset V8",
+      "instructions": 99,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0756": {
+      "source": "Panoras dataset V8",
+      "instructions": 154,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0757": {
+      "source": "Panoras dataset V8",
+      "instructions": 134,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0758": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0759": {
+      "source": "Panoras dataset V8",
+      "instructions": 197,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0760": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0761": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0762": {
+      "source": "Panoras dataset V8",
+      "instructions": 274,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0763": {
+      "source": "Panoras dataset V8",
+      "instructions": 93,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0764": {
+      "source": "Panoras dataset V8",
+      "instructions": 195,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0765": {
+      "source": "Panoras dataset V8",
+      "instructions": 185,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0766": {
+      "source": "shared_anchor",
+      "instructions": 206,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0767": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0768": {
+      "source": "Panoras dataset V8",
+      "instructions": 94,
+      "seed_credit": "Atakan Aldemir, Santa 2026 | Joint Recipes for Large Puzzles"
+    },
+    "scored_0769": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0770": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0771": {
+      "source": "Panoras dataset V8",
+      "instructions": 259,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0772": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "Kozykorpesh, Santa LB [138358]"
+    },
+    "scored_0773": {
+      "source": "Panoras dataset V8",
+      "instructions": 43,
+      "seed_credit": "Ertugrul Ozer, 138,867 SOTA Verified Portfolio"
+    },
+    "scored_0774": {
+      "source": "recombine",
+      "instructions": 273,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0775": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0776": {
+      "source": "Panoras dataset V8",
+      "instructions": 222,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0777": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0778": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0779": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0780": {
+      "source": "Panoras dataset V8",
+      "instructions": 258,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0781": {
+      "source": "Panoras dataset V8",
+      "instructions": 244,
+      "seed_credit": "konbu17 dataset (register re-allocation)"
+    },
+    "scored_0782": {
+      "source": "Panoras dataset V8",
+      "instructions": 151,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0783": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0784": {
+      "source": "Panoras dataset V8",
+      "instructions": 219,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0785": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0786": {
+      "source": "Panoras dataset V8",
+      "instructions": 244,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0787": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0788": {
+      "source": "Panoras dataset V8",
+      "instructions": 224,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0789": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0790": {
+      "source": "Panoras dataset V8",
+      "instructions": 216,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0791": {
+      "source": "Panoras dataset V8",
+      "instructions": 151,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0792": {
+      "source": "Panoras dataset V8",
+      "instructions": 130,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0793": {
+      "source": "Panoras dataset V8",
+      "instructions": 213,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0794": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0795": {
+      "source": "Panoras dataset V8",
+      "instructions": 184,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0796": {
+      "source": "Panoras dataset V8",
+      "instructions": 221,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0797": {
+      "source": "Panoras dataset V8",
+      "instructions": 76,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0798": {
+      "source": "Panoras dataset V8",
+      "instructions": 2,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0799": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0800": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0801": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0802": {
+      "source": "Panoras dataset V8",
+      "instructions": 183,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0803": {
+      "source": "Panoras dataset V8",
+      "instructions": 141,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0804": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "prvsiyan, Santa is not happy"
+    },
+    "scored_0805": {
+      "source": "Panoras dataset V8",
+      "instructions": 113,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0806": {
+      "source": "Panoras dataset V8",
+      "instructions": 93,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0807": {
+      "source": "Panoras dataset V8",
+      "instructions": 141,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0808": {
+      "source": "Panoras dataset V8",
+      "instructions": 248,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0809": {
+      "source": "Panoras dataset V8",
+      "instructions": 136,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0810": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0811": {
+      "source": "Panoras dataset V8",
+      "instructions": 89,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0812": {
+      "source": "Panoras dataset V8",
+      "instructions": 106,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0813": {
+      "source": "Panoras dataset V8",
+      "instructions": 219,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0814": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0815": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0816": {
+      "source": "Panoras dataset V8",
+      "instructions": 105,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0817": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0818": {
+      "source": "Panoras dataset V8",
+      "instructions": 21,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0819": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0820": {
+      "source": "Panoras dataset V8",
+      "instructions": 221,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0821": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0822": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0823": {
+      "source": "Panoras dataset V8",
+      "instructions": 161,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0824": {
+      "source": "Panoras dataset V8",
+      "instructions": 139,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0825": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0826": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0827": {
+      "source": "Panoras dataset V8",
+      "instructions": 191,
+      "seed_credit": "konbu17 dataset (exact program rewrites)"
+    },
+    "scored_0828": {
+      "source": "Panoras dataset V8",
+      "instructions": 34,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0829": {
+      "source": "Panoras dataset V8",
+      "instructions": 168,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0830": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0831": {
+      "source": "Panoras dataset V8",
+      "instructions": 98,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0832": {
+      "source": "shared_anchor",
+      "instructions": 179,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0833": {
+      "source": "beam_single",
+      "instructions": 124,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0834": {
+      "source": "scaled_beam",
+      "instructions": 214,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0835": {
+      "source": "Panoras dataset V8",
+      "instructions": 114,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0836": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0837": {
+      "source": "Panoras dataset V8",
+      "instructions": 226,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0838": {
+      "source": "Panoras dataset V8",
+      "instructions": 141,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0839": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0840": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0841": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0842": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0843": {
+      "source": "Panoras dataset V8",
+      "instructions": 145,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0844": {
+      "source": "Panoras dataset V8",
+      "instructions": 253,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0845": {
+      "source": "Panoras dataset V8",
+      "instructions": 215,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0846": {
+      "source": "Panoras dataset V8",
+      "instructions": 101,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0847": {
+      "source": "Panoras dataset V8",
+      "instructions": 172,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0848": {
+      "source": "Panoras dataset V8",
+      "instructions": 247,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0849": {
+      "source": "Panoras dataset V8",
+      "instructions": 193,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0850": {
+      "source": "Panoras dataset V8",
+      "instructions": 175,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0851": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0852": {
+      "source": "Panoras dataset V8",
+      "instructions": 155,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0853": {
+      "source": "Panoras dataset V8",
+      "instructions": 176,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0854": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0855": {
+      "source": "Panoras dataset V8",
+      "instructions": 67,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0856": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0857": {
+      "source": "Panoras dataset V8",
+      "instructions": 220,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0858": {
+      "source": "Panoras dataset V8",
+      "instructions": 33,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0859": {
+      "source": "shared_anchor",
+      "instructions": 221,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0860": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0861": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0862": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0863": {
+      "source": "Panoras dataset V8",
+      "instructions": 32,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0864": {
+      "source": "Panoras dataset V8",
+      "instructions": 182,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0865": {
+      "source": "Panoras dataset V8",
+      "instructions": 232,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0866": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0867": {
+      "source": "Panoras dataset V8",
+      "instructions": 90,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0868": {
+      "source": "Panoras dataset V8",
+      "instructions": 30,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0869": {
+      "source": "Panoras dataset V8",
+      "instructions": 105,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0870": {
+      "source": "Panoras dataset V8",
+      "instructions": 213,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0871": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0872": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0873": {
+      "source": "Panoras dataset V8",
+      "instructions": 37,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0874": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0875": {
+      "source": "Panoras dataset V8",
+      "instructions": 164,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0876": {
+      "source": "Panoras dataset V8",
+      "instructions": 198,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0877": {
+      "source": "Panoras dataset V8",
+      "instructions": 55,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0878": {
+      "source": "Panoras dataset V8",
+      "instructions": 161,
+      "seed_credit": "konbu17 dataset (exact program rewrites)"
+    },
+    "scored_0879": {
+      "source": "Panoras dataset V8",
+      "instructions": 107,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0880": {
+      "source": "Panoras dataset V8",
+      "instructions": 36,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0881": {
+      "source": "Panoras dataset V8",
+      "instructions": 87,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0882": {
+      "source": "Panoras dataset V8",
+      "instructions": 24,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0883": {
+      "source": "Panoras dataset V8",
+      "instructions": 7,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0884": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0885": {
+      "source": "Panoras dataset V8",
+      "instructions": 163,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0886": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0887": {
+      "source": "Panoras dataset V8",
+      "instructions": 3,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0888": {
+      "source": "Panoras dataset V8",
+      "instructions": 128,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0889": {
+      "source": "Panoras dataset V8",
+      "instructions": 110,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0890": {
+      "source": "Panoras dataset V8",
+      "instructions": 92,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0891": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0892": {
+      "source": "Panoras dataset V8",
+      "instructions": 16,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0893": {
+      "source": "Panoras dataset V8",
+      "instructions": 130,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0894": {
+      "source": "Panoras dataset V8",
+      "instructions": 115,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0895": {
+      "source": "beam_pair",
+      "instructions": 124,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0896": {
+      "source": "A004",
+      "instructions": 150,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0897": {
+      "source": "Panoras dataset V8",
+      "instructions": 35,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0898": {
+      "source": "Panoras dataset V8",
+      "instructions": 80,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0899": {
+      "source": "beam_single",
+      "instructions": 226,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0900": {
+      "source": "shared_anchor",
+      "instructions": 167,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0901": {
+      "source": "Panoras dataset V8",
+      "instructions": 17,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0902": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0903": {
+      "source": "Panoras dataset V8",
+      "instructions": 151,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0904": {
+      "source": "Panoras dataset V8",
+      "instructions": 118,
+      "seed_credit": "Roman Rozen, IceFire Strong Start"
+    },
+    "scored_0905": {
+      "source": "Panoras dataset V8",
+      "instructions": 233,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0906": {
+      "source": "Panoras dataset V8",
+      "instructions": 201,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0907": {
+      "source": "A004",
+      "instructions": 117,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0908": {
+      "source": "Panoras dataset V8",
+      "instructions": 31,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0909": {
+      "source": "Panoras dataset V8",
+      "instructions": 149,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0910": {
+      "source": "Panoras dataset V8",
+      "instructions": 34,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0911": {
+      "source": "Panoras dataset V8",
+      "instructions": 84,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0912": {
+      "source": "Panoras dataset V8",
+      "instructions": 211,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0913": {
+      "source": "Panoras dataset V8",
+      "instructions": 26,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0914": {
+      "source": "Panoras dataset V8",
+      "instructions": 39,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0915": {
+      "source": "Panoras dataset V8",
+      "instructions": 191,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0916": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0917": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0918": {
+      "source": "Panoras dataset V8",
+      "instructions": 212,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0919": {
+      "source": "Panoras dataset V8",
+      "instructions": 131,
+      "seed_credit": "Pratham Jain, Exact Portfolio Frontier"
+    },
+    "scored_0920": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0921": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0922": {
+      "source": "Panoras dataset V8",
+      "instructions": 22,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0923": {
+      "source": "recombine_rank",
+      "instructions": 145,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0924": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Tamerlan Omralinov, merged best 138870"
+    },
+    "scored_0925": {
+      "source": "Panoras dataset V8",
+      "instructions": 145,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0926": {
+      "source": "Panoras dataset V8",
+      "instructions": 20,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0927": {
+      "source": "Panoras dataset V8",
+      "instructions": 138,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0928": {
+      "source": "Panoras dataset V8",
+      "instructions": 33,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0929": {
+      "source": "Panoras dataset V8",
+      "instructions": 116,
+      "seed_credit": "Ángel Jacinto Sánchez Ruiz, Public Merge"
+    },
+    "scored_0930": {
+      "source": "Panoras dataset V8",
+      "instructions": 85,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0931": {
+      "source": "Panoras dataset V8",
+      "instructions": 2,
+      "seed_credit": "konbu17 dataset (exact meet-in-the-middle)"
+    },
+    "scored_0932": {
+      "source": "Panoras dataset V8",
+      "instructions": 226,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0933": {
+      "source": "Panoras dataset V8",
+      "instructions": 122,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0934": {
+      "source": "Panoras dataset V8",
+      "instructions": 143,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0935": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0936": {
+      "source": "Panoras dataset V8",
+      "instructions": 156,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0937": {
+      "source": "Panoras dataset V8",
+      "instructions": 25,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0938": {
+      "source": "Panoras dataset V8",
+      "instructions": 104,
+      "seed_credit": "Hanif Noer Rofiq, Elf Calculator Verified Portfolio"
+    },
+    "scored_0939": {
+      "source": "Panoras dataset V8",
+      "instructions": 233,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0940": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0941": {
+      "source": "Panoras dataset V8",
+      "instructions": 234,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0942": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0943": {
+      "source": "Panoras dataset V8",
+      "instructions": 90,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0944": {
+      "source": "Panoras dataset V8",
+      "instructions": 217,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0945": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0946": {
+      "source": "shared_anchor",
+      "instructions": 211,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0947": {
+      "source": "Panoras dataset V8",
+      "instructions": 93,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0948": {
+      "source": "Panoras dataset V8",
+      "instructions": 132,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0949": {
+      "source": "Panoras dataset V8",
+      "instructions": 90,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0950": {
+      "source": "Panoras dataset V8",
+      "instructions": 123,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0951": {
+      "source": "Panoras dataset V8",
+      "instructions": 92,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0952": {
+      "source": "Panoras dataset V8",
+      "instructions": 210,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0953": {
+      "source": "Panoras dataset V8",
+      "instructions": 179,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0954": {
+      "source": "Panoras dataset V8",
+      "instructions": 78,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0955": {
+      "source": "Panoras dataset V8",
+      "instructions": 83,
+      "seed_credit": "alex chilton, Rudolph the Red-Nosed Register Allocator"
+    },
+    "scored_0956": {
+      "source": "Panoras dataset V8",
+      "instructions": 226,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0957": {
+      "source": "Panoras dataset V8",
+      "instructions": 29,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0958": {
+      "source": "Panoras dataset V8",
+      "instructions": 27,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0959": {
+      "source": "Panoras dataset V8",
+      "instructions": 227,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0960": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0961": {
+      "source": "Panoras dataset V8",
+      "instructions": 121,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0962": {
+      "source": "Panoras dataset V8",
+      "instructions": 31,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0963": {
+      "source": "Panoras dataset V8",
+      "instructions": 126,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (scaffold exchange)"
+    },
+    "scored_0964": {
+      "source": "shared_anchor",
+      "instructions": 204,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0965": {
+      "source": "Panoras dataset V8",
+      "instructions": 200,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0966": {
+      "source": "Panoras dataset V8",
+      "instructions": 86,
+      "seed_credit": "Ertugrul Ozer, Starter Notebook"
+    },
+    "scored_0967": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0968": {
+      "source": "Panoras dataset V8",
+      "instructions": 160,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0969": {
+      "source": "Panoras dataset V8",
+      "instructions": 147,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0970": {
+      "source": "Panoras dataset V8",
+      "instructions": 233,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0971": {
+      "source": "Panoras dataset V8",
+      "instructions": 18,
+      "seed_credit": "Elias T.-H. Shieh dataset (our search and Mizero's peephole pass)"
+    },
+    "scored_0972": {
+      "source": "Panoras dataset V8",
+      "instructions": 124,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0973": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0974": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0975": {
+      "source": "Panoras dataset V8",
+      "instructions": 109,
+      "seed_credit": "Roman Rozen, IceFire Strong Start"
+    },
+    "scored_0976": {
+      "source": "Panoras dataset V8",
+      "instructions": 117,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0977": {
+      "source": "Panoras dataset V8",
+      "instructions": 166,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0978": {
+      "source": "Panoras dataset V8",
+      "instructions": 108,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0979": {
+      "source": "Panoras dataset V8",
+      "instructions": 175,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0980": {
+      "source": "Panoras dataset V8",
+      "instructions": 133,
+      "seed_credit": "Sargis Khachatryan, Shared Helpers + Chain Resynthesis"
+    },
+    "scored_0981": {
+      "source": "Panoras dataset V8",
+      "instructions": 28,
+      "seed_credit": "konbu17 dataset (exact program rewrites)"
+    },
+    "scored_0982": {
+      "source": "Panoras dataset V8",
+      "instructions": 272,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0983": {
+      "source": "shared_anchor",
+      "instructions": 138,
+      "seed_credit": "Atakan Aldemir, Joint Recipes for Large Puzzles (multiplier frontier)"
+    },
+    "scored_0984": {
+      "source": "Panoras dataset V8",
+      "instructions": 138,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0985": {
+      "source": "Panoras dataset V8",
+      "instructions": 135,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0986": {
+      "source": "Panoras dataset V8",
+      "instructions": 171,
+      "seed_credit": "konbu17 dataset (suffix re-solve)"
+    },
+    "scored_0987": {
+      "source": "Panoras dataset V8",
+      "instructions": 111,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0988": {
+      "source": "Panoras dataset V8",
+      "instructions": 146,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_0989": {
+      "source": "Panoras dataset V8",
+      "instructions": 82,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0990": {
+      "source": "Panoras dataset V8",
+      "instructions": 180,
+      "seed_credit": "konbu17 dataset (wide planning + re-allocation)"
+    },
+    "scored_0991": {
+      "source": "Panoras dataset V8",
+      "instructions": 174,
+      "seed_credit": "konbu17 dataset (graph recombination)"
+    },
+    "scored_0992": {
+      "source": "Panoras dataset V8",
+      "instructions": 260,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0993": {
+      "source": "Panoras dataset V8",
+      "instructions": 217,
+      "seed_credit": "Rishabh Bafna, Optimal Verified Programs dataset"
+    },
+    "scored_0994": {
+      "source": "A004",
+      "instructions": 151,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0995": {
+      "source": "Panoras dataset V8",
+      "instructions": 151,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0996": {
+      "source": "Panoras dataset V8",
+      "instructions": 127,
+      "seed_credit": "suka, Verified Portfolio Programs dataset"
+    },
+    "scored_0997": {
+      "source": "Panoras dataset V8",
+      "instructions": 125,
+      "seed_credit": "Bikram Basnet, Arithmetic Graph Rewrites"
+    },
+    "scored_0998": {
+      "source": "Panoras dataset V8",
+      "instructions": 204,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    },
+    "scored_0999": {
+      "source": "Panoras dataset V8",
+      "instructions": 107,
+      "seed_credit": "Mudit Chaturvedi, Verified Portfolio 138875"
+    },
+    "scored_1000": {
+      "source": "Panoras dataset V8",
+      "instructions": 230,
+      "seed_credit": "Nilanjan_Saha123, Best-of-Public Elf Optimizer (graph/MILP/window/suffix passes)"
+    }
+  }
+}

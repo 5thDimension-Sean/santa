@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":9.238303998,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.238415214,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.238432288,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.238437774,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.064769126,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.064852318,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.064861315,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.064867081,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.455474171,"data":"ozertuu/santa-2026-verified-programs SHA-256: abcfb12243421884f3eace05364e4ef5723a551ab3de228985a6d8b8db84cd6f Normalized SHA-256: d25b641e4babb44029a1b775ae65d6057c5494c045113d8382cf8b6a4f558696 Instructions: 130971\n"}
+,{"stream_name":"stdout","time":13.708701021,"data":"asteriospanoras/santa-2026-elf-programs-and-experiments SHA-256: 54a2a426b8ab70f8c65207defa6bb014129a2fdefabca9b184b6acd477d91ac7 Normalized SHA-256: 05c6027c38a264ddc8adb654266d018feab18a589a9b4e424f1d6462b595c3db Instructions: 130978\n"}
+,{"stream_name":"stdout","time":14.027320294,"data":"goodpjw2008/santa-2026-dag-lns-programs SHA-256: 23da4454cd5cb8f2281669f1bf57904eae084352c9ae6a5cf5f423820583a09d Normalized SHA-256: 5c6c08737477ee1b4297c2a218b1e1a6569e7ae0ef0cf0fffb296014c3d8d41c Instructions: 130981\n"}
+,{"stream_name":"stdout","time":14.283226583,"data":"pardheev/santa-2026-elf-calculator-132997 SHA-256: 8e1fa37cd768d7f6625912e4f9734017128fcba1009006dcc67d0a9069a239c9 Normalized SHA-256: f7bd9e05b21d0b4fdba3be8f59447194407363ed2533ed3a95633bf9b3832d55 Instructions: 130982\n"}
+,{"stream_name":"stdout","time":15.23358143,"data":"/kaggle/input/notebooks/goodpjw2008/santa-2026-fresh-program-re-search-lb-130-119/submission.csv Instructions: 128504 SHA-256: b3364f22152afa75279e9b85e6c71ecb9fd5c581e9afe1c4e2d146b9e57c949f\n"}
+,{"stream_name":"stdout","time":15.737366005,"data":"/kaggle/input/notebooks/goodpjw2008/santa-2026-source-aware-frontier-lb-130-974/submission.csv Instructions: 130841 SHA-256: 6bcf2d8aff48721ae1648513259c1312d9cb90869d7543cd823d7e2df177e998\n"}
+,{"stream_name":"stdout","time":16.121474257,"data":"/kaggle/input/notebooks/itbert/santa-2k26/submission.csv Instructions: 130975 SHA-256: d8f0f879653bc4eaae10718c3de900e3bcc30310e06ae0450fe836e58ae23831\n"}
+,{"stream_name":"stdout","time":16.22045278,"data":"/kaggle/input/notebooks/ozertuu/santa-2026-starter-notebook/submission.csv Instructions: 128508 SHA-256: d096addc9c3fd764a83dedad2aad0e8c7c1395efa80a2ff9dad8e983bc1a943c\n"}
+,{"stream_name":"stdout","time":16.220507478,"data":"Starting sources: ['ozertuu/santa-2026-verified-programs', 'notebooks/goodpjw2008/santa-2026-fresh-program-re-search-lb-130-119/submission.csv']\n"}
+,{"stream_name":"stdout","time":16.220515187,"data":"Shortest whole programs: 128504\n"}
+,{"stream_name":"stdout","time":16.297885395,"data":"Shorter archived rows: [] Starting instructions: 128504\n"}
+,{"stream_name":"stdout","time":100.940486311,"data":"Different programs from ozertuu/santa-2026-verified-programs 986\n"}
+,{"stream_name":"stdout","time":100.940567473,"data":"Different programs from asteriospanoras/santa-2026-elf-programs-and-experiments 987\n"}
+,{"stream_name":"stdout","time":100.940577622,"data":"Different programs from goodpjw2008/santa-2026-dag-lns-programs 986\n"}
+,{"stream_name":"stdout","time":100.940596369,"data":"Different programs from pardheev/santa-2026-elf-calculator-132997 987\n"}
+,{"stream_name":"stdout","time":100.940600963,"data":"Different programs from notebooks/goodpjw2008/santa-2026-fresh-program-re-search-lb-130-119/submission.csv 987\n"}
+,{"stream_name":"stdout","time":100.940625761,"data":"Different programs from notebooks/goodpjw2008/santa-2026-source-aware-frontier-lb-130-974/submission.csv 997\n"}
+,{"stream_name":"stdout","time":100.940629282,"data":"Different programs from notebooks/itbert/santa-2k26/submission.csv 986\n"}
+,{"stream_name":"stdout","time":100.940652109,"data":"Different programs from notebooks/ozertuu/santa-2026-starter-notebook/submission.csv 986\n"}
+,{"stream_name":"stdout","time":100.940656855,"data":"Verified programs: 1000 Total instructions: 128504\n"}
+,{"stream_name":"stdout","time":100.940661648,"data":"Shorter than V21: 691\n"}
+,{"stream_name":"stdout","time":100.940666428,"data":"Instructions saved after whole-program selection: 0\n"}
+,{"stream_name":"stdout","time":100.94067114,"data":"Two-target search: {'graft_savings': 0, 'lower_register_area_at_equal_peak': 232, 'operand_rewrite_improvements': 418, 'operand_rewrite_steps_saved': 0, 'window_improvements': 953, 'window_lower_peak': 130, 'pairs': 302, 'centers': 211, 'tested_puzzles': 113, 'saved_instructions': 0}\n"}
+,{"stream_name":"stdout","time":100.940676275,"data":"Programs with lower peak register usage: 781\n"}
+,{"stream_name":"stdout","time":100.940680745,"data":"Output SHA-256: 5a5d9aeb2c89ce6fa5c5ffa5ebac8d1f891135129be381b5fcb7208919ed3f11\n"}
+,{"stream_name":"stderr","time":104.943361949,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":104.943423711,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":105.199989965,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":105.200039914,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":106.37978831,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":106.490843402,"data":"[NbConvertApp] Writing 127725 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":110.212292332,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":112.415028765,"data":"[NbConvertApp] Writing 1261260 bytes to __results__.html\n"}
+]

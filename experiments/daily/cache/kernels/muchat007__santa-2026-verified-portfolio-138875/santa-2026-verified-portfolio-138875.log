@@ -1,0 +1,26 @@
+[{"stream_name":"stderr","time":8.595763654,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.595821794999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.595827704,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.595831815,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.233937233,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.233969563,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.233974223,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.233977963,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.809265047,"data":"Replayed all three pinned sources and reconstructed the public merge.\n"}
+,{"stream_name":"stdout","time":12.809303927,"data":"Programs selected by source: {'Our 138914 release': 976, 'Mizero Lucky Gall': 24}\n"}
+,{"stream_name":"stdout","time":12.814393539,"data":"{\n"}
+,{"stream_name":"stdout","time":12.814415279,"data":"  \"puzzles\": 1000,\n"}
+,{"stream_name":"stdout","time":12.814420709,"data":"  \"score\": 138875,\n"}
+,{"stream_name":"stdout","time":12.814424299,"data":"  \"max_program\": 279,\n"}
+,{"stream_name":"stdout","time":12.814427829,"data":"  \"submission_sha256\": \"3bebd1402bf299decfaa37012f7786adf770be1e6d55ba38b74043726b7af946\",\n"}
+,{"stream_name":"stdout","time":12.814431219,"data":"  \"puzzles_sha256\": \"b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428\"\n"}
+,{"stream_name":"stdout","time":12.814434899,"data":"}\n"}
+,{"stream_name":"stderr","time":15.684012322,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15.684047452,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.848932649,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.848969449,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.64155469,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16.716329496,"data":"[NbConvertApp] Writing 753072 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19.230038137,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20.003427512,"data":"[NbConvertApp] Writing 1319107 bytes to __results__.html\n"}
+]

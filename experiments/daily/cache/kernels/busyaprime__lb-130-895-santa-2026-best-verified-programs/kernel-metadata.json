@@ -1,0 +1,21 @@
+{
+  "id": "busyaprime/lb-130-895-santa-2026-best-verified-programs",
+  "id_no": 146750239,
+  "title": "LB 130,895 | Santa 2026 Best Verified Programs",
+  "code_file": "lb-130-895-santa-2026-best-verified-programs.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": true,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python-tpuvm@sha256:271436187e16d0c8fa051669469fdb1bd3aac010303dc452a605d73eba27b42f",
+  "machine_shape": "TpuV5E8"
+}

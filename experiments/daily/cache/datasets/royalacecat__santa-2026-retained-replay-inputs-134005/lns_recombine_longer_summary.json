@@ -1,0 +1,49 @@
+{
+  "baseline": 134310,
+  "cases": 16,
+  "failures": [],
+  "wall_seconds": 88.05213129997719,
+  "harvested_recipes": {
+    "scored_0089": 176,
+    "scored_0574": 256,
+    "scored_0099": 218,
+    "scored_0814": 265,
+    "scored_0569": 199,
+    "scored_0498": 200,
+    "scored_0603": 223,
+    "scored_0330": 196,
+    "scored_0372": 181,
+    "scored_0131": 182,
+    "scored_0617": 135,
+    "scored_0575": 183,
+    "scored_0270": 170,
+    "scored_0715": 210,
+    "scored_0947": 196,
+    "scored_0750": 265
+  },
+  "arms": {
+    "lns": {
+      "score": 134310,
+      "gain": 0,
+      "sha256": "468c551bb795b3e998153d16f4086cbd5de91042db12ee710ed1b35f01fde5b3",
+      "gains": []
+    },
+    "control": {
+      "score": 134310,
+      "gain": 0,
+      "sha256": "468c551bb795b3e998153d16f4086cbd5de91042db12ee710ed1b35f01fde5b3",
+      "gains": []
+    },
+    "harvested": {
+      "score": 134310,
+      "gain": 0,
+      "sha256": "468c551bb795b3e998153d16f4086cbd5de91042db12ee710ed1b35f01fde5b3",
+      "gains": []
+    }
+  },
+  "combined": {
+    "score": 134310,
+    "gain": 0,
+    "sha256": "468c551bb795b3e998153d16f4086cbd5de91042db12ee710ed1b35f01fde5b3"
+  }
+}

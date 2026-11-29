@@ -1,0 +1,26 @@
+{
+  "id": "itbert/santa-2k26",
+  "id_no": 146700832,
+  "title": "Santa-2k26",
+  "code_file": "santa-2k26.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "ozertuu/santa-2026-verified-programs",
+    "sadamtorres/santa-2026-elf-calc"
+  ],
+  "kernel_sources": [
+    "asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

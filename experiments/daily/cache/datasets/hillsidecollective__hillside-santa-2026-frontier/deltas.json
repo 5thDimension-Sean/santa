@@ -1,0 +1,394 @@
+{
+  "updated_utc": "2026-11-29T00:23:06Z",
+  "total_steps": 126725,
+  "prior_total_steps": 126802,
+  "net_steps_saved": 77,
+  "improved_count": 55,
+  "improved_puzzles": [
+    {
+      "id": "scored_0939",
+      "family": "mixed",
+      "old_steps": 215,
+      "new_steps": 208,
+      "delta": -7
+    },
+    {
+      "id": "scored_0373",
+      "family": "mixed",
+      "old_steps": 211,
+      "new_steps": 205,
+      "delta": -6
+    },
+    {
+      "id": "scored_0728",
+      "family": "independent",
+      "old_steps": 249,
+      "new_steps": 245,
+      "delta": -4
+    },
+    {
+      "id": "scored_0054",
+      "family": "mixed",
+      "old_steps": 181,
+      "new_steps": 179,
+      "delta": -2
+    },
+    {
+      "id": "scored_0205",
+      "family": "multiplicative",
+      "old_steps": 122,
+      "new_steps": 120,
+      "delta": -2
+    },
+    {
+      "id": "scored_0334",
+      "family": "mixed",
+      "old_steps": 208,
+      "new_steps": 206,
+      "delta": -2
+    },
+    {
+      "id": "scored_0479",
+      "family": "multiplicative",
+      "old_steps": 109,
+      "new_steps": 107,
+      "delta": -2
+    },
+    {
+      "id": "scored_0640",
+      "family": "mixed",
+      "old_steps": 191,
+      "new_steps": 189,
+      "delta": -2
+    },
+    {
+      "id": "scored_0645",
+      "family": "mixed",
+      "old_steps": 177,
+      "new_steps": 175,
+      "delta": -2
+    },
+    {
+      "id": "scored_0740",
+      "family": "shared",
+      "old_steps": 125,
+      "new_steps": 123,
+      "delta": -2
+    },
+    {
+      "id": "scored_0759",
+      "family": "mixed",
+      "old_steps": 169,
+      "new_steps": 167,
+      "delta": -2
+    },
+    {
+      "id": "scored_0793",
+      "family": "mixed",
+      "old_steps": 191,
+      "new_steps": 189,
+      "delta": -2
+    },
+    {
+      "id": "scored_0023",
+      "family": "independent",
+      "old_steps": 153,
+      "new_steps": 152,
+      "delta": -1
+    },
+    {
+      "id": "scored_0030",
+      "family": "mixed",
+      "old_steps": 180,
+      "new_steps": 179,
+      "delta": -1
+    },
+    {
+      "id": "scored_0040",
+      "family": "independent",
+      "old_steps": 166,
+      "new_steps": 165,
+      "delta": -1
+    },
+    {
+      "id": "scored_0062",
+      "family": "mixed",
+      "old_steps": 140,
+      "new_steps": 139,
+      "delta": -1
+    },
+    {
+      "id": "scored_0107",
+      "family": "independent",
+      "old_steps": 236,
+      "new_steps": 235,
+      "delta": -1
+    },
+    {
+      "id": "scored_0115",
+      "family": "independent",
+      "old_steps": 198,
+      "new_steps": 197,
+      "delta": -1
+    },
+    {
+      "id": "scored_0119",
+      "family": "mixed",
+      "old_steps": 201,
+      "new_steps": 200,
+      "delta": -1
+    },
+    {
+      "id": "scored_0146",
+      "family": "independent",
+      "old_steps": 252,
+      "new_steps": 251,
+      "delta": -1
+    },
+    {
+      "id": "scored_0148",
+      "family": "mixed",
+      "old_steps": 159,
+      "new_steps": 158,
+      "delta": -1
+    },
+    {
+      "id": "scored_0197",
+      "family": "multiplicative",
+      "old_steps": 107,
+      "new_steps": 106,
+      "delta": -1
+    },
+    {
+      "id": "scored_0198",
+      "family": "mixed",
+      "old_steps": 199,
+      "new_steps": 198,
+      "delta": -1
+    },
+    {
+      "id": "scored_0208",
+      "family": "mixed",
+      "old_steps": 202,
+      "new_steps": 201,
+      "delta": -1
+    },
+    {
+      "id": "scored_0223",
+      "family": "mixed",
+      "old_steps": 190,
+      "new_steps": 189,
+      "delta": -1
+    },
+    {
+      "id": "scored_0230",
+      "family": "independent",
+      "old_steps": 199,
+      "new_steps": 198,
+      "delta": -1
+    },
+    {
+      "id": "scored_0324",
+      "family": "mixed",
+      "old_steps": 158,
+      "new_steps": 157,
+      "delta": -1
+    },
+    {
+      "id": "scored_0342",
+      "family": "mixed",
+      "old_steps": 196,
+      "new_steps": 195,
+      "delta": -1
+    },
+    {
+      "id": "scored_0440",
+      "family": "mixed",
+      "old_steps": 173,
+      "new_steps": 172,
+      "delta": -1
+    },
+    {
+      "id": "scored_0444",
+      "family": "independent",
+      "old_steps": 233,
+      "new_steps": 232,
+      "delta": -1
+    },
+    {
+      "id": "scored_0454",
+      "family": "independent",
+      "old_steps": 203,
+      "new_steps": 202,
+      "delta": -1
+    },
+    {
+      "id": "scored_0468",
+      "family": "mixed",
+      "old_steps": 145,
+      "new_steps": 144,
+      "delta": -1
+    },
+    {
+      "id": "scored_0488",
+      "family": "multiplicative",
+      "old_steps": 125,
+      "new_steps": 124,
+      "delta": -1
+    },
+    {
+      "id": "scored_0508",
+      "family": "mixed",
+      "old_steps": 183,
+      "new_steps": 182,
+      "delta": -1
+    },
+    {
+      "id": "scored_0565",
+      "family": "independent",
+      "old_steps": 206,
+      "new_steps": 205,
+      "delta": -1
+    },
+    {
+      "id": "scored_0680",
+      "family": "mixed",
+      "old_steps": 179,
+      "new_steps": 178,
+      "delta": -1
+    },
+    {
+      "id": "scored_0692",
+      "family": "mixed",
+      "old_steps": 186,
+      "new_steps": 185,
+      "delta": -1
+    },
+    {
+      "id": "scored_0706",
+      "family": "mixed",
+      "old_steps": 178,
+      "new_steps": 177,
+      "delta": -1
+    },
+    {
+      "id": "scored_0712",
+      "family": "mixed",
+      "old_steps": 176,
+      "new_steps": 175,
+      "delta": -1
+    },
+    {
+      "id": "scored_0719",
+      "family": "independent",
+      "old_steps": 240,
+      "new_steps": 239,
+      "delta": -1
+    },
+    {
+      "id": "scored_0742",
+      "family": "independent",
+      "old_steps": 174,
+      "new_steps": 173,
+      "delta": -1
+    },
+    {
+      "id": "scored_0754",
+      "family": "independent",
+      "old_steps": 167,
+      "new_steps": 166,
+      "delta": -1
+    },
+    {
+      "id": "scored_0764",
+      "family": "mixed",
+      "old_steps": 185,
+      "new_steps": 184,
+      "delta": -1
+    },
+    {
+      "id": "scored_0771",
+      "family": "independent",
+      "old_steps": 248,
+      "new_steps": 247,
+      "delta": -1
+    },
+    {
+      "id": "scored_0797",
+      "family": "independent",
+      "old_steps": 72,
+      "new_steps": 71,
+      "delta": -1
+    },
+    {
+      "id": "scored_0829",
+      "family": "independent",
+      "old_steps": 163,
+      "new_steps": 162,
+      "delta": -1
+    },
+    {
+      "id": "scored_0831",
+      "family": "multiplicative",
+      "old_steps": 84,
+      "new_steps": 83,
+      "delta": -1
+    },
+    {
+      "id": "scored_0871",
+      "family": "multiplicative",
+      "old_steps": 103,
+      "new_steps": 102,
+      "delta": -1
+    },
+    {
+      "id": "scored_0879",
+      "family": "multiplicative",
+      "old_steps": 98,
+      "new_steps": 97,
+      "delta": -1
+    },
+    {
+      "id": "scored_0900",
+      "family": "mixed",
+      "old_steps": 153,
+      "new_steps": 152,
+      "delta": -1
+    },
+    {
+      "id": "scored_0903",
+      "family": "mixed",
+      "old_steps": 148,
+      "new_steps": 147,
+      "delta": -1
+    },
+    {
+      "id": "scored_0941",
+      "family": "independent",
+      "old_steps": 227,
+      "new_steps": 226,
+      "delta": -1
+    },
+    {
+      "id": "scored_0946",
+      "family": "independent",
+      "old_steps": 202,
+      "new_steps": 201,
+      "delta": -1
+    },
+    {
+      "id": "scored_0964",
+      "family": "mixed",
+      "old_steps": 189,
+      "new_steps": 188,
+      "delta": -1
+    },
+    {
+      "id": "scored_0998",
+      "family": "mixed",
+      "old_steps": 180,
+      "new_steps": 179,
+      "delta": -1
+    }
+  ]
+}

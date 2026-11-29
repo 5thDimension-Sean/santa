@@ -1,0 +1,82 @@
+[
+  {
+    "id": "scored_0061",
+    "optimum": 4,
+    "states": 77
+  },
+  {
+    "id": "scored_0126",
+    "optimum": 4,
+    "states": 65
+  },
+  {
+    "id": "scored_0301",
+    "optimum": 4,
+    "states": 94
+  },
+  {
+    "id": "scored_0348",
+    "optimum": 3,
+    "states": 6
+  },
+  {
+    "id": "scored_0365",
+    "optimum": 4,
+    "states": 26
+  },
+  {
+    "id": "scored_0485",
+    "optimum": 2,
+    "states": 3
+  },
+  {
+    "id": "scored_0490",
+    "optimum": 4,
+    "states": 115
+  },
+  {
+    "id": "scored_0537",
+    "optimum": 2,
+    "states": 4
+  },
+  {
+    "id": "scored_0597",
+    "optimum": 3,
+    "states": 75
+  },
+  {
+    "id": "scored_0600",
+    "optimum": 3,
+    "states": 14
+  },
+  {
+    "id": "scored_0676",
+    "optimum": 6,
+    "states": 181
+  },
+  {
+    "id": "scored_0721",
+    "optimum": 4,
+    "states": 163
+  },
+  {
+    "id": "scored_0798",
+    "optimum": 2,
+    "states": 10
+  },
+  {
+    "id": "scored_0883",
+    "optimum": 7,
+    "states": 488
+  },
+  {
+    "id": "scored_0887",
+    "optimum": 3,
+    "states": 16
+  },
+  {
+    "id": "scored_0931",
+    "optimum": 2,
+    "states": 6
+  }
+]

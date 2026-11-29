@@ -1,0 +1,37 @@
+[{"stream_name":"stderr","time":8.833187055,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.833249197,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.833256665,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.833261015,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.611437471,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.611490511,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.611496678,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.611500506,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.245865656,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":12.245900023,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":12.245905352,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":13.28873496,"data":"Loaded 1000 puzzles\n"}
+,{"stream_name":"stdout","time":13.288834789,"data":"            id          starting_values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           targets         value_limit  registers\n"}
+,{"stream_name":"stdout","time":13.288850133,"data":"0  scored_0001   [631, 889, 1205, 1563]                  [100855253734114, 125045864139519, 182343787866257, 203095089825738, 234112162897168, 302156719549531, 323951912986646, 350759351645521, 383130324820249, 393224610286926, 400657453458811, 410239705739238, 412640695250585, 477728176081446, 502567038199498, 520198447775528, 535614856379827, 549417273933932, 560601699538019, 580914898850420, 600109953165706, 633391064963882, 669885193564743, 676724315385575, 704871985085342, 715841163805250, 748280625743698, 772559262586038, 778807483726460, 782289256109398, 886188217644447, 956254897051440]    1445817928925762         48\n"}
+,{"stream_name":"stdout","time":13.288856926,"data":"1  scored_0002  [476, 1119, 1177, 1509]  [129405390434918094, 199276144706301985, 207862237497808238, 266127495217584534, 285918300660541259, 292959014594824889, 349424292252412111, 370887422691564854, 371775020410680042, 440953794697414676, 480671124407412179, 491219139151940932, 507112913215204027, 513674994293286640, 552767254396711831, 556597410484135987, 565326268565019440, 636930783661174866, 657730865966744773, 700806862098402930, 756391467057041862, 852953332537454998, 874964301276132640, 943722301847967826, 957247892905994385, 962814248150134315, 964120144251935889, 988266650766846930]  998363437601952921         48\n"}
+,{"stream_name":"stdout","time":277.481444997,"data":" 100/1000  beat_sample=   1  ours=150620  sample=150628  elapsed=264s\n"}
+,{"stream_name":"stdout","time":513.77629438,"data":" 200/1000  beat_sample=   2  ours=304530  sample=304544  elapsed=500s\n"}
+,{"stream_name":"stdout","time":755.884629315,"data":" 300/1000  beat_sample=   2  ours=456326  sample=456340  elapsed=742s\n"}
+,{"stream_name":"stdout","time":996.108953303,"data":" 400/1000  beat_sample=   3  ours=610408  sample=610427  elapsed=982s\n"}
+,{"stream_name":"stdout","time":1242.124920384,"data":" 500/1000  beat_sample=   4  ours=757313  sample=757333  elapsed=1228s\n"}
+,{"stream_name":"stdout","time":1488.635301691,"data":" 600/1000  beat_sample=   6  ours=898494  sample=898524  elapsed=1475s\n"}
+,{"stream_name":"stdout","time":1731.905184376,"data":" 700/1000  beat_sample=   6  ours=1051079  sample=1051109  elapsed=1718s\n"}
+,{"stream_name":"stdout","time":2013.922728596,"data":" 800/1000  beat_sample=   8  ours=1208964  sample=1209007  elapsed=2000s\n"}
+,{"stream_name":"stdout","time":2242.375677209,"data":" 900/1000  beat_sample=   9  ours=1345730  sample=1345774  elapsed=2228s\n"}
+,{"stream_name":"stdout","time":2483.465959601,"data":"1000/1000  beat_sample=  10  ours=1490333  sample=1490379  elapsed=2470s\n"}
+,{"stream_name":"stdout","time":2483.640129321,"data":"\n"}
+,{"stream_name":"stdout","time":2483.640181478,"data":"Beat sample on 10/1000 puzzles\n"}
+,{"stream_name":"stdout","time":2483.640189285,"data":"Total instructions: 1490333  (sample baseline: 1490379)\n"}
+,{"stream_name":"stderr","time":2487.742032776,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2487.742080529,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2487.968201198,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2487.968260295,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2488.959813388,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2489.054399053,"data":"[NbConvertApp] Writing 18258 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2492.377459491,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2493.096392468,"data":"[NbConvertApp] Writing 321975 bytes to __results__.html\n"}
+]

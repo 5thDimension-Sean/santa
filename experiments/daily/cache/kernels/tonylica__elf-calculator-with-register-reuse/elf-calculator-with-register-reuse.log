@@ -1,0 +1,23 @@
+[{"stream_name":"stderr","time":8.762216095,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.762260874999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.762265933,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.762270424,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.49747166,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.497515407,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.49752059,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.497524689,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.813512628,"data":"1,000 puzzles, 26,902 targets\n"}
+,{"stream_name":"stdout","time":10.83129435,"data":"Writing /tmp/tmp5vq2ra9x/solver.cpp\n"}
+,{"stream_name":"stdout","time":10.848209941,"data":"Appending to /tmp/tmp5vq2ra9x/solver.cpp\n"}
+,{"stream_name":"stdout","time":10.866611424,"data":"Appending to /tmp/tmp5vq2ra9x/solver.cpp\n"}
+,{"stream_name":"stdout","time":451.875400616,"data":"Verified 1,000 programs | 191,867 instructions | longest program: 393\n"}
+,{"stream_name":"stdout","time":451.875475724,"data":"Submission: /kaggle/working/submission.csv\n"}
+,{"stream_name":"stderr","time":455.284330249,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":455.284380316,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":455.519657233,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":455.519696588,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":456.52990176,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":456.617914188,"data":"[NbConvertApp] Writing 35803 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":459.665658733,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":460.38378767,"data":"[NbConvertApp] Writing 416503 bytes to __results__.html\n"}
+]

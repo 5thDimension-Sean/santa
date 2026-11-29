@@ -1,0 +1,831 @@
+{
+  "score": 126871,
+  "submission_ref": 59047607,
+  "submitted_utc": "2026-11-28 10:10:07.493",
+  "puzzles": 1000,
+  "max_instructions": 273,
+  "submission_sha256": "757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e",
+  "validation_sha256": "1752f5e2e54db53f1e7624f872a3daa6266199f6d7d8c5809ee26e38843d115e",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "previous_checkpoint": {
+    "score": 138441,
+    "submission_ref": 58554173,
+    "sha256": "3b154e88ef9d13d97c01076728edd6a42c179113bfe03a11537df26941477d3d"
+  },
+  "improvement": {
+    "instructions_saved_vs_138441": 11570,
+    "rows_improved_vs_138441": 969,
+    "instructions_saved_vs_previous_notebook_132018": 5147,
+    "rows_improved_vs_previous_notebook_132018": 784,
+    "instructions_saved_vs_128481": 1610,
+    "rows_improved_vs_128481": 563,
+    "instructions_saved_vs_previous_notebook_126880": 9,
+    "rows_improved_vs_previous_notebook_126880": 8
+  },
+  "monotone_stage_chain": [
+    {
+      "key": "checkpoint_138441",
+      "label": "official 138441 checkpoint",
+      "score": 138441,
+      "sha256": "3b154e88ef9d13d97c01076728edd6a42c179113bfe03a11537df26941477d3d",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints"
+      ]
+    },
+    {
+      "key": "public_hansen_138169",
+      "label": "fresh public-wave strict union + Hansen MeetSearch gate",
+      "score": 138169,
+      "sha256": "8336b82a71e26977eb00c390fa501e176c75a294527f67393f5d6645759b9749",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/nilanjanlahiri/santa-2026-the-elf-calculator",
+        "https://www.kaggle.com/code/sacuscreed/public-merge",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "hansen_regrow_g6_138144",
+      "label": "Hansen neighborhood/regrow, group size 6",
+      "score": 138144,
+      "sha256": "173c882ef7279b0a4259f371edce6f4f2df5d7739f43d9078d371f6c34cd7efb",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "strict_merge_138142",
+      "label": "strict public/local merge",
+      "score": 138142,
+      "sha256": "d4bec0cd8b7c45d39014cbb0fe68aacd4105cd9d86d1cf6e6d0a1b4f2a5b4b18",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "union_138093",
+      "label": "latest-public + Hansen regrow g4/g8 + Atlas/depth-5 exact union",
+      "score": 138093,
+      "sha256": "d801bedc8603a097c5443940a7c727bcb2037c41c66840794f244b3644b699ee",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/mizeroluckygall/elf-calculator-best-of-public-merge-polish",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver",
+        "https://github.com/Juan-Severiano/santa-2026"
+      ]
+    },
+    {
+      "key": "atakan_v24_138085",
+      "label": "Atakan V24 exact row gate",
+      "score": 138085,
+      "sha256": "25dd04a24da0196f552a51ab9c8d56ea3309ecd773841a0c121a3c533ed1c60d",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "ozertuu_v35_138084",
+      "label": "Ozertuu V35 exact row gate",
+      "score": 138084,
+      "sha256": "298fde92a0c585680d2a01585e0ef64b27ed08255d0c4e20db24a0e25c4aacfb",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs"
+      ]
+    },
+    {
+      "key": "atlas_cp_sat_138073",
+      "label": "fresh Atlas + cross-donor exact CP-SAT union",
+      "score": 138073,
+      "sha256": "7b3f81dc5a89a8c8f35ba34b7c697a90c5ce3cc9da0b28f81ef02b4b3b42e5a1",
+      "source_urls": [
+        "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver",
+        "https://github.com/Juan-Severiano/santa-2026"
+      ]
+    },
+    {
+      "key": "roman35_oz29_138068",
+      "label": "Roman V35 + Ozertuu V29 exact public guard",
+      "score": 138068,
+      "sha256": "6d7dbe35d4b477e727169f54e3e0a5c83a04a430ba477f1f34f6fd25fc8abf2b",
+      "source_urls": [
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs"
+      ]
+    },
+    {
+      "key": "atakan_v28_138056",
+      "label": "Atakan V28 frontier exact row gate",
+      "score": 138056,
+      "sha256": "52da648b0ddba0bd5e69a910f4fe8a3c2d8a68cdfb619376000b89c71c027486",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "ozertuu_v32_138033",
+      "label": "Ozertuu starter V32 complementary exact gate",
+      "score": 138033,
+      "sha256": "ca1002ccc091d1b2e13bdfaf6412f3ded65a13f68d65771721bc6b032b8cf001",
+      "source_urls": [
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook"
+      ]
+    },
+    {
+      "key": "hansen_g6_g8_138007",
+      "label": "Hansen neighborhood/regrow g6 + g8 exact union",
+      "score": 138007,
+      "sha256": "261ca193048b777bae90db5432c541a304969f149799117d9cd040043a914ce4",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "atakan_fast_137999",
+      "label": "Roman V36 + Atakan V29 direct/tight exact gates",
+      "score": 137999,
+      "sha256": "fc04f195bace6fb995d7ebc533758dad90ac9c6e1a21619d0535046fb7531178",
+      "source_urls": [
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "atakan_partial_137980",
+      "label": "Atakan V29 partial interface-closure exact gate",
+      "score": 137980,
+      "sha256": "16a407f3fcc2d2f6509c0612de5d8e5d2803133cd050c2e4a17439b0b8ca762f",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "public_wave_137978",
+      "label": "fresh Ozertuu/Roman public row gate",
+      "score": 137978,
+      "sha256": "b0ece636c398b05ea40524d1134f08e83577e1047883dd23475038e0b8b8e4ec",
+      "source_urls": [
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator"
+      ]
+    },
+    {
+      "key": "atakan_mixed_137976",
+      "label": "Atakan V29 mixed interface-closure exact gate",
+      "score": 137976,
+      "sha256": "d397e9a2cc41d634273d3a3c6f09cfb88b358258010df3cec9928e18b0ea6630",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "hansen_g3_g4_atlas_137946",
+      "label": "Hansen regrow g3/g4 + Atlas fixed-point exact union",
+      "score": 137946,
+      "sha256": "10470b977807b5a57b65556c63ded3b9aba7b8dc3fa8db0ad2509cf3cbf4cabc",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver"
+      ]
+    },
+    {
+      "key": "public_interface_137926",
+      "label": "Prvsiyan/Roman/Asterios + Atakan interface exact union",
+      "score": 137926,
+      "sha256": "b57699d1b5cf1beac4c6f910c98244a93294f2a085bbf5484275b35b47b4d87f",
+      "source_urls": [
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "hansen_partial_137923",
+      "label": "Hansen diversified-regrow checkpoint exact gate",
+      "score": 137923,
+      "sha256": "c75e92b4d1dcd35d401b5b0b823bae252dbecf4e208ae2df81306182e0c4c8a0",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "public_interface_regrow_137898",
+      "label": "fresh public gates + Atakan interface fixed point + Hansen diversified-regrow union",
+      "score": 137898,
+      "sha256": "e50e5fb7a61d1e685d9377fbde4286a7dcdcbc0a601364ac108b44fb2cdfe165",
+      "source_urls": [
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver"
+      ]
+    },
+    {
+      "key": "public_regrow_continuation_137887",
+      "label": "fresh Prvsiyan/Asterios gates + Hansen diversified-regrow continuation",
+      "score": 137887,
+      "sha256": "73c345909b50613b9b7818a9b7cbfd3dbfcd4e8a04daff60e38fd84f18152ed6",
+      "source_urls": [
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "asterios_regrow_wave2_137877",
+      "label": "Asterios refreshed public gate + Hansen diversified-regrow wave 2",
+      "score": 137877,
+      "sha256": "dcff60d759b7fcb2f89256ddce5913df17769063fe5492b8c55f35aef5961c7f",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "public_regrow_wave2_137870",
+      "label": "fresh Prvsiyan/Roman gates + Hansen diversified-regrow wave 2 continuation",
+      "score": 137870,
+      "sha256": "5e39673631b9753234a9b3f6935ffbba5c9d6f4bac50b25e4d7546359a018ae3",
+      "source_urls": [
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "public_regrow_wave2_137861",
+      "label": "fresh Asterios/Prvsiyan gates + Hansen diversified-regrow wave 2 continuation",
+      "score": 137861,
+      "sha256": "35c1c6e8339e1d13d0d3f0407f5ad122fe8d292cfefd619d642f5f1d08230cd7",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "regrow_v29_reopen_137844",
+      "label": "Hansen diversified regrow + reopened Atakan V29 interface closure",
+      "score": 137844,
+      "sha256": "95e4f5ff4dc99e452cd4a257f2f7ee411af99c7b1fc4c0160eef2fe7f508bb7d",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "public_regrow_crossdonor_137822",
+      "label": "fresh public gates + diversified/deep regrow + equal-donor V29 closure",
+      "score": 137822,
+      "sha256": "5e79564c20665d1265b69a079e210679efbe59c3fccc65bfc07c7732c69b4afb",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "royal_public_regrow_v29_137798",
+      "label": "RoyalAce graph/residual search + public gates + regrow + V29 fixed point",
+      "score": 137798,
+      "sha256": "80c062eb551485a39eb5a5d1695ed4bee9c20c02a66ecadc560ec5db1993cf8e",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/code/prvsiyan/santa-2026-elf-calculator",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "royal_deepregrow_public_137787",
+      "label": "broadened Royal graph search + deep regrow + fresh public gates",
+      "score": 137787,
+      "sha256": "b13885f68fbed5b7c1ba7b0100d26f89c53c675b1ade3e5520eb094f7a0d2847",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "deepregrow_public_guard_137782",
+      "label": "deep regrow + Ozertuu/Roman public-frontier guard",
+      "score": 137782,
+      "sha256": "c59d14f2f970fa6cbeee3896e6da71cfb3f610bfe3873b04ecffba145157cd1b",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator"
+      ]
+    },
+    {
+      "key": "deepregrow_royal_asterios_137770",
+      "label": "deep regrow + Royal donor rebase + Asterios public guard",
+      "score": 137770,
+      "sha256": "5a377a822a32e0c66157576c147bf4e08a67f221b46dda70dc16960280cf9e0b",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "deepregrow_v29_137759",
+      "label": "deep regrow follow-on + graph-dependent Atakan V29 closure",
+      "score": 137759,
+      "sha256": "a8f7669b08deb11ddf3541085b0d666aab97ce5993958877cca814144dc76357",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "regrow_v28_v29_137738",
+      "label": "resumed deep-regrow cache + Atakan V28/V29 fixed point",
+      "score": 137738,
+      "sha256": "8b3a892e2ee7a9024b0abd1e802b1d70349f99154b336b8b3eb0f71b90b6cd92",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "public_regrow_royal_137710",
+      "label": "fresh public union + diversified regrow + Royal/Atakan closure",
+      "score": 137710,
+      "sha256": "f10d60b076e7cbad9babb17657949693fd26a7bc967f0797a9f024a96787097c",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search"
+      ]
+    },
+    {
+      "key": "royal_frontier_union_135892",
+      "label": "RoyalAce 135895 public frontier + retained local exact rows",
+      "score": 135892,
+      "sha256": "9a2e23778f6fce65c4d0877a4a6ca8833983474ae8017034da434a804ad74e01",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-lb-135-895",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "atakan_v29_direct_135880",
+      "label": "Atakan V29 direct closure on Royal-changed dependency graphs",
+      "score": 135880,
+      "sha256": "612462f89cf5170abcf730c045b766b11dc81b3ed124f317d10a5a94413b9065",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "atakan_v29_tight_135879",
+      "label": "Atakan V29 tight fixed-point closure",
+      "score": 135879,
+      "sha256": "f7a2181cd070822e6ee7de541af6363f64bdabb771690c0dcd6d9fa1db33b865",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "atakan_v28_style13_135874",
+      "label": "Atakan V28 multiplier-frontier style-13 closure",
+      "score": 135874,
+      "sha256": "985419ecd185c451289fdd91121b3e7e8d0b08634113105c6d1ed982e962ce5f",
+      "source_urls": [
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "royal_atakan_regrow_135867",
+      "label": "RoyalAce public frontier + Atakan V28/V29 closure + fresh Hansen regrow union",
+      "score": 135867,
+      "sha256": "21baae530aa90b107151b149bc68c8dfc15235e461d5afefaeb52f113c4108ce",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-lb-135-895",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "whole_dag_bridge_135826",
+      "label": "fresh public complements + whole-DAG LNS + multi-bank helper-bridge CP-SAT",
+      "score": 135826,
+      "sha256": "c51ecda76d9597ddb73c93f2821e7997717c3931801c61044f47c6e949b8c9e8",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-elf-calculator",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "public_defense_paired_g8_135812",
+      "label": "fresh Roman/Ozertuu defense + paired group-8 joint-helper DAG rewrites",
+      "score": 135812,
+      "sha256": "a49f8942fe6762181dad20fa83b78dc2e7634ba129800512bccbcb69363ed148",
+      "source_urls": [
+        "https://www.kaggle.com/code/romanrozen/santa-2026-icefire-strong-start",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "paired_g10_12_public_defense_135806",
+      "label": "group-10/12 paired-network DAG rewrites + fresh Roman defense",
+      "score": 135806,
+      "sha256": "2b1fe83468d89dbe55907b9c84fed8b0b335c82fe67b5b40d7a5e67fc129b65e",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/romanrozen/santa-2026-icefire-strong-start",
+        "https://github.com/Hansen0223/Santa_2026"
+      ]
+    },
+    {
+      "key": "public_frontier_union_134091",
+      "label": "RoyalAce 134124 frontier + GoodPJW 134092 strict complementary union",
+      "score": 134091,
+      "sha256": "0972a8cc3097acca6259d032501d5e25200a6f487571630617233e583c08a77d",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-134-124",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-092"
+      ]
+    },
+    {
+      "key": "hansen_royal_union_134060",
+      "label": "Hansen public-assisted bank + RoyalAce 134074 exact union with diversity ties",
+      "score": 134060,
+      "sha256": "ded4a635264885be6b93b031e2220290e3836c2fb3843ba852e24cc10a1fe265",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/datasets/royalacecat/santa-2026-retained-replay-inputs-134074"
+      ]
+    },
+    {
+      "key": "diversified_graph_pool_134053",
+      "label": "diversified RoyalAce graph-pool replay + local exact GCC search",
+      "score": 134053,
+      "sha256": "e49177ee26a3317eee41ae1f64d013d66427bdfdc306795135ea40fc589fdc8e",
+      "source_urls": [
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/datasets/royalacecat/santa-2026-retained-replay-inputs-134074",
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search"
+      ]
+    },
+    {
+      "key": "royal_replay_complements_134051",
+      "label": "RoyalAce 134071 retained-replay complements",
+      "score": 134051,
+      "sha256": "0412d2fca5699287f5c0982554576b2a1b264b96a6ca3e5ebdb1ed2a5ea997f0",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/royalacecat/santa-2026-retained-replay-inputs-134071"
+      ]
+    },
+    {
+      "key": "expanded_graph_public_union_134037",
+      "label": "fresh Royal public complements + expanded exact graph-pool wins",
+      "score": 134037,
+      "sha256": "0bdf4335c4d55c25a45833c2c75153142bebc62a81700069d3b604ac15340b4c",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://github.com/Hansen0223/Santa_2026",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "alex_complement_134036",
+      "label": "fresh Alex Chilton exact complement",
+      "score": 134036,
+      "sha256": "8783bd350ed130d03948d643e7282729eb6a49f8baafc0dcf3b35f41add9a10a",
+      "source_urls": [
+        "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator"
+      ]
+    },
+    {
+      "key": "goodpjw_union_134019",
+      "label": "GoodPJW 134047 strict complementary union",
+      "score": 134019,
+      "sha256": "21f88610e7daa54204b12a37b323b9c88b5a638dde18dc78ff6b3433b9df3ae5",
+      "source_urls": [
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-134-047"
+      ]
+    },
+    {
+      "key": "royal_frontier_complement_134018",
+      "label": "RoyalAce 134023 frontier exact complement",
+      "score": 134018,
+      "sha256": "23ffb0e2ab68f4a5e6bd0fb0df5f76757f40554ba14b9a0badeb2e3c961ccd8e",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-134-023"
+      ]
+    },
+    {
+      "key": "royal_retained_complements_134014",
+      "label": "RoyalAce 134019 retained-replay exact complements",
+      "score": 134014,
+      "sha256": "44e31efa0843db4599ed566696e993e96119c43190625a4f7396355d7a906389",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/royalacecat/santa-2026-retained-replay-inputs-134019"
+      ]
+    },
+    {
+      "key": "cap16_graph_pool_134002",
+      "label": "432-job cap-16 diversified graph-pool exact batch",
+      "score": 134002,
+      "sha256": "f047726e0827dc2be4a08d8c1af1501e28b10f5ec90a000539bda4f4604d938a",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "royal_134016_complements_133999",
+      "label": "RoyalAce 134016 retained-replay exact complements",
+      "score": 133999,
+      "sha256": "1acfa545387284fcf975ce51edfbc3106bec33fff8ed0316b1fc436d9bcb3214",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/royalacecat/santa-2026-retained-replay-inputs-134016"
+      ]
+    },
+    {
+      "key": "royal_134005_complements_133990",
+      "label": "RoyalAce 134005 graph-search exact complements",
+      "score": 133990,
+      "sha256": "e3689781635919ce48f419c229d1bfe767203d156f46e88e8b6dfeb480095581",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-134-005"
+      ]
+    },
+    {
+      "key": "disjoint_cap16_133983",
+      "label": "192-job disjoint cap-16 graph-pool exact batch",
+      "score": 133983,
+      "sha256": "a574b465629f9543abb8977994fb2284cbe0307e064f688360f58a0272ac08e5",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "royal_133825_union_133814",
+      "label": "RoyalAce 133825 public frontier strict complementary union",
+      "score": 133814,
+      "sha256": "c71bdea6d176facbc10785de4fd772a87856a89c0bd0b8f589909c4b4fbdea60",
+      "source_urls": [
+        "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-133-825"
+      ]
+    },
+    {
+      "key": "asterios_133824_complement_133813",
+      "label": "Asterios 133824 disclosed exact local-search complement",
+      "score": 133813,
+      "sha256": "963471e8347e5827d62a8422315f900bf82effe432ec601e576cd38a0595868c",
+      "source_urls": [
+        "https://www.kaggle.com/code/asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
+      ]
+    },
+    {
+      "key": "live_exact_union_132018",
+      "label": "live public-notebook union plus two fresh private CPU graph rows",
+      "score": 132018,
+      "sha256": "b5f4b4b26878dae6ab8cdc8f59ab6252cf20f419661aa60410a846da9d7438d4",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/pardheev/132-020-best-public-score-santa-2026",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+        "https://www.kaggle.com/code/royalacecat/elf-calculator-residual-cut-search",
+        "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+        "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver"
+      ]
+    },
+    {
+      "key": "verified_frontier_128481",
+      "label": "verified 128481 public frontier wave",
+      "score": 128481,
+      "sha256": "d4c0fb154500f01c0e3e6a121141d1828471fe390f4199924f7ec239494c4b15",
+      "source_urls": [
+        "https://www.kaggle.com/code/kevinsmith94624/santa-2026-verified-programs-128-481",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook"
+      ]
+    },
+    {
+      "key": "oz_major_wave_128325",
+      "label": "Ozertuu major exact frontier wave",
+      "score": 128325,
+      "sha256": "9410c1cea4a3669db55d2da415a4135adccbb410959370899f43d3dcddf8913b",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "oz_good_scored_0150_128324",
+      "label": "Ozertuu/GoodPJW strict scored_0150 complement",
+      "score": 128324,
+      "sha256": "3bc5604dc10fb098a895cbf9c30ae94c62ff5a7e42cf4533007250d2b93a4059",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "good_scored_0576_128323",
+      "label": "GoodPJW strict scored_0576 complement",
+      "score": 128323,
+      "sha256": "a480cf4d86e0fedc8f4bd3a5943bd90e2c0915b12da68956fcade10d3d5aa3ee",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "oz_scored_0207_128322",
+      "label": "Ozertuu strict scored_0207 complement",
+      "score": 128322,
+      "sha256": "0a9d40ff6962e757ff35d17ded1804fe00fe34e8694a6b03b30521b51bad6d31",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook"
+      ]
+    },
+    {
+      "key": "ishan_scored_0226_128321",
+      "label": "Ishan strict scored_0226 complement plus equal-length diversity",
+      "score": 128321,
+      "sha256": "46d6645ea886253e3f51e2c639cb733d23593650ee8862fa0f951cdd7278f92a",
+      "source_urls": [
+        "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-128-323"
+      ]
+    },
+    {
+      "key": "good_scored_0634_128320",
+      "label": "GoodPJW strict scored_0634 complement plus equal-length diversity",
+      "score": 128320,
+      "sha256": "2b86c7a8204d8c81d5de44e5a8799749b60247928bb0962001c6025bcaff50b3",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "good_scored_0979_128319",
+      "label": "GoodPJW strict scored_0979 complement plus equal-length diversity",
+      "score": 128319,
+      "sha256": "f5c05c8848604b04af2ac7301de3a8a12c9a58edafdba7d65348c4b2a280d332",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "alex_scored_0834_128318",
+      "label": "Alex strict scored_0834 complement plus equal-length diversity",
+      "score": 128318,
+      "sha256": "fd869e126d9ed1c699dda4086fe7754df1025e6a8d5791f6071b05f997547cde",
+      "source_urls": [
+        "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator"
+      ]
+    },
+    {
+      "key": "good_scored_0834_128317",
+      "label": "GoodPJW strict scored_0834 re-search plus equal-length diversity",
+      "score": 128317,
+      "sha256": "bb4d3085aab13981905ba3e8a69a0caeefa9150961878846ac8ff898212881a4",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "live_union_ross_sa_scored_0587_128306",
+      "label": "fresh exact public union plus local Ross SA scored_0587 strict rewrite",
+      "score": 128306,
+      "sha256": "3d91397afb7702c72781a95871ebf91bd9aa553875bb0c157a9898cecba52927",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/rossbowen/santa-2026-elf-calculator-proved-128-305"
+      ]
+    },
+    {
+      "key": "good_oz_ross_union_128302",
+      "label": "GoodPJW/Ozertuu/Ross strict exact row union with private scored_0587",
+      "score": 128302,
+      "sha256": "f27e7512735c9a98cc5753ed30724b7ae57bc7f0fd57c1a86a587739494a212a",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/code/rossbowen/santa-2026-elf-calculator-proved-128-305"
+      ]
+    },
+    {
+      "key": "oz_avazaku_major_wave_128179",
+      "label": "GoodPJW/Ozertuu major public wave plus Avazaku scored_0486 strict complement",
+      "score": 128179,
+      "sha256": "517bde8ff7146cf7ba3f9218d6aa4c6324c44c354c84365eff9458ae6012747f",
+      "source_urls": [
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-fresh-program-re-search-lb-128-180",
+        "https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-128-180",
+        "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
+        "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles"
+      ]
+    },
+    {
+      "key": "oz_0152_private_triwalk_0997_128177",
+      "label": "Ozertuu scored_0152 public complement plus private triwalk scored_0997 rewrite",
+      "score": 128177,
+      "sha256": "e0715feacd3776ba5bc6d61db5681a1139cfd5298e7e4a2167a5edc0d8543e91",
+      "source_urls": [
+        "https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-128-178",
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-fresh-program-re-search-lb-128-180"
+      ]
+    },
+    {
+      "key": "private_triwalk_0142_128176",
+      "label": "private CPU triwalk scored_0142 rewrite from 110 to 109",
+      "score": 128176,
+      "sha256": "b6c3a59a250a98cecb0e7c97cb23df9aec6603c633dfef4fb98b3a34366c3d31",
+      "source_urls": [
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-fresh-program-re-search-lb-128-180"
+      ]
+    },
+    {
+      "key": "private_triwalk_0486_128175",
+      "label": "private CPU triwalk scored_0486 rewrite from 97 to 96",
+      "score": 128175,
+      "sha256": "2ae7bedf5886d60920e2b3c5ef945fab91d0c6af7e8d0868e2f834354130a418",
+      "source_urls": [
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-fresh-program-re-search-lb-128-180",
+        "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor"
+      ]
+    },
+    {
+      "key": "private_triwalk_0141_128174",
+      "label": "private CPU triwalk scored_0141 rewrite from 120 to 119",
+      "score": 128174,
+      "sha256": "623b3f6616011a13cc05deb8dc0fbc37f9ffd2fb7712ca1db1f37e1e33198b81",
+      "source_urls": [
+        "https://www.kaggle.com/code/goodpjw2008/santa-2026-fresh-program-re-search-lb-128-180"
+      ]
+    },
+    {
+      "key": "good_scored_0102_128173",
+      "label": "GoodPJW strict scored_0102 complement from 113 to 112",
+      "score": 128173,
+      "sha256": "0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "good_wave_private_0071_126884",
+      "label": "fresh GoodPJW public wave plus private CPU triwalk scored_0071 rewrite",
+      "score": 126884,
+      "sha256": "d8385eb261a6d56aeb42b6d1beaa6f327d6e96c2f339fd55eea59ed010344bd3",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs"
+      ]
+    },
+    {
+      "key": "alex_0762_126883",
+      "label": "Alex/Ozertuu strict scored_0762 complement from 262 to 261",
+      "score": 126883,
+      "sha256": "8dda021d51304b8d585aa14df4e1ddd202d9d8c84b36bf3fc448d39526945914",
+      "source_urls": [
+        "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs"
+      ]
+    },
+    {
+      "key": "public_wave_private_0629_good_0933_126871",
+      "label": "fresh exact public wave plus private CPU scored_0629 and GoodPJW scored_0933 strict complements",
+      "score": 126871,
+      "sha256": "757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e",
+      "source_urls": [
+        "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+        "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs"
+      ]
+    }
+  ],
+  "attribution_policy": "stage-level provenance; ambiguous multi-source rows are not assigned to a single donor",
+  "license": "mixed/other: upstream licenses retained; several Kaggle outputs and Hansen's repository have no separately specified license"
+}

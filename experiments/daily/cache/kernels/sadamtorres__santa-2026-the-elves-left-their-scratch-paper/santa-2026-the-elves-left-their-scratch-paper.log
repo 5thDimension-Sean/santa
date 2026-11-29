@@ -1,0 +1,72 @@
+[{"stream_name":"stderr","time":10.815121604,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.815174943,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.815206749,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.815215023,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.710501309,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.710538656,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.710544937,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.710549991,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.863922058,"data":"1000 scored puzzles\n"}
+,{"stream_name":"stdout","time":16.870901897,"data":"our solver: 143,603 instructions | public reference: 131,010\n"}
+,{"stream_name":"stdout","time":16.870948548,"data":"programs of ours (longer than 12 instructions) that are identical to the reference program: 0\n"}
+,{"stream_name":"stdout","time":23.828181876,"data":"5-fold accuracy on the 200 practice puzzles: 91.0%\n"}
+,{"stream_name":"stdout","time":24.755141929,"data":"predicted families of the scored puzzles: {np.str_('shared'): 331, np.str_('independent'): 244, np.str_('multiplicative'): 211, np.str_('mixed'): 198, np.str_('tiny'): 16}\n"}
+,{"stream_name":"stdout","time":24.808710157,"data":"Writing elf_template.py\n"}
+,{"stream_name":"stdout","time":31.380653363,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":31.38069357,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":31.974531858,"data":"\u001b[0mNote: you may need to restart the kernel to use updated packages.\n"}
+,{"stream_name":"stdout","time":32.013494565,"data":"dictionary step: CP-SAT\n"}
+,{"stream_name":"stdout","time":63.06355006,"data":"scored_0722: 32 targets, starting values [11, 16, 17, 25, 26]\n"}
+,{"stream_name":"stdout","time":63.063591904,"data":"fit in 31 s, no program searched\n"}
+,{"stream_name":"stdout","time":63.063599251,"data":"helpers: [13763, 274867, 390498, 824601, 947141, 967270]\n"}
+,{"stream_name":"stdout","time":63.063605331,"data":"targets written as (a*b*m1 + c1)*m2 + c2: 28 of 32 large targets (+1 as a smaller target plus a constant)\n"}
+,{"stream_name":"stdout","time":63.063611402,"data":"small constants to pre-build: [3, 4, 6, 7, 12, 13, 20, 36, 39, 58, 59, 94, 100, 118, 125, 135, 236, 443, 479, 944, 1815, 1888, 1889, 1914, 2023, 2860, 3748, 3770, 3783, 4231, 11334, 49114]\n"}
+,{"stream_name":"stdout","time":63.063619706,"data":"\n"}
+,{"stream_name":"stdout","time":63.063625163,"data":"          6819126091 = 13763*13763*36 + 7\n"}
+,{"stream_name":"stdout","time":63.063630735,"data":"         32246542029 = 13763*390498*6 - 1815\n"}
+,{"stream_name":"stdout","time":63.063636689,"data":"         68093900434 = 13763*824601*6 - 944\n"}
+,{"stream_name":"stdout","time":63.06364223,"data":"        107335014245 = 274867*390498 + 479\n"}
+,{"stream_name":"stdout","time":63.063647632,"data":"        152488688484 = 152488684253 + 4231\n"}
+,{"stream_name":"stdout","time":63.063668202,"data":"        265870603184 = 274867*967270 + 94\n"}
+,{"stream_name":"stdout","time":63.063673442,"data":"        322005038438 = 274867*390498*3 - 2860\n"}
+,{"stream_name":"stdout","time":63.063678281,"data":"        322005041324 = 390498*824601 + 26\n"}
+,{"stream_name":"stdout","time":63.063683131,"data":"        369856666218 = 390498*947141\n"}
+,{"stream_name":"stdout","time":63.063687696,"data":"        377717000595 = 390498*967270 + 135\n"}
+,{"stream_name":"stdout","time":63.063692272,"data":"        916141075109 = 947141*967270 + 39\n"}
+,{"stream_name":"stdout","time":63.063696943,"data":"        916141076984 = 947141*967270 + 1914\n"}
+,{"stream_name":"stdout","time":63.063701668,"data":"       1063482412353 = 274867*967270*4 - 7\n"}
+,{"stream_name":"stdout","time":63.063706269,"data":"       4382008325950 = 274867*274867*58 - 12\n"}
+,{"stream_name":"stdout","time":63.06371091,"data":"       6768782936415 = 274867*947141*26 - 7\n"}
+,{"stream_name":"stdout","time":63.063715556,"data":"      10713440483354 = 13763*824601*944 - 118\n"}
+,{"stream_name":"stdout","time":63.063720208,"data":"      10733501376625 = (274867*390498)*100 + 25\n"}
+,{"stream_name":"stdout","time":63.063724891,"data":"      41423946616624 = (390498*947141*7 + 13)*16\n"}
+,{"stream_name":"stdout","time":63.063729628,"data":"      62745462333252 = (274867*967270 + 17)*236\n"}
+,{"stream_name":"stdout","time":63.063744261,"data":"      87286173222753 = (390498*947141 - 20)*236 + 25\n"}
+,{"stream_name":"stdout","time":63.063749837,"data":"     110402128284464 = (967270*967270 + 3748)*118\n"}
+,{"stream_name":"stdout","time":63.063753818,"data":"     130929259840422 = (390498*947141*59 - 125)*6\n"}
+,{"stream_name":"stdout","time":63.063761613,"data":"     147744374941696 = 13763*947141*11334 - 26\n"}
+,{"stream_name":"stdout","time":63.063764741,"data":"     491517769188576 = (274867*947141 - 3770)*1888\n"}
+,{"stream_name":"stdout","time":63.063767812,"data":"     501963698601824 = (274867*967270 - 17)*1888\n"}
+,{"stream_name":"stdout","time":63.063770859,"data":"    1693679627498656 = (947141*947141 + 6)*1888\n"}
+,{"stream_name":"stdout","time":63.063774003,"data":"   18551192760596223 = 390498*967270*49114 + 3783\n"}
+,{"stream_name":"stdout","time":63.063777131,"data":"   29129315015720890 = (274867*967270*1889 - 443)*58 + 4\n"}
+,{"stream_name":"stdout","time":63.063780241,"data":"   43264762270231325 = (947141*967270*1889 + 2023)*25\n"}
+,{"stream_name":"stdout","time":65.216171404,"data":"largest S(d) with the structure destroyed: 65 | helpers chosen: 13,763 (S = 62), 274,867 (S = 108), 390,498 (S = 107), 824,601 (S = 66), 947,141 (S = 106), 967,270 (S = 81)\n"}
+,{"stream_name":"stdout","time":65.301556436,"data":"Writing elf_solver_v2.py\n"}
+,{"stream_name":"stdout","time":74.984888341,"data":"numba compiled in 6 s\n"}
+,{"stream_name":"stdout","time":333.342829575,"data":"10 puzzles, 35 instructions saved against the attached reference; 4 more tied (programs longer than 12 instructions)\n"}
+,{"stream_name":"stdout","time":333.749229588,"data":"our solver alone : 143,603\n"}
+,{"stream_name":"stdout","time":333.749266813,"data":"public reference : 131,010\n"}
+,{"stream_name":"stdout","time":333.749273704,"data":"submission.csv   : 130,975 instructions, 1000 valid programs, 10 of them from our solver\n"}
+,{"stream_name":"stderr","time":338.446712618,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":338.446755139,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":338.669111646,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":338.669142267,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":339.703217737,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":339.834802813,"data":"[NbConvertApp] Writing 412265 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":343.605834397,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":344.844167021,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":344.844228961,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":344.844748448,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":344.845091728,"data":"[NbConvertApp] Writing 867793 bytes to __results__.html\n"}
+]

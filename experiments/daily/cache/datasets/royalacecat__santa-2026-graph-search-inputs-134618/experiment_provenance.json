@@ -1,0 +1,129 @@
+{
+  "baseline_score": 134630,
+  "baseline_sha256": "2e9be46a0eba88b1337dbcd831383a50a9176f44fbc999b532c835019564d035",
+  "baseline_sources": "Ozer 134634 public snapshot combined with four earlier local improvements",
+  "reference_score": 134618,
+  "reference_sha256": "05cbc8c3e33847f4ebfe1bcf0254434c619e676a0c602d79b4a5ec299f409944",
+  "reference_origin": "local six-variant graph search, fully replayed",
+  "ozer_score": 134634,
+  "ozer_sha256": "2fc401057d437af3d1f42408af662fd19e2803727f80e85b24792cf3486ae1f7",
+  "source_notebook": "https://www.kaggle.com/code/wangjakie/santa-2026-arithmetic-recipe-pool-and-milp",
+  "ozer_notebook": "https://www.kaggle.com/code/ozertuu/santa-2026-starter-notebook",
+  "selection": "half most novel archives, half fixed-seed controls; 80-159 steps, archive length at most baseline+3",
+  "seed": 490830,
+  "rounds": 140,
+  "selected_ids": [
+    "scored_0270",
+    "scored_0519",
+    "scored_0073",
+    "scored_0684",
+    "scored_0807",
+    "scored_0153",
+    "scored_0794",
+    "scored_0456",
+    "scored_0693",
+    "scored_0942",
+    "scored_0646",
+    "scored_0949",
+    "scored_0599",
+    "scored_0082",
+    "scored_0360",
+    "scored_0561",
+    "scored_0195",
+    "scored_0471",
+    "scored_0286",
+    "scored_0127",
+    "scored_0158",
+    "scored_0439",
+    "scored_0182",
+    "scored_0679",
+    "scored_0601",
+    "scored_0499",
+    "scored_0392",
+    "scored_0465",
+    "scored_0903",
+    "scored_0359",
+    "scored_0973",
+    "scored_0367"
+  ],
+  "archive_count": 71,
+  "archive_sources": {
+    "atakan": {
+      "sha256": "6484b9dda1b1bbabb9e7e253ae99e1d3775bd3abc24284b045ae3ce815fe93f5",
+      "filename": "submission.csv"
+    },
+    "Hansen_248894967985": {
+      "sha256": "23c79ccfb1b2d23f39315e67d937f78115f924c03972256c46d559b99769d9af",
+      "filename": "public_assisted.csv"
+    },
+    "Roman_1021": {
+      "sha256": "613c6375e30bc3f1411faa24a19d01dc69a0407b6587387a38353a11c59b6d08",
+      "filename": "submission.csv"
+    },
+    "Our_v13": {
+      "sha256": "9a67fb601e51348ac6f323f6237d01d86d2d96e542e39a524f0ba4f52ae4dec2",
+      "filename": "submission.csv"
+    },
+    "10_prvsiyan": {
+      "sha256": "c3666f63d4f5fb05ad03f433154dbe77714551216580d80e7c37dbad46d94bb4",
+      "filename": "submission.csv"
+    },
+    "Asterios_0842": {
+      "sha256": "3c9a821efbb5af08cde7cc303d653d6fb77ede9d2561593f1df51f9142b49c58",
+      "filename": "best_programs.csv"
+    },
+    "rishabhbafnaiiitd": {
+      "sha256": "f3e78f090148debbb19243b2c655cf13a10b8524cbfc263fceb8d72705b2d501",
+      "filename": "submission.csv"
+    },
+    "Mizero_1014": {
+      "sha256": "31849809f36de91af5140ea38c15a634526c787d9e3223bbf061e575f8c5bfa7",
+      "filename": "submission.csv"
+    },
+    "Wocenmma_0909": {
+      "sha256": "8c78455803189928c33598ab746a04a5ed93d6c8aec8c6e8e52a4a29fc2fb853",
+      "filename": "submission.csv"
+    },
+    "Ozer_dataset_0901": {
+      "sha256": "85b6ebaf279d6cd9281aebf182c5a32e27cb7d222186ec1c9386f2c90618035c",
+      "filename": "best_programs.csv"
+    },
+    "goodpjw_cp_sat_0233": {
+      "sha256": "b956d33d21c6a8240744ccb8b78106a6224daba5fc8f85e870da60c616567c7e",
+      "filename": "submission.csv"
+    },
+    "Asterios_0901": {
+      "sha256": "96d97164b890bc936b5f1ab73050aa6145ecb5d4437b519f166231387abba924",
+      "filename": "best_programs.csv"
+    },
+    "Ozer_0947": {
+      "sha256": "ee5074b91dce0b70e0df17d0f5363c0be20c9ae7946819b4645ee337baed70da",
+      "filename": "submission.csv"
+    },
+    "Bikram_0829": {
+      "sha256": "582e20eba23e18a71fa571a4e4c95fb2e6af2c6cdcfbbb3a97cbd69aa22f70dc",
+      "filename": "submission.csv"
+    },
+    "Mizero_0819": {
+      "sha256": "498017d41ca47e51ca1d9e3605b6e8ba9f7e253f7a2e43bd4326fe6b1d845fe8",
+      "filename": "submission.csv"
+    }
+  },
+  "source_files_sha256": {
+    "common.inc": "2b876924774e19a9ba1ba1ed52351eb5485895be6759e3720b0d5091a50a61d6",
+    "main.inc": "7e514496bf56d073908cf137ebc9a6290826a422486316ef8f66577915625b52",
+    "compact.inc": "4132404aca1128d1e6c47eac6977a7a1577932a4438697eebc9e162ada5f3238",
+    "cross.inc": "7a742c6c5faca1727c57ec092b80d6eb7bb616d2c1ab2bc747cfc0789ea246bb",
+    "neutral.inc": "37f0eb32fa83f0b7d3d0a5262fa96253e824a7467c125c3e219c66a8187d4027",
+    "recipe_lookup.inc": "6eab4d783e02989a2b6027bdfeeea0c1f55a2000d0b75fe3eee376fe20a323a3",
+    "fast_perturb.inc": "5a2154f2e18db8888dd1de10684fb409015b01627b5f7817fbe4856a1a050cb2",
+    "cache_lookup.inc": "37a48bf4043e7c408f7e24c6a0a4917e9acde6cd133c881aa63339d641b3b591",
+    "cache_perturb.inc": "8cb736e327b7cbfc6c94607a30aac11f17b54ff653c77d33d0ba207def02c392",
+    "anneal.cpp": "0e4ec5db401e7b0642c93d3499634e8790dd78efa02f6ab689cf8be23e6befbb",
+    "anneal_seeded.cpp": "a99a1cc464ff34b87afb6e4ac0d3fbf239dbbf1a07dd610533862bfb82989e8b",
+    "incremental.cpp": "7a0d5327d0883e04c80c42761d7ec53e6cc3fbc45b36e0700bf5b1900dc09e8f",
+    "incremental_seeded.cpp": "6b1f50e8576796f99b823664055bfc2c4f3f86f905c2e22d9eb615dc7fab0c83",
+    "compact_rotate.cpp": "d2507768fa70f83f9f3bdb69218ef8e4bcec91ca100e1319956c91b94012c4cb",
+    "compact_rotate_seeded.cpp": "57fbb1f663d64815d31cdc35645b8e12cd9599aef485a2ae7170ab83cc78a410"
+  }
+}

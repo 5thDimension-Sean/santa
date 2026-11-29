@@ -1,0 +1,17 @@
+{
+ "baseline": 126722,
+ "sources": [
+  {
+   "path": "/home/zha76451/.tmp/goodpjw_live/live_126721.csv",
+   "licence": "apache-2.0",
+   "rows": 1000,
+   "invalid_rows": 0,
+   "puzzles": 1000,
+   "total_if_complete": 126721,
+   "wins": 1,
+   "saved": 1
+  }
+ ],
+ "merged": 126721,
+ "saved_vs_baseline": 1
+}

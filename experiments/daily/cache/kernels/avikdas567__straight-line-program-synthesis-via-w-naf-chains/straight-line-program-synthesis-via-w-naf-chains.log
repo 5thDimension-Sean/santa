@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":7.838563922,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.838625521,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.838632228,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.838636294,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.44422346,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.444276721,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.444283205,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.444287007,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.157726583,"data":"Environment initialized successfully.\n"}
+,{"stream_name":"stdout","time":12.157758651,"data":"Numpy version: 2.1.3\n"}
+,{"stream_name":"stdout","time":12.157763925,"data":"Pandas version: 2.3.3\n"}
+,{"stream_name":"stdout","time":12.358186707,"data":"Dataset resolved at path: /kaggle/input/competitions/santa-2026\n"}
+,{"stream_name":"stdout","time":13.797551837,"data":"Scored Puzzles: 1000 rows, columns: ['id', 'starting_values', 'targets', 'value_limit', 'registers']\n"}
+,{"stream_name":"stdout","time":13.797596786,"data":"Practice Puzzles: 200 rows, columns: ['id', 'starting_values', 'targets', 'value_limit', 'registers', 'family', 'design_tier', 'lower_bound']\n"}
+,{"stream_name":"stdout","time":13.797602653,"data":"Sample Submission: 1000 rows, columns: ['id', 'program']\n"}
+,{"stream_name":"stdout","time":13.797606878,"data":"Baseline total instruction count: 1,490,379 instructions\n"}
+,{"stream_name":"stdout","time":13.845877355,"data":"Comprehensive Corpus Morphology Summary:\n"}
+,{"stream_name":"stdout","time":16.17798771,"data":"Virtual machine initialized and verified.\n"}
+,{"stream_name":"stdout","time":16.241235628,"data":"Synthesis engine defined and validated.\n"}
+,{"stream_name":"stdout","time":16.39438829,"data":"Beginning batch synthesis across 1,000 scored puzzles...\n"}
+,{"stream_name":"stdout","time":47.89652815,"data":"Processed 200/1000 puzzles | Baseline: 304,544 | Optimized: 212,393 | Saved: 92,151 (30.26%)\n"}
+,{"stream_name":"stdout","time":80.673141933,"data":"Processed 400/1000 puzzles | Baseline: 610,427 | Optimized: 424,608 | Saved: 185,819 (30.44%)\n"}
+,{"stream_name":"stdout","time":110.964390975,"data":"Processed 600/1000 puzzles | Baseline: 898,524 | Optimized: 624,007 | Saved: 274,517 (30.55%)\n"}
+,{"stream_name":"stdout","time":146.278577596,"data":"Processed 800/1000 puzzles | Baseline: 1,209,007 | Optimized: 839,997 | Saved: 369,010 (30.52%)\n"}
+,{"stream_name":"stdout","time":178.548954755,"data":"Processed 1000/1000 puzzles | Baseline: 1,490,379 | Optimized: 1,034,796 | Saved: 455,583 (30.57%)\n"}
+,{"stream_name":"stdout","time":178.548992579,"data":"\n"}
+,{"stream_name":"stdout","time":178.549002682,"data":"Batch synthesis complete in 162.23s (162.23 ms/puzzle).\n"}
+,{"stream_name":"stdout","time":178.549020237,"data":"Total validation failures: 0\n"}
+,{"stream_name":"stdout","time":178.61636239,"data":"Global Performance and Instruction Compression Report:\n"}
+,{"stream_name":"stdout","time":180.804725778,"data":"Submission successfully exported to: submission.csv\n"}
+,{"stream_name":"stdout","time":180.804780273,"data":"File size: 21,582,628 bytes (20.58 MB)\n"}
+,{"stream_name":"stdout","time":180.855240324,"data":"SHA-256 Checksum: db15578e5c262f337c916d8f0b0495e004f725abba394b430058427b3d9dbda5\n"}
+,{"stream_name":"stdout","time":180.855288503,"data":"Integrity checks passed without errors.\n"}
+,{"stream_name":"stderr","time":183.812209575,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":183.812251267,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":183.977456182,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":183.977490165,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":184.785681174,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":184.896662064,"data":"[NbConvertApp] Writing 1227744 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":187.374314911,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":188.064808817,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":188.064859845,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.065242577,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.065466166,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.065638927,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.065907552,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.066124288,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.066328714,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.066547594,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.066810644,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.06699477,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.067226105,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":188.067443704,"data":"[NbConvertApp] Writing 510836 bytes to __results__.html\n"}
+]

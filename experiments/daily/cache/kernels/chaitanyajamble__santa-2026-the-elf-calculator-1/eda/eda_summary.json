@@ -1,0 +1,18 @@
+{
+  "puzzle_count": 200,
+  "target_count": {
+    "min": 1,
+    "median": 30,
+    "max": 32
+  },
+  "starting_value_count": {
+    "min": 1,
+    "median": 3,
+    "max": 8
+  },
+  "max_target_bit_length": {
+    "min": 2,
+    "median": 49,
+    "max": 60
+  }
+}

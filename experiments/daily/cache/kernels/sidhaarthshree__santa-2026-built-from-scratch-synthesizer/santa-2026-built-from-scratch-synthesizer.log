@@ -1,0 +1,33 @@
+[{"stream_name":"stderr","time":9.289051203,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.289217682,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.28922316,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.289226191000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.059467769,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.059525184,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.059531907,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.059536693,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.961281719,"data":"1000 puzzles, 26,902 targets, referee self-test passed\n"}
+,{"stream_name":"stdout","time":13.855458828,"data":"counting bound over all puzzles: 66,966 instructions (a floor no program can beat)\n"}
+,{"stream_name":"stdout","time":14.137525156,"data":"8,171,550,809,299,424 shrinks to 663 in 5 steps; the real engine does this for ~100 factors per state with a beam\n"}
+,{"stream_name":"stdout","time":22.07041126,"data":"compiled ✓\n"}
+,{"stream_name":"stdout","time":22.070446228,"data":"1,335 lines of C++\n"}
+,{"stream_name":"stdout","time":139.946149898,"data":"live solver: 13 puzzles solved and referee-verified in 118s on 4 CPUs\n"}
+,{"stream_name":"stdout","time":141.155039849,"data":"embedded solver / full-scale programs on the demo puzzles: 1.038\n"}
+,{"stream_name":"stdout","time":143.291800218,"data":"first target ≈ 15.8 instructions, later targets ≈ 5.09; 55% of instructions serve two or more targets; register-limit rebuilds: 135 of 153,517\n"}
+,{"stream_name":"stdout","time":143.935195344,"data":"edge colours: blue = +, red = −, green = ×, gold = ÷\n"}
+,{"stream_name":"stderr","time":147.595551595,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":147.595602617,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":147.772204038,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":147.772235908,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":148.70979302,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":148.833349431,"data":"[NbConvertApp] Writing 979848 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":151.979549287,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":152.742491637,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":152.742528269,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.743024787,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.7432981,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.743614488,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.743900757,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.744218458,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":152.744577969,"data":"[NbConvertApp] Writing 496579 bytes to __results__.html\n"}
+]

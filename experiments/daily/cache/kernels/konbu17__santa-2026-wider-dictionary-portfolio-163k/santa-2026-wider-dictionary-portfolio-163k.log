@@ -1,0 +1,59 @@
+[{"stream_name":"stderr","time":8.969338647,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.969436314,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.969443747,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.969448279,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.742132544,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.742175477,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.742179488,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.742183601,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.537292211,"data":"1,000 puzzles, 26,898 targets to build\n"}
+,{"stream_name":"stdout","time":11.588990997,"data":"Writing /tmp/tmpe1rbgb0l/solver.cpp\n"}
+,{"stream_name":"stdout","time":11.613307672,"data":"Appending to /tmp/tmpe1rbgb0l/solver.cpp\n"}
+,{"stream_name":"stdout","time":11.638616829,"data":"Appending to /tmp/tmpe1rbgb0l/solver.cpp\n"}
+,{"stream_name":"stdout","time":17.174889647,"data":"compiled, 4 CPU cores\n"}
+,{"stream_name":"stdout","time":23.2803438,"data":" w3 a0.18 52/56 (original):   1,636 instructions on 8 puzzles in 6s\n"}
+,{"stream_name":"stdout","time":43.778529116,"data":"           w10 a0.18 72/88:   1,440 instructions on 8 puzzles in 20s\n"}
+,{"stream_name":"stdout","time":90.36944449,"data":"          w100 a0.18 64/96:   1,416 instructions on 8 puzzles in 47s\n"}
+,{"stream_name":"stdout","time":136.589490591,"data":"          w30 a0.18 64/112:   1,575 instructions on 8 puzzles in 46s\n"}
+,{"stream_name":"stdout","time":136.590861722,"data":"\n"}
+,{"stream_name":"stdout","time":136.590887887,"data":"      puzzle     w3 a0.18 52/56    w10 a0.18 72/88   w100 a0.18 64/96   w30 a0.18 64/112   best\n"}
+,{"stream_name":"stdout","time":136.59089392,"data":" scored_0001                310                279                274                367    274\n"}
+,{"stream_name":"stdout","time":136.590899328,"data":" scored_0126                  5                  5                  5                  5      5\n"}
+,{"stream_name":"stdout","time":136.590904721,"data":" scored_0251                301                259                250                266    250\n"}
+,{"stream_name":"stdout","time":136.590910668,"data":" scored_0376                 37                 37                 37                 37     37\n"}
+,{"stream_name":"stdout","time":136.590917143,"data":" scored_0501                185                166                159                160    159\n"}
+,{"stream_name":"stdout","time":136.590923151,"data":" scored_0626                235                204                215                201    201\n"}
+,{"stream_name":"stdout","time":136.590929508,"data":" scored_0751                291                251                245                308    245\n"}
+,{"stream_name":"stdout","time":136.590934951,"data":" scored_0876                272                239                231                231    231\n"}
+,{"stream_name":"stdout","time":136.590940255,"data":"       total               1636               1440               1416               1575   1402\n"}
+,{"stream_name":"stdout","time":136.616870299,"data":"skipped (RUN_FULL_PORTFOLIO = False): using the precomputed programs from the dataset\n"}
+,{"stream_name":"stdout","time":137.478383511,"data":"precomputed programs: 1,000 valid, 142,940 instructions\n"}
+,{"stream_name":"stdout","time":137.691286713,"data":"                      method  puzzles  instructions\n"}
+,{"stream_name":"stdout","time":137.691323575,"data":"         graph recombination      438        58,572\n"}
+,{"stream_name":"stdout","time":137.691329904,"data":"wide planning + re-allocation      247        38,419\n"}
+,{"stream_name":"stdout","time":137.69133543,"data":"             suffix re-solve      237        38,408\n"}
+,{"stream_name":"stdout","time":137.691339579,"data":"      exact program rewrites       38         5,729\n"}
+,{"stream_name":"stdout","time":137.691343621,"data":"      register re-allocation        8         1,273\n"}
+,{"stream_name":"stdout","time":137.691347522,"data":"    exact meet-in-the-middle       17           209\n"}
+,{"stream_name":"stdout","time":137.691351559,"data":"             public notebook        4           141\n"}
+,{"stream_name":"stdout","time":137.691355668,"data":"public notebook + exact rewrites        3            82\n"}
+,{"stream_name":"stdout","time":137.691361587,"data":"   cheapest-first replanning        1            38\n"}
+,{"stream_name":"stdout","time":137.691370862,"data":"  exact search + beam hybrid        1            35\n"}
+,{"stream_name":"stdout","time":137.691373944,"data":"         register-aware beam        1            20\n"}
+,{"stream_name":"stdout","time":137.691376652,"data":"              beam portfolio        5            14\n"}
+,{"stream_name":"stdout","time":137.691379337,"data":"\n"}
+,{"stream_name":"stdout","time":137.691382359,"data":"                              beam setting  puzzles\n"}
+,{"stream_name":"stdout","time":137.69138517,"data":"       width 100, alpha 0.18, leaves 52/56        5\n"}
+,{"stream_name":"stdout","time":138.266656639,"data":"Verified 1,000 programs | 142,940 instructions | 5.31 per target | longest program: 280\n"}
+,{"stream_name":"stdout","time":138.266695713,"data":"Submission: /kaggle/working/submission.csv (sha256 1147067ff0ea9545)\n"}
+,{"stream_name":"stderr","time":141.717254193,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":141.717295209,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":141.93085431,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":141.930888652,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":143.005447525,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":143.113273133,"data":"[NbConvertApp] Writing 112718 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":146.485797587,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":147.321068031,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":147.321097263,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":147.321428834,"data":"[NbConvertApp] Writing 484143 bytes to __results__.html\n"}
+]

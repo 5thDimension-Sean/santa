@@ -1,0 +1,29 @@
+{
+  "id": "goodpjw2008/santa-2026-source-aware-frontier-lb-130-841",
+  "id_no": 146521391,
+  "title": "Santa 2026 | Source-Aware Frontier | LB 130,841",
+  "code_file": "santa-2026-source-aware-frontier-lb-130-841.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "goodpjw2008/santa-2026-dag-lns-programs"
+  ],
+  "kernel_sources": [
+    "alexchilton/rudolph-the-red-nosed-register-allocator",
+    "kmmmvs/analysis-santa-2026",
+    "areebbb/santa-2026-every-value-zero-savings-and-why",
+    "amanatar/santa-2026-fast-validator-eda-sota-baseline",
+    "dennis6886/santa-2026-132391-step-public-baseline"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

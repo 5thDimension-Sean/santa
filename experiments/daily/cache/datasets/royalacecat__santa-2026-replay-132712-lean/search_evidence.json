@@ -1,0 +1,1834 @@
+{
+  "confirm_132890_0516_1520": {
+    "manifest": {
+      "baseline": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1508.csv",
+      "baseline_sha256": "f71381a86a191885c13aad16219b02dc4661e79e9796ba0c6d13c783af95e92f",
+      "baseline_score": 132890,
+      "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+      "selection": "An observed winner from a larger paired search, selected after seeing its result",
+      "priority_analysis": null,
+      "family_filter": null,
+      "excluded_manifests": [],
+      "selected": [
+        {
+          "id": "scored_0516",
+          "novelty": 16,
+          "sources": [
+            "E:\\santa\\notebook_research\\code_latest_outputs\\atakan\\submission.csv",
+            "E:\\santa\\notebook_research\\current_public_latest\\refresh_0426\\avazaku_output\\submission.csv",
+            "E:\\santa\\notebook_research\\wang_135453_experiment\\plateau_harvest_132897_1501\\anneal_diverse_plateau.csv"
+          ]
+        }
+      ],
+      "archive_banks": [
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1712\\goodpjw\\submission_live_merge.csv",
+          "sha256": "e1c9d4d195b971030b4c9227da728e8e65e4b260958f337710dc73dff4c6d41f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_public_1712.csv",
+          "sha256": "26e91c93640b86bb6d62f1b396e030768af8dd2cc0f2dc89b6c5827385ae4cb3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134556_public\\cloud_output_v22\\submission.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134535_public\\cloud_output_v23\\submission.csv",
+          "sha256": "8e4ac0cc680ed354b1d5b646b6261ddc71c3d2893b8cd1a0eeb9e6a09736558e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134527_public\\cloud_output_v24\\submission.csv",
+          "sha256": "b3021cd78328d8fd03f381c20933e87a8afbf6ea51aa6f1ac5e7fa64b8240470"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134515_public\\cloud_output_v25\\submission.csv",
+          "sha256": "d5ac875d960565ee014075ac7db00f3efac47e8ce986a7781f99955ae96570b8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134511_public\\cloud_output_v26\\submission.csv",
+          "sha256": "5bb7f8f671c5338a192b9e1478bb90f552791acb4f8a3f94c97572ab7ba14452"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134503_public\\cloud_output_v27\\submission.csv",
+          "sha256": "21913864c79cad092d47b953d634e8f96e866085505c1f6008a8fa048b8ab96c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134502_public\\cloud_output_v28\\submission.csv",
+          "sha256": "46e2cc43e28a39b9ed72248433d2081256941e677fe9366b1bdc13e20e0cc955"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134496_public\\cloud_output_v29\\submission.csv",
+          "sha256": "3db770a53de44f28eb1e466b65a4c0df12730ef49d86492ada787c9daf812572"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134494_public\\cloud_output_v30\\submission.csv",
+          "sha256": "8d7aa096e16fbb32d3f80d8848dd980d7d08925c2a93a0cebb7fbae223c46062"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134487_public\\cloud_output_v31\\submission.csv",
+          "sha256": "17dbf98cbd2a3d6fc11ef1d3e2cdea6fd7923998edf1972879ed0de08b2fdc2e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134465_public\\cloud_output_v32\\submission.csv",
+          "sha256": "92a3440cc7f838bb43b704e0b8394456958cfd4f74f860c52e95f35e4499e49d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134463_public\\cloud_output_v33\\submission.csv",
+          "sha256": "e6c82aedb9877649e7b916650f4ffe057ea2ed2d2678d2f7e55271166afc8956"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134461_public\\cloud_output_v34\\submission.csv",
+          "sha256": "33c881b5667027cf0818d4d96574f07c105a02c8a56f4f5849a0fb93dd15cee7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134459_public\\cloud_output_v35\\submission.csv",
+          "sha256": "d7630f43bc942ddb909b10ad1f880c4cb57e9aa27944fee16f61f4acf06a52e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134439_public\\cloud_output_v36\\submission.csv",
+          "sha256": "b66050c7880b6d4c5503c25d6f7c87ea5db0d7f4a0d13cc1fbeeef0b658e7381"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134419_public\\cloud_output_v37\\submission.csv",
+          "sha256": "36ab6d634c089676f812d79239635871f55402e6e8cc484526588b654147b07f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134323_public\\cloud_output_v38\\submission.csv",
+          "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134318_public\\cloud_output_v39\\submission.csv",
+          "sha256": "629c4a8ac85430e7fdcf447cdb38ffe2ef86ca60bf0b24dff34312d025731fbd"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134315_public\\cloud_output_v40\\submission.csv",
+          "sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134311_public\\cloud_output_v41\\submission.csv",
+          "sha256": "667a3739ad1c3f1c1b10a94f6f16b41a66cb2366e6dbea110ce154909f58c33a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134305_public\\cloud_output_v42\\submission.csv",
+          "sha256": "df6120ba96caa7f46ce78a873e2425e13aadd71a301101152625c561f7da923f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134301_public\\cloud_output_v43\\submission.csv",
+          "sha256": "813df2f2658720900f0033d05fba197a9227392dfade995e233531f4414911dd"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134297_public\\cloud_output_v44\\submission.csv",
+          "sha256": "c0c0543353efa30705587858138b2000ebe1fbfd849650d5816b1a75c71944ec"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134290_public\\cloud_output_v45\\submission.csv",
+          "sha256": "191db3262cacadba73aaff31d2008bff9e429c6f4bdb3d1cde403b6dcfc5f1e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\monitor_20261120_1742\\api_outputs\\hanif_1124\\submission.csv",
+          "sha256": "7a3f6c427b2c703fcd58dd6ea531ce465827798745c5f3defc3d52aebade4e9d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1214\\asterios_dataset\\best_programs.csv",
+          "sha256": "35def098445089dd4af4aa24ddb8352a9190cf3bd558852844478a9c178eae97"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1712\\goodpjw\\submission.csv",
+          "sha256": "3210c199c7f7a1cfe03fb9c545b98bfacfcc3c9e0fc6e46ea8022a0145b15a3c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1712\\asterios_dataset\\best_programs.csv",
+          "sha256": "dd6483c30bd41bfd32dcdf77391761a4366788e3f819750e4f28ea84bd71dff6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1712\\roman\\submission.csv",
+          "sha256": "b096af92dacc21b74d30d03f4866cbb7808831a02d1f32a230fb0d7e413e6ccd"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1711\\asterios_dataset\\best_programs.csv",
+          "sha256": "dd6483c30bd41bfd32dcdf77391761a4366788e3f819750e4f28ea84bd71dff6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1706\\ozer_dataset\\best_programs.csv",
+          "sha256": "750b5d7d39f43c98b0e31f87baa08a62c6aaad4f9f25e4b28fcd1a0b482fe7e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1659\\asterios_dataset\\best_programs.csv",
+          "sha256": "0041c0f07898790dcaede84917714d786e3b996e04e5cedb732ecbcb518888aa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1659\\roman\\submission.csv",
+          "sha256": "f5f18a82241b7e21c7ec8b7eb82431964940641749e7b96c09f3535df0ef4ef7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1656\\asterios_dataset\\best_programs.csv",
+          "sha256": "0041c0f07898790dcaede84917714d786e3b996e04e5cedb732ecbcb518888aa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1653\\ozer_dataset\\best_programs.csv",
+          "sha256": "750b5d7d39f43c98b0e31f87baa08a62c6aaad4f9f25e4b28fcd1a0b482fe7e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1649\\asterios_dataset\\best_programs.csv",
+          "sha256": "eac34d2345d2f91c42240188e208f72b40bfc0a0c61eb9b4069a791f609a3460"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1649\\ozer_dataset\\best_programs.csv",
+          "sha256": "750b5d7d39f43c98b0e31f87baa08a62c6aaad4f9f25e4b28fcd1a0b482fe7e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1637\\asterios_dataset\\best_programs.csv",
+          "sha256": "b0438e40478480843fb38cd685e69917d8bef8bf99f2b56f35788698c73b2291"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1637\\ozer_dataset\\best_programs.csv",
+          "sha256": "750b5d7d39f43c98b0e31f87baa08a62c6aaad4f9f25e4b28fcd1a0b482fe7e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1611\\ozer_dataset\\best_programs.csv",
+          "sha256": "750b5d7d39f43c98b0e31f87baa08a62c6aaad4f9f25e4b28fcd1a0b482fe7e8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1606\\goodpjw\\submission.csv",
+          "sha256": "bc47ed454a6a6c70e02bffc82cfdcd701c1449d36b1a6177fe272f555450f97a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1600\\ozer_dataset\\best_programs.csv",
+          "sha256": "03e17586521808b5bf504ba96c3a0838c92032b8bb20e8d91c3296bc2093732d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1558\\ozer_dataset\\best_programs.csv",
+          "sha256": "d1be1683a8a515fb54f1e45ffc8791d4e337e886c1eae0507cc5ed8dc7af9b53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1556\\ozer_dataset\\best_programs.csv",
+          "sha256": "d1be1683a8a515fb54f1e45ffc8791d4e337e886c1eae0507cc5ed8dc7af9b53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1556\\goodpjw\\submission.csv",
+          "sha256": "6ab97eb63fa798639f48181f839d45dc4db883301fa00bc3ecb0d77d16af793e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1550\\ozer_dataset\\best_programs.csv",
+          "sha256": "88e16419aa1a873493662810c0a575cb0ee03802c8448a8974c45da9ffe24bef"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1550\\ozer_dataset\\best_programs.csv",
+          "sha256": "88e16419aa1a873493662810c0a575cb0ee03802c8448a8974c45da9ffe24bef"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1551\\asterios_dataset\\best_programs.csv",
+          "sha256": "790077ed5899f72f682f4361a860325a84b9b18c17f6312b32cced86280297e0"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1540\\ozer_dataset\\best_programs.csv",
+          "sha256": "5ef70901bd216c74c8855ac280fd3b00e1d92786b5e155229985a48288172523"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1539\\asterios_dataset\\best_programs.csv",
+          "sha256": "79c17508fcee7802bda06b9587d77d4aa79af84e6e40d17342a8951078d16203"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1538\\ozer_dataset\\best_programs.csv",
+          "sha256": "5ef70901bd216c74c8855ac280fd3b00e1d92786b5e155229985a48288172523"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1538\\sung\\submission.csv",
+          "sha256": "6ea48c2e47f3c0b9de01995fad4c19be18a120e70046e3905ffc2f8788feeb8a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1526\\ozer_dataset\\best_programs.csv",
+          "sha256": "351ef197337729f46b373475a59c2541879f0f6278953784f286090c728e1fcc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1522\\ozer_dataset\\best_programs.csv",
+          "sha256": "ccc3a9d56c37bac1acca9b7d06637ba886deb85afa8ee1707eb2b20566ea8ab4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1520\\mizero\\submission.csv",
+          "sha256": "3ccc221efb97f680e46adf0497478d4e31077273d52639c256c6bfb29889206e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1514\\ozer_dataset\\best_programs.csv",
+          "sha256": "5a0a72159ead15ea0a6656a8bf836bb117598daf4b0b1d6372174a24d61b6a20"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1510\\roman\\submission.csv",
+          "sha256": "900c8359ab4bc0902fc1a5df94a23c7c12f28fc36e8dc55bc7fb0c6629258020"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1508\\asterios_dataset\\best_programs.csv",
+          "sha256": "faa67bde10202f73d68b53c048b80ad464937822c8973a1e3544d8614244c912"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1447\\ozer_dataset\\best_programs.csv",
+          "sha256": "9929ad6ab3bd2835aa69941814df925d3a0f890f8770374a357dbc8d03e7a3b3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1433\\ozer_dataset\\best_programs.csv",
+          "sha256": "ab5e5182aa7d1208fb4470f7dda173f2768376a3977f6577dfb57a551a842546"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1414\\ozer_dataset\\best_programs.csv",
+          "sha256": "4f1e65faaf9d62d9eb222b813ae95028dc76efe33eb8408bc7344a7a45574c14"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1407\\ozer_dataset\\best_programs.csv",
+          "sha256": "080c3a579fbd1cd017a0804ddc182d31676c1577cf3c23905de5484f3dd32301"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1357\\ozer_dataset\\best_programs.csv",
+          "sha256": "080c3a579fbd1cd017a0804ddc182d31676c1577cf3c23905de5484f3dd32301"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1346\\ozer_dataset\\best_programs.csv",
+          "sha256": "9873253c40170e79bd543b7886784af587b36d734120eb79b6b7d100f969d18a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1331\\ozer_dataset\\best_programs.csv",
+          "sha256": "3db770a53de44f28eb1e466b65a4c0df12730ef49d86492ada787c9daf812572"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1320\\ozer_dataset\\best_programs.csv",
+          "sha256": "1b2952774ae9629341deb7d9a096f727c8e405f346fa5dbd522992e7d5807312"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1304\\ozer_dataset\\best_programs.csv",
+          "sha256": "de00e8b7a8ec2668b11786872cf2a3de43850b0619a84f41a59c3b8edf2e555e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1250\\ozer_dataset\\best_programs.csv",
+          "sha256": "7862a28d634c276d478e649165479504fe96b1dace7668af03f08eab611bf732"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1236\\ozer_dataset\\best_programs.csv",
+          "sha256": "361543d009b39ad867623317765d87ae23434118ee64460e2527e9ea07897bad"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1227\\ozer_dataset\\best_programs.csv",
+          "sha256": "e0b02acbdc6fa069d4cb16916d7b735ac85c213e0c04e5e1f45e2b1e55266442"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1210\\ozer\\submission.csv",
+          "sha256": "3bad27467031d0c1f290563ad95531fddff9c9224fee54ec0d94de2fa1e1fd60"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1204\\ozer\\submission.csv",
+          "sha256": "b9371b9df7bef4fb32f5b64e50c519530838142e16e35f2a1440811936fca72a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1153\\ozer\\submission.csv",
+          "sha256": "c90c30b2f976414e8116d9f93adcbd66e08746ad3d27eaa4925dc011e85ff25d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134561_public\\cloud_output_v21\\submission.csv",
+          "sha256": "58b5b26e681d35a953cf62c77b461383fd7612d2b9193cdfae6d719a9bc7afb4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1115\\roman\\submission.csv",
+          "sha256": "033556eaef191c7df2e2749949a1ff6efae11125efc7eebc97637c1aac8c34b9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1149\\ozer\\submission.csv",
+          "sha256": "a82f0002c54ccdd1649953df9bc34167f915af8bc5c130e27087b81e250a13b5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1127\\ozer\\submission.csv",
+          "sha256": "66dc86ad8f04772d0af5617897462a537670eff177cbc0f9b5f60eb7a7a8ec72"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134582_public\\cloud_output_v20\\submission.csv",
+          "sha256": "34fe165fb5f22e3c628b0e90ed17fb57001eed5424a31b461c3d441498ddfdd2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_1120\\ozer\\submission.csv",
+          "sha256": "a35ec3d0831f5766384391273b1a43fc57b157ab51eac60627233a04cf84b480"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\post_submit_134636\\ozer\\submission.csv",
+          "sha256": "2fc401057d437af3d1f42408af662fd19e2803727f80e85b24792cf3486ae1f7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\post_submit_134636\\roman\\submission.csv",
+          "sha256": "613c6375e30bc3f1411faa24a19d01dc69a0407b6587387a38353a11c59b6d08"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\post_submit_134636\\mizero\\submission.csv",
+          "sha256": "31849809f36de91af5140ea38c15a634526c787d9e3223bbf061e575f8c5bfa7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134636_public\\cloud_output_v17\\submission.csv",
+          "sha256": "60ea92b173382b591e69580fabfefc5dd8015596201156573a3d7c513b0ab0f1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0925\\hansen\\public_assisted.csv",
+          "sha256": "23c79ccfb1b2d23f39315e67d937f78115f924c03972256c46d559b99769d9af"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0947\\ozer\\submission.csv",
+          "sha256": "ee5074b91dce0b70e0df17d0f5363c0be20c9ae7946819b4645ee337baed70da"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134663_0930\\combined.csv",
+          "sha256": "79190e5854d9d126ba0358aeb8103bd3f6a315d26bca73dbbbc8f233ccffbed5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0912\\roman\\submission.csv",
+          "sha256": "333301d576492fbf189c7d82088b722e3119283f62d9727a3ee37bab1e790a53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0925\\sacuscreed\\submission.csv",
+          "sha256": "40ba331efb880d8821129cc565d74900fc28a1e6e17267f281c3a7094cb1052e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0909\\ozer\\submission.csv",
+          "sha256": "9938c81cd359ff4c99cc5f0a5290f31b62df042aefac45c78f89694fabff7e7a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0909\\wocenmma\\submission.csv",
+          "sha256": "8c78455803189928c33598ab746a04a5ed93d6c8aec8c6e8e52a4a29fc2fb853"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0901\\ozer_dataset\\best_programs.csv",
+          "sha256": "85b6ebaf279d6cd9281aebf182c5a32e27cb7d222186ec1c9386f2c90618035c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0901\\asterios_dataset\\best_programs.csv",
+          "sha256": "96d97164b890bc936b5f1ab73050aa6145ecb5d4437b519f166231387abba924"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0901\\alex_dataset\\rudolph_programs.csv",
+          "sha256": "a9df22deb0b41abecb149f7b3ee64a0f00283495172d58821ddf04cfb74dab00"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0901\\goodpjw\\submission.csv",
+          "sha256": "5a40530e1d45cd1a23ef4ad07428413aec2c35f1cecea117fa82781a6cba0469"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0901\\goodpjw\\submission_live_merge.csv",
+          "sha256": "6c63f0981f11f166ce6b6c15a6c9d8c3792fc23bee6574f950d2bcf219b19aeb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0857\\ozer_dataset\\best_programs.csv",
+          "sha256": "2a152ee5064f84e0b23fb06c9a930fd670f5c365940d2f38b75c4834d5813ca2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0857\\roman\\submission.csv",
+          "sha256": "b6f3a93d6677ae623123a8a4d721b6f3ba1f800bbef5130fe633f28bf976b345"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\monitor_0849\\wang\\submission.csv",
+          "sha256": "0301121623c0d4560da633874346ca117ef59e75e6ca2dd2ce0c126edebaf358"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\asterios_dataset\\best_programs.csv",
+          "sha256": "3c9a821efbb5af08cde7cc303d653d6fb77ede9d2561593f1df51f9142b49c58"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\monitor_0843\\ozer\\submission.csv",
+          "sha256": "d7e27e5bf9d1df58f3585107949272c785022a30c6f65d5682a8226f06a6034f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\roman\\submission.csv",
+          "sha256": "d3d69f008726da7a0e4a1dd3f1e419e7bad79a03d9093fe8a3e22373a7413569"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\monitor_0835\\roman\\submission.csv",
+          "sha256": "86c6cb3302e665b3a0ccf3d01bf17b46be5354efa44febdd8c883f79d2a62807"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\monitor_0810\\ozer\\submission.csv",
+          "sha256": "7d5424d03b5f276a4fc489c8121d5496aa60282077a50e320e95f5df7449fe55"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\ozer\\submission.csv",
+          "sha256": "418565a0dc4cd7ee57531c2132c6fbec2a94415d7e59e107176c4b6d3eea0769"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\bikram\\submission.csv",
+          "sha256": "582e20eba23e18a71fa571a4e4c95fb2e6af2c6cdcfbbb3a97cbd69aa22f70dc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\mizero\\submission.csv",
+          "sha256": "498017d41ca47e51ca1d9e3605b6e8ba9f7e253f7a2e43bd4326fe6b1d845fe8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0840\\kmmmvs\\submission.csv",
+          "sha256": "29ae675fac7b29605ec5e6de0325985153e14f1743ead06f2b573f51d18f9b46"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\live0805\\wang\\submission.csv",
+          "sha256": "895a4d8d67ba37a72a6f174f2b6bbef6bc4be2995988e0653f5e4c2ee4fa6def"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\download_v13\\submission.csv",
+          "sha256": "9a67fb601e51348ac6f323f6237d01d86d2d96e542e39a524f0ba4f52ae4dec2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0653.csv",
+          "sha256": "98e5e75c00c6fb468f5b39f2a7b63288382ed227871ffb6a86409a5578e06989"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_public_union_0805.csv",
+          "sha256": "6264ce812c30cbde50fa765855b74cf59d6ef0d0730162992e04643432c865d4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\anneal.csv",
+          "sha256": "adfe7350c48c30fa0dc318f8a6e233a2659166d018071877027d4dbb04ecf205"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\anneal_seeded.csv",
+          "sha256": "ff0b5eaebd5e10a11c484f04db87d702abd31a70ef4a8e3ebdfdd79edb6a3ce1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\incremental.csv",
+          "sha256": "cbe989be3081bafe4865cc060628992516af7c6636d778e295e7a58bcea2c770"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\incremental_seeded.csv",
+          "sha256": "531eee384c4c76385945c508da73fc4c51dd789e3cee49a0403cd5bfc988d525"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\compact_rotate.csv",
+          "sha256": "d8e696fa5f0d0e44e00deb6eba8f32c7c3380a8f2d3e1bd578a0574b21502031"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134585_1103\\compact_rotate_seeded.csv",
+          "sha256": "d8e696fa5f0d0e44e00deb6eba8f32c7c3380a8f2d3e1bd578a0574b21502031"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\anneal.csv",
+          "sha256": "1c71090597c695fd778f568728d2c269cba0b4d469cbcaba3f77af2a59373f54"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\anneal_seeded.csv",
+          "sha256": "34fe165fb5f22e3c628b0e90ed17fb57001eed5424a31b461c3d441498ddfdd2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\incremental.csv",
+          "sha256": "879dcf7fe8c420681ddb6629c9696e18155a51c8f9c93228db60f4d0af10bbcb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\incremental_seeded.csv",
+          "sha256": "34fe165fb5f22e3c628b0e90ed17fb57001eed5424a31b461c3d441498ddfdd2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\compact_rotate.csv",
+          "sha256": "34fe165fb5f22e3c628b0e90ed17fb57001eed5424a31b461c3d441498ddfdd2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134582_deeper_1110\\compact_rotate_seeded.csv",
+          "sha256": "c1eaa81d677ef22a665429b8ddabb24d4df3126ce9e0438c8c751c21370a435d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\anneal.csv",
+          "sha256": "89b82148adbd7a966a100fed4610efb8a563de3fecef96cd21fed3bd101d9531"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\anneal_seeded.csv",
+          "sha256": "3bdeabe569f3a448a8a4de098867cd59348a1d596b5df549e9f83ce2298f63b4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\incremental.csv",
+          "sha256": "89b82148adbd7a966a100fed4610efb8a563de3fecef96cd21fed3bd101d9531"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\incremental_seeded.csv",
+          "sha256": "89b82148adbd7a966a100fed4610efb8a563de3fecef96cd21fed3bd101d9531"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\compact_rotate.csv",
+          "sha256": "89b82148adbd7a966a100fed4610efb8a563de3fecef96cd21fed3bd101d9531"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134577_deeper_1117\\compact_rotate_seeded.csv",
+          "sha256": "89b82148adbd7a966a100fed4610efb8a563de3fecef96cd21fed3bd101d9531"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\anneal.csv",
+          "sha256": "c856ba5590b1995807e8cef3b5c27217b398000294dc9ee5ea15bc3d813480aa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\anneal_seeded.csv",
+          "sha256": "77fd8e911592156b5dd419876508ffc14f938124116291bdb120aa8e24a134ee"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\incremental.csv",
+          "sha256": "199a292f96c1bb0b2d61447850d08fd1b3fdff63e563360dfca38bc7b8a8b64c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\incremental_seeded.csv",
+          "sha256": "29e5f90f2c5b1c5f28ef3c3c8503cafa8b6f294714e9f14efdd7b0c020631cb4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\compact_rotate.csv",
+          "sha256": "199a292f96c1bb0b2d61447850d08fd1b3fdff63e563360dfca38bc7b8a8b64c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134572_rebased_1123\\compact_rotate_seeded.csv",
+          "sha256": "28f9684661cd9bbd913531e4b975286fa84aad060b13f4fc14a0110b62f8d2a4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\anneal.csv",
+          "sha256": "466e2b952e7d999b7b48d26b6cdb6077c87e95ebd7509baecb9ca489ab405fb6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\anneal_seeded.csv",
+          "sha256": "e2f1f43a2474402680523667bef21d3860fe7543a53f0728541dd15c9c20def2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\incremental.csv",
+          "sha256": "ffc8d4323773e8ceeb42b41250a49a8ab882a6f4a9f8f6aa09c575e873a082bb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\incremental_seeded.csv",
+          "sha256": "e68c4061240021e562afecf720af06b29deebc235b42978bc513b305cb32e3f1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\compact_rotate.csv",
+          "sha256": "943ed942831a1ced28786390d0e770ecd17f3f8bf7130eba0b76e5ecdd2ed82a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134567_rebased_1126\\compact_rotate_seeded.csv",
+          "sha256": "943ed942831a1ced28786390d0e770ecd17f3f8bf7130eba0b76e5ecdd2ed82a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\anneal.csv",
+          "sha256": "92a700b806effe2bdcd0e4228d74a778b72a34080fbe8e87a002686891418c8d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\anneal_seeded.csv",
+          "sha256": "92a700b806effe2bdcd0e4228d74a778b72a34080fbe8e87a002686891418c8d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\incremental.csv",
+          "sha256": "5a1a7d7a66a8793e5fb4fe1537dbb22c0e48274865d1c49501cb214eed94922b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\incremental_seeded.csv",
+          "sha256": "92a700b806effe2bdcd0e4228d74a778b72a34080fbe8e87a002686891418c8d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\compact_rotate.csv",
+          "sha256": "92a700b806effe2bdcd0e4228d74a778b72a34080fbe8e87a002686891418c8d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134564_rebased_1129\\compact_rotate_seeded.csv",
+          "sha256": "92a700b806effe2bdcd0e4228d74a778b72a34080fbe8e87a002686891418c8d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\anneal.csv",
+          "sha256": "56f02eff4d15305a18fe97144feb44e660591082e053c7755ddcb6a5291e4561"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\anneal_seeded.csv",
+          "sha256": "af3e60c352cbc1b574e1ee2dc36c77180828a960708f95ee1bc553ceecfe4121"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\incremental.csv",
+          "sha256": "6bfb6c53e980ffd42cfd411151c0481fc8c7a80b16682140efcbeccde2712154"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\incremental_seeded.csv",
+          "sha256": "defbfb04e974d5162e75930a3505d36040ce02c1da47334714dc0e3bcb4abc5f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\compact_rotate.csv",
+          "sha256": "58b5b26e681d35a953cf62c77b461383fd7612d2b9193cdfae6d719a9bc7afb4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134561_rebased_1132\\compact_rotate_seeded.csv",
+          "sha256": "58b5b26e681d35a953cf62c77b461383fd7612d2b9193cdfae6d719a9bc7afb4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\anneal.csv",
+          "sha256": "663411311d25899d16b0d418d66240857bd71bd03868e8cc17a89f6df5f1d8e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\anneal_seeded.csv",
+          "sha256": "663411311d25899d16b0d418d66240857bd71bd03868e8cc17a89f6df5f1d8e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\incremental.csv",
+          "sha256": "663411311d25899d16b0d418d66240857bd71bd03868e8cc17a89f6df5f1d8e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\incremental_seeded.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\compact_rotate.csv",
+          "sha256": "663411311d25899d16b0d418d66240857bd71bd03868e8cc17a89f6df5f1d8e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134557_rebased_1136\\compact_rotate_seeded.csv",
+          "sha256": "663411311d25899d16b0d418d66240857bd71bd03868e8cc17a89f6df5f1d8e4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\anneal.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\anneal_seeded.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\incremental.csv",
+          "sha256": "72fc2938fdb27113623b1768baac47cf6177ea9e20124b746056765ca3023ff0"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\incremental_seeded.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\compact_rotate.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134556_rebased_1141\\compact_rotate_seeded.csv",
+          "sha256": "c09f85c6ec80e55c502716a87eb7c29e6392a5dee124b4aab157ffdcefb507ea"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\anneal.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\anneal_seeded.csv",
+          "sha256": "945d487cc554c81fcfa311273b5acda6055550d22088789f39c47e5522e4c13f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\incremental.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\incremental_seeded.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\compact_rotate.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134555_rebased_1145\\compact_rotate_seeded.csv",
+          "sha256": "496c41a91649e328eb50783174302a0eca3d5a974c412a5338b9e423611283fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\anneal.csv",
+          "sha256": "dd404d4cd601577184e0ef93e5e86fa21830bcc12bb250919c44a10fecbca7d6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\anneal_seeded.csv",
+          "sha256": "adc187418d11a58915bb6022303e28586bb8004c307006e15a79ac56e9872e9e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\incremental.csv",
+          "sha256": "ff7bed612b9815bc5b07ad013de4ee03e41aeefc51eee07b991f1670002731dc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\incremental_seeded.csv",
+          "sha256": "945d487cc554c81fcfa311273b5acda6055550d22088789f39c47e5522e4c13f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\compact_rotate.csv",
+          "sha256": "945d487cc554c81fcfa311273b5acda6055550d22088789f39c47e5522e4c13f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134553_diverse_1149\\compact_rotate_seeded.csv",
+          "sha256": "945d487cc554c81fcfa311273b5acda6055550d22088789f39c47e5522e4c13f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\anneal.csv",
+          "sha256": "fd125a93bd1d30b9e685a59e4c7c86a42854ae246ce359bb4864f674f2c3ebb1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\anneal_seeded.csv",
+          "sha256": "6d32acce97fb9fd5bca4caa1a9ccc44a141dd2db551bcdff26533961a47d1f20"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\incremental.csv",
+          "sha256": "7088bf8da6dcb32641f02535340dc8cbc0b4bcdc64074aeb20229c83ba3f9472"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\incremental_seeded.csv",
+          "sha256": "3f478d4eda6734266548684f3e6dbd70315601ace220f3a2d3c7459b1a33d26b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\compact_rotate.csv",
+          "sha256": "7088bf8da6dcb32641f02535340dc8cbc0b4bcdc64074aeb20229c83ba3f9472"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134540_rebased_1152\\compact_rotate_seeded.csv",
+          "sha256": "7088bf8da6dcb32641f02535340dc8cbc0b4bcdc64074aeb20229c83ba3f9472"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\anneal.csv",
+          "sha256": "ee69bf25831e502a3accb140187ec83205ba945c30fab7dacb156fbcecf9140c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\anneal_seeded.csv",
+          "sha256": "3cda4019434f8dc31443b75f98f01fb006df4fc049785c5fd85c39efa7319b4b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\incremental.csv",
+          "sha256": "8821cc6afeda32692dba3407723d9a7daab9219f64f245f8547f769049968bfc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\incremental_seeded.csv",
+          "sha256": "525fc610cd4c70f82d917b0d3c19522ef9d582412160a775f95c6a3c9daf045c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\compact_rotate.csv",
+          "sha256": "34bf34a40b27cab5733fcb032ca35b9c314749e46462dfe12ee4df63335ce0ab"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134535_rebased_1159\\compact_rotate_seeded.csv",
+          "sha256": "8e4ac0cc680ed354b1d5b646b6261ddc71c3d2893b8cd1a0eeb9e6a09736558e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\anneal.csv",
+          "sha256": "8b064feb61a0faea65298c4d5e525c6bdf15c57b6c33cbb282e0be80572ac2d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\anneal_seeded.csv",
+          "sha256": "8b064feb61a0faea65298c4d5e525c6bdf15c57b6c33cbb282e0be80572ac2d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\incremental.csv",
+          "sha256": "8b064feb61a0faea65298c4d5e525c6bdf15c57b6c33cbb282e0be80572ac2d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\incremental_seeded.csv",
+          "sha256": "1177d5d38df362228c203fc007202ebf10cb8efa0be37b129330e8a77b0735e6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\compact_rotate.csv",
+          "sha256": "8b064feb61a0faea65298c4d5e525c6bdf15c57b6c33cbb282e0be80572ac2d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134528_rebased_1207\\compact_rotate_seeded.csv",
+          "sha256": "8b064feb61a0faea65298c4d5e525c6bdf15c57b6c33cbb282e0be80572ac2d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\anneal.csv",
+          "sha256": "c6ecb29e5dd8e409ac256d17db56b29522e5d6c5b9517bb5068550c6258d404c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\anneal_seeded.csv",
+          "sha256": "06a6ce4e2cc1ff7120b41701632958e5804b8b7bca1f43ae7d0031a3450e8675"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\incremental.csv",
+          "sha256": "c6ecb29e5dd8e409ac256d17db56b29522e5d6c5b9517bb5068550c6258d404c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\incremental_seeded.csv",
+          "sha256": "c6ecb29e5dd8e409ac256d17db56b29522e5d6c5b9517bb5068550c6258d404c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\compact_rotate.csv",
+          "sha256": "c6ecb29e5dd8e409ac256d17db56b29522e5d6c5b9517bb5068550c6258d404c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134516_rebased_1230\\compact_rotate_seeded.csv",
+          "sha256": "c6ecb29e5dd8e409ac256d17db56b29522e5d6c5b9517bb5068550c6258d404c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\anneal.csv",
+          "sha256": "4bda773bec6138cfd255cd443d1c2df7f07bab2ba9b060fb5e5a4a6309e7de53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\anneal_seeded.csv",
+          "sha256": "4bda773bec6138cfd255cd443d1c2df7f07bab2ba9b060fb5e5a4a6309e7de53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\incremental.csv",
+          "sha256": "4bda773bec6138cfd255cd443d1c2df7f07bab2ba9b060fb5e5a4a6309e7de53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\incremental_seeded.csv",
+          "sha256": "c338d325fd60dfa8bb5a0d4b5e797532f12dd5bf60d1c03d515e0d36f338b644"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\compact_rotate.csv",
+          "sha256": "4bda773bec6138cfd255cd443d1c2df7f07bab2ba9b060fb5e5a4a6309e7de53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\seeded_pilot_134510_diverse_1249\\compact_rotate_seeded.csv",
+          "sha256": "4bda773bec6138cfd255cd443d1c2df7f07bab2ba9b060fb5e5a4a6309e7de53"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134500_1317\\anneal_seeded.csv",
+          "sha256": "5365cbcaa525a03587a6e27677570db5b5d39d843a3c72f681ef2403f4180a68"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134500_1317\\anneal_retained.csv",
+          "sha256": "9c1efa857ecd125cc567bc1e5fce3a50b8b5468262497ed8d50bbfb4fbe0972a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134500_1317\\incremental_seeded.csv",
+          "sha256": "753cbfc398bd5387be9776a82b77d7ff3fd482a335876ca8870ab2fd17ae383a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134500_1317\\incremental_retained.csv",
+          "sha256": "e86c17897ed16d95e8b0a26a16ec2a4acffc2aecb7c47a67edf231c909923d76"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134496_short_1330\\anneal_seeded.csv",
+          "sha256": "9f1be692a862ffe333f5051e442e8506ff1b81dea40f4b5d71e49b3fc8af33eb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134496_short_1330\\anneal_retained.csv",
+          "sha256": "9f7cd9112005903634736383b2a5d083bd9be91db966f265a09463894c2aaf02"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134496_short_1330\\incremental_seeded.csv",
+          "sha256": "9f7cd9112005903634736383b2a5d083bd9be91db966f265a09463894c2aaf02"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134496_short_1330\\incremental_retained.csv",
+          "sha256": "9f7cd9112005903634736383b2a5d083bd9be91db966f265a09463894c2aaf02"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134494_mixed_1346\\anneal_seeded.csv",
+          "sha256": "978da9c4170b1869efc3555cc8c1bb412e0c91c7e1ffb55b2962062605a6555e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134494_mixed_1346\\anneal_retained.csv",
+          "sha256": "fca5db038f043b85ca3e698c72a309d41501f2959848cab65c58c436df25819f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134494_mixed_1346\\incremental_seeded.csv",
+          "sha256": "98ad824c9b21fab6c6526a62e0e4867bdaf3c6f769e89d40d782f3b17484dc0f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134494_mixed_1346\\incremental_retained.csv",
+          "sha256": "c139d32cd3373856bf1f0b6e0a5be3c590cad5e6acb5d825002263d3218f71d3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134488_mixed_1353\\anneal_seeded.csv",
+          "sha256": "9d5b6ca6406015c4bbec18fe2f324a6cf4ddc579ffd275d1a8989f4812fe3d1b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134488_mixed_1353\\anneal_retained.csv",
+          "sha256": "4eee8dc6cefebc9ac1b68b52554d42a68a3efbe1277135f8c14ddcff4dab7b7c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134488_mixed_1353\\incremental_seeded.csv",
+          "sha256": "ad64515ef2e1ae9ccba8b7dbfd50b3b2daeff01f0e57a4d1bbad38666f420922"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134488_mixed_1353\\incremental_retained.csv",
+          "sha256": "1ff0412e17863239319754b22233fb1ffaaaffe80f6e1e6938f87dfc3a9d921d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134483_mixed_1400\\anneal_seeded.csv",
+          "sha256": "474779e41dcb3e5c97f10c653506d244405ffe1ade5c8545a9c50cfd9806a730"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134483_mixed_1400\\anneal_retained.csv",
+          "sha256": "2eca415578effbe446659ad24983573ce27b2a335a30d6627b0671c185a05b58"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134483_mixed_1400\\incremental_seeded.csv",
+          "sha256": "3f3d6f4a4363c2bf4e98d011258222c51f9c38654f79b6d47141938850cc1f93"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134483_mixed_1400\\incremental_retained.csv",
+          "sha256": "1ff0412e17863239319754b22233fb1ffaaaffe80f6e1e6938f87dfc3a9d921d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134468_mixed_1414\\anneal_seeded.csv",
+          "sha256": "e4ced803878ea59e85d5e8ec76fb6f774ef99339aa4597b51d0024c1fe6a3114"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134468_mixed_1414\\anneal_retained.csv",
+          "sha256": "e4ced803878ea59e85d5e8ec76fb6f774ef99339aa4597b51d0024c1fe6a3114"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134468_mixed_1414\\incremental_seeded.csv",
+          "sha256": "181a5ae8ea65e265e3d2b0beb1d607eacd21910f1f05c3e75815a84effc559ad"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134468_mixed_1414\\incremental_retained.csv",
+          "sha256": "e4ced803878ea59e85d5e8ec76fb6f774ef99339aa4597b51d0024c1fe6a3114"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134457_mixed_1516\\anneal_seeded.csv",
+          "sha256": "1ae0fc9e396724e632dac1702cd3069cc5bad51c94bc5e44f2f24f46c34b41ee"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134457_mixed_1516\\anneal_retained.csv",
+          "sha256": "57e6153e16b0e8d09340718ac5ce9a5a1e7f4d3fa9694a310de63f7e4a3e4d65"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134457_mixed_1516\\incremental_seeded.csv",
+          "sha256": "57e6153e16b0e8d09340718ac5ce9a5a1e7f4d3fa9694a310de63f7e4a3e4d65"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134457_mixed_1516\\incremental_retained.csv",
+          "sha256": "57e6153e16b0e8d09340718ac5ce9a5a1e7f4d3fa9694a310de63f7e4a3e4d65"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134410_eviction_compare_1555\\anneal_retained.csv",
+          "sha256": "c43327549f489c38e047943ed35397c9f27438c2665f1e5afcdab899023a6b09"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134410_eviction_compare_1555\\anneal_retained_oldest5.csv",
+          "sha256": "57d9279328c8bd3807aac5a87d6c3cd4ffc2b93826a84a1933e4554522a0ea79"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134410_eviction_compare_1555\\incremental_retained.csv",
+          "sha256": "c43327549f489c38e047943ed35397c9f27438c2665f1e5afcdab899023a6b09"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134410_eviction_compare_1555\\incremental_retained_oldest5.csv",
+          "sha256": "c43327549f489c38e047943ed35397c9f27438c2665f1e5afcdab899023a6b09"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134323_mixed_1604\\anneal_seeded.csv",
+          "sha256": "8a8d7a662cfe0c2c47cdf8422d9eeef90156fd5ac80b5952ffc3af064082fbaf"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134323_mixed_1604\\anneal_retained.csv",
+          "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134323_mixed_1604\\incremental_seeded.csv",
+          "sha256": "319eb5b4d2c4dc9e48aa973c61bd28dafc99415ebf0a0208d02d32a92e690aa1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134323_mixed_1604\\incremental_retained.csv",
+          "sha256": "d44f76a30c773aa59576ac0b4fda709fc29a70197c6cb31b7169ff016a47ad97"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134309_eviction_compare_1634\\anneal_retained.csv",
+          "sha256": "5f41ef83713e132b2f04c79ce49bdadc80f056699e9b4a9cb67e6c183cf50c01"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134309_eviction_compare_1634\\anneal_retained_oldest5.csv",
+          "sha256": "129a650c23ad752f6d0a87649c8742d648f7681f366c44bacff30b0ae36eab3d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134309_eviction_compare_1634\\incremental_retained.csv",
+          "sha256": "07df6bebe9f5767c82f2bb99e25f7cfe1cc3e1dbb899465434c71e2624ffeef7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134309_eviction_compare_1634\\incremental_retained_oldest5.csv",
+          "sha256": "e32c53fee327a41ae1eae18dc4ed7fab0ca16c2629fe3343b97cbaa6deda430a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134297_eviction_compare_1654\\anneal_retained.csv",
+          "sha256": "a0053f3df5658bc5b4b91ec6b96a378d64f25b492cfe1223c8f7f52a693e5ee2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134297_eviction_compare_1654\\anneal_retained_oldest5.csv",
+          "sha256": "a0053f3df5658bc5b4b91ec6b96a378d64f25b492cfe1223c8f7f52a693e5ee2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134297_eviction_compare_1654\\incremental_retained.csv",
+          "sha256": "f25f6afee9d70a9b585aa38ba0ac1b6d75a3a40c3cd048fadda47f48f3b18bdf"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134297_eviction_compare_1654\\incremental_retained_oldest5.csv",
+          "sha256": "997387bba1f556565695dfd5c943cd659dc85fe8476af8388a6e2ccc0f1584b6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134287_eviction_compare_1708\\anneal_retained.csv",
+          "sha256": "42957035bbb4f643b856b0b9f11622232d5316b7ffade91bb383d913e47f3b54"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134287_eviction_compare_1708\\anneal_retained_oldest5.csv",
+          "sha256": "42957035bbb4f643b856b0b9f11622232d5316b7ffade91bb383d913e47f3b54"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134287_eviction_compare_1708\\incremental_retained.csv",
+          "sha256": "5f3d948d2fe03352ca50698ba5410cac654c16c9ac6aa8246f877bcd2fe7d464"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134287_eviction_compare_1708\\incremental_retained_oldest5.csv",
+          "sha256": "a47c9ecdbd4960a1ef29b9d60a55a4c197f18125af5fcf28df7d19f6567f8296"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2312\\asterios_dataset\\best_programs.csv",
+          "sha256": "5db184fa2eb36413efc64d2b0027ff441e5e09bfd9548c9abf971efc8a2cb895"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2320\\mizero\\submission.csv",
+          "sha256": "6550f281242911949dbf3bd092c9206848702b0c3374ad68b44c8024e233084a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134187_public\\cloud_output_v47\\submission.csv",
+          "sha256": "306359d2ceadcc7de9f6f59f956e739f62a9b843ba6be25ab195eb0d9f2d5a72"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2326\\roman\\submission.csv",
+          "sha256": "1a9151371fab58d1ccf67d9e0dde78151a12e0067acc5d9a01e2b01f141398c8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134187_0791_2325\\anneal_retained.csv",
+          "sha256": "7e7ed72627582e8949799a8400c4bf3fc91f530f3251c65c094a3de5d4f05228"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134187_0801_2326\\incremental_retained.csv",
+          "sha256": "4fe90f8cf011708aadb79e84dd48f27313d6adac29faa122c2d0189d5747838a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\retained_pool_134187_0343_2326\\incremental_retained.csv",
+          "sha256": "bff10a5e21c86aa4cd7f4160d2630c20f19b8fc45b5f1b2fb94c8f47b123a479"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2338\\roman\\submission.csv",
+          "sha256": "68b2fa720cb959063aea84de02cf2e5f31460203302935fd5577eb05031e23e9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134183_public\\cloud_output_v48\\submission.csv",
+          "sha256": "35f389e8e36d9418b6aa4a04cb9024d7f8484c4b5f5b9cb22c142cc779424843"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2331\\asterios\\best_programs.csv",
+          "sha256": "12c2a4c0d7e65c1dfa4c2ead3c5dbcfe9a6b9f045abf1f98ca24a17245de530e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2331\\mizero\\submission.csv",
+          "sha256": "8b037433b9e2127e7d2e0f9445363e1ab9f3db77f93b1fe4c0e3ff1fd833e00d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2307\\goodpjw\\submission_live_merge.csv",
+          "sha256": "e1c9d4d195b971030b4c9227da728e8e65e4b260958f337710dc73dff4c6d41f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2356\\goodpjw_dataset\\our_programs.csv",
+          "sha256": "0247aa4baeca835f24658adc44dfab990b83fe1694108a88499c73ed8646cc71"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0103\\goodpjw_dataset\\public_frontier.csv",
+          "sha256": "e0aea357b481b7860178bf8b14cbd5e9399d913076b84ae417db33554f24d981"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_2338\\roman\\submission.csv",
+          "sha256": "68b2fa720cb959063aea84de02cf2e5f31460203302935fd5577eb05031e23e9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134124_public\\cloud_output_v49\\submission.csv",
+          "sha256": "c3c0e91f72d0e6ce6e24365624b1ef5e6a4d99ff54076e77d0c7a397bfedffec"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0103\\mizero\\submission.csv",
+          "sha256": "1e1a53b802afd1e59e57f07c2b7be456dec90675ff7b487b69ac1b81c03614d2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134016_short_0116\\combined.csv",
+          "sha256": "58fcadcfe9d65ae8b37bf291ac50cf484c952247ee5e2d35fa2f6453f6345994"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134016_medium_0116\\combined.csv",
+          "sha256": "20189b00a36fb0c0b7ea2469c1e18d5740b69794838143b15c2e1ecf1cdb8c6a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134083_live_stage\\local_work\\submission.csv",
+          "sha256": "dbac97f7b116acc0597172ccc3f7d95abcdf72a69d7f12443887eeca5f28b7e9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0002\\bikram\\submission.csv",
+          "sha256": "9755f5d5b9b65fa460a1cd34a6d77781ee13fd8383beeaae2f7e11978ec00cbb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134083_0550_0003\\anneal_diverse.csv",
+          "sha256": "1b2123eae854a58c7b0e66ebf2b5600048012389342b06fab1abb61262175b10"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0011\\roman\\submission.csv",
+          "sha256": "27ee6f0e4128245ba74521d10f561f113521b1679cd47c769fdc5c5f36eca02f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134083_public\\cloud_output_v50\\submission.csv",
+          "sha256": "dbac97f7b116acc0597172ccc3f7d95abcdf72a69d7f12443887eeca5f28b7e9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134074_live_stage\\local_work\\submission.csv",
+          "sha256": "0c41030a7e8116d84f0aeb8104228666b09ca26762c4fb8a1cd3aa344f3ceb45"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134061_short_0051\\combined.csv",
+          "sha256": "2bd33d9e7abcee165ac81efdd419df07d2868e8df6b92a2ef6a1de2ec8554330"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134083_medium_0000\\combined.csv",
+          "sha256": "8b589694391df8adc125104b56bae0b53590054bbb3e66c0fa2a1c13fc357fc9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134074_0975_0023\\anneal_diverse.csv",
+          "sha256": "9dbf7836c00251ff5745df1462eda6b2949d854c25d911cc8a81c3f3830eab01"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134071_live_stage\\local_work\\submission.csv",
+          "sha256": "3eb38e4e9008a2f84c93a10cc12c46fb250e7ff052b03fba1abb7cfd5a5f128e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134066_live_stage\\local_work\\submission.csv",
+          "sha256": "f9e5d65d56c561ad4daeb6b001ab787d968fb1cdda072202ac450948b6bcbe0b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134064_live_stage\\local_work\\submission.csv",
+          "sha256": "2f592965d65ac325357d1f8a9f9ad6a61cfc2515bbbfdde07a3bccd663751081"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134064_0730_0050\\anneal_diverse.csv",
+          "sha256": "adb56239a32d4e1ead4bdd9918edf185a4bbd87bea6c727a2c81d6cc663dc901"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134060_live_stage\\local_work\\submission.csv",
+          "sha256": "cd06406e6d0c4062c49639a0048fb3999b4cd8417b6672e6fe68f14ed0642b0f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0103\\goodpjw_dataset\\our_programs.csv",
+          "sha256": "7a1888b4fdddf90e985464d26785a3ea77db61202b9a0cc9dbfac744a65c3e7d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0103\\pratham\\submission.csv",
+          "sha256": "0412d2fca5699287f5c0982554576b2a1b264b96a6ca3e5ebdb1ed2a5ea997f0"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134060_public\\cloud_output_v56\\submission.csv",
+          "sha256": "cd06406e6d0c4062c49639a0048fb3999b4cd8417b6672e6fe68f14ed0642b0f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\diverse_pool_134061_short_0051\\combined.csv",
+          "sha256": "2bd33d9e7abcee165ac81efdd419df07d2868e8df6b92a2ef6a1de2ec8554330"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134023_live_stage\\local_work\\submission.csv",
+          "sha256": "53f98b08aea7c92f5396380deda2c944a7cfe5fc554b6489b234313c1bee11fb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134019_live_stage\\local_work\\submission.csv",
+          "sha256": "1a3c1731403b40911c984788acfd2ef18e8d9e1f218edb9983cf342df7fce92c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134016_live_stage\\local_work\\submission.csv",
+          "sha256": "cdcd8b4d5dd14722449f48d83ceb088fc76b09acbfc775cd008d8aca842bd293"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0119\\alex_dataset\\rudolph_programs.csv",
+          "sha256": "46c58e4617d64b250652230fa3ba0adf734e8e7f575cdadd0a75b7d4ea1100c2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\santa_code_top_monitor_5m\\run_20261121_0102\\delta2_04_kindasomethin_santa-2026-exact-portfolio-frontier-134051.output\\submission.csv",
+          "sha256": "23ffb0e2ab68f4a5e6bd0fb0df5f76757f40554ba14b9a0badeb2e3c961ccd8e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0201\\alex_dataset\\rudolph_programs.csv",
+          "sha256": "90bb5def2c336a409e51b4fc972c50c5c15e685871408ce2d437b5b5ddb84579"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0145\\roman\\submission.csv",
+          "sha256": "f20aa09e25b3ad41f64daf975d4e947bba311858e8be53c75a4872913d5d5361"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0144\\mizero\\submission.csv",
+          "sha256": "f20aa09e25b3ad41f64daf975d4e947bba311858e8be53c75a4872913d5d5361"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_134005_public\\cloud_output_v60\\submission.csv",
+          "sha256": "8edee0cbd721d1982e0aa3783db854e0941abdfeb1c8953ac6336c4ed5c695ca"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133998_public\\cloud_output_v61\\submission.csv",
+          "sha256": "5d0a694a98e0d1e79a46baf525b633765dae6b643d7d104aedbc266744b4056e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133995_public\\cloud_output_v62\\submission.csv",
+          "sha256": "2689d86250cf9bcc56196094ca38f0d1a4305e280c2997c9916b9f6b800f03a9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133992_public\\cloud_output_v63\\submission.csv",
+          "sha256": "7227973f5c3f64ea57b646745f5c6f32d31ee02e7203a304a2335639ec304628"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0211\\goodpjw\\submission.csv",
+          "sha256": "dd8bbae9558f0e742845348e13c1444c0d42aaddee0e1144a3641582cd9f4bf5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0216.csv",
+          "sha256": "3522d66ec8be266f9e1a4fb46bcb9a58689db3749401ba70ade79e9cac1669ec"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133990_public\\cloud_output_v64\\submission.csv",
+          "sha256": "fb05e5864958ab01520faa4b8448838fbdd1d863f6530fb104569030294bef2f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133987_public\\cloud_output_v65\\submission.csv",
+          "sha256": "1070f6c883a586325f033bedece6abd1cf9cdd6f43e4e0796c438d783a6343fc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0228.csv",
+          "sha256": "0338c7266b4df50dde9edb9c558ba66069e9740e538c826e899b4565aef9a100"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133978_public\\cloud_output_v66\\submission.csv",
+          "sha256": "b607d0f1d8c7410f7d3d11a1f5f93bb91432fb9cc13f173e54134712f312942a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133970_public\\cloud_output_v67\\submission.csv",
+          "sha256": "91cc68ca106439d308aff6c303217523330a974cf47b02150e8e2015f46561e5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0246\\alex_dataset\\rudolph_programs.csv",
+          "sha256": "559f87682d4e7d7c2e9899daa3faff6de371d8e53110180587f907e27feb8384"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133967_public\\cloud_output_v68\\submission.csv",
+          "sha256": "4cc998e2c9859c618853394bcb34abe1faacda765177deb310040fc9ccbfc87d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0249.csv",
+          "sha256": "3db5d2975fac3b11144435ad703c36703e664b25e76b62ac233b136da25fd747"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133961_public\\cloud_output_v69\\submission.csv",
+          "sha256": "4380e08dcf10236fa9240adc726d1729c0e95fcb9ae0b76cff8eed338857a8d7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133958_public\\cloud_output_v70\\submission.csv",
+          "sha256": "8732ceaad71fcac6b1463a13cbc187189c4750b2a0ea9de2013494ceb228a8cb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0312.csv",
+          "sha256": "1fb12be178ecbcb5439940c670d1d0f46f4b9a0ae6b49e52fc3cbe7aaee49cc4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0324\\goodpjw_output\\submission.csv",
+          "sha256": "d0455f8fe1dbf0c096ed3b30bf8214cb80bdca37bb9f394b0a4bd493037ed68e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0324\\asterios_dataset\\best_programs.csv",
+          "sha256": "f54a4981e0e92955545f246a0c2a6a8bf3807d50f1a07ee540d32b4747f23bdf"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0322.csv",
+          "sha256": "63ebb002988d41ce34fdfdc831e14b6cf3c4314cc1d613236d53b660e17a0d90"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0329.csv",
+          "sha256": "105ef90cf4c47c3113274066f92f50cbceab0e6d65bb7b1f3272dcc2c318033b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0335.csv",
+          "sha256": "8b7d91cef83eaaa6d3bd34715a594f25de60b7143e27560e373aa89a71600ceb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0336.csv",
+          "sha256": "7bbb672fc1aa65b4a60d0571a050ae32cc34c84d6bc4d74873375fd17d930104"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0332\\alex_dataset\\rudolph_programs.csv",
+          "sha256": "573ec6a2f1795908444a78205540565077daab6ca55edf96129dd002dd8a3876"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0349.csv",
+          "sha256": "0a3550a880f0b45c81ca147955d620892d38a3d361aaa4baf3d041a222f94d0b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0350.csv",
+          "sha256": "2eb46bca4ce8926a49bbf0c7c98a0b7b101403a7e2ea90a2ee1290d40b5235e1"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0402.csv",
+          "sha256": "7995b598e3186e55f98d20ea7d55662fe3086241aec9cdca4106f492ad4f5815"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0405.csv",
+          "sha256": "0796fb552ef45666c519d85989fe9bb063478fb1c7476f8f25d4f81aec32278e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0410.csv",
+          "sha256": "9f8b0315d95b05a410bf9c5ff39150d5d58637c1c86613835a851db29e68133c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0416.csv",
+          "sha256": "8c73ae6e8d3f99588b580c864c43e7b08926d5d4ab7763006992efc2f39d96f7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0417.csv",
+          "sha256": "b0b4f72d981864ede82a48a37b3c8be55eff726db873cc8ac5179b0284f7bc0b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0422.csv",
+          "sha256": "6b6d061f0200b72f232089ed29017962297fda2c13c9ffceecdab38ddb5647b2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0428\\goodpjw_output\\submission.csv",
+          "sha256": "12420b4a09cb11106c78e42651ca0826b6a7f6bac36a6b081b458cef29b0965d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0430.csv",
+          "sha256": "91adb2cf2fdb17bda9b72974cf6180f52248447f7f3992752899bf34fc0139c6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0430.csv",
+          "sha256": "13defff9efb913775bba71e6673de75ffd6a252493ed73d7c21c6d1638623ad8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\confirm_133914_0639_0432\\anneal_diverse.csv",
+          "sha256": "748fc8ce7db5b94ca93ff7ccb59c15084cf75bc24fbd27cff00cf2a45b6db93d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0443.csv",
+          "sha256": "5c9130765b4b73a563ac697e5c8f347715e77f3f22dad38042bf1e40878c415d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0443.csv",
+          "sha256": "9d89af1d49d4866fc22eb91d1edbf8457388f98cce2a30b704e5778088d0d993"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0426\\avazaku_output\\submission.csv",
+          "sha256": "7892305c7bf33e97a191f7654ffb53b032b351d75f5082fbdaeaee57b6e7ea18"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0456.csv",
+          "sha256": "397836468dcd255b1b2955152210e0b6cbaefa10b2d57a19dec38d8c68e2ddab"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\public_union_0456.csv",
+          "sha256": "92715bb705b41027bdc27189a9c96320184c6fb02741f3e1450b70cee896a7af"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_0745\\GoodPJW_v18_133859.csv",
+          "sha256": "c8dc1dae7d691416e7b7fa2f492e28909f5fb354b173210d514a57aa9a35688d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_0745\\Asterios_v144_and_CHANGE_133858.csv",
+          "sha256": "b2ac81e02cd30a7b351c8c87d5975648e6a8a3897417406600475f7ce808dc64"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_0745\\Our_public_v84_133857.csv",
+          "sha256": "e99803727b559962c43656cb4cc96901c314cdc2c5575e2e836885defc1fab39"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0750.csv",
+          "sha256": "a1ddebfc6908fdf45965471f4965b18a83b17db6f97b76ab78827a72b86cfe2b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\ozer_public_0805.csv",
+          "sha256": "10068b8ca1096b379e5a85f6d9880a1923f1b4b2a1742c01215708893e4d8049"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\ozer_0814\\best_programs.csv",
+          "sha256": "f5b5650480a834abf0d9e6431832aef1615f88bb156760ead2bbd573d69340fc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133841_public\\cloud_output_v88\\submission.csv",
+          "sha256": "7b78a147d15442e68f9482610036af58d77697848e40ef60ead28c7ed5fcd46f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\refresh_0821\\datasets\\ozertuu_santa-2026-verified-programs\\best_programs.csv",
+          "sha256": "f5e1ffa7c83d7222650f3e1c7983e262a1f018da6bc3687212382f6af60f6714"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0819.csv",
+          "sha256": "dcce2c260cd03a309afec6da1b7ffc0537a290ec7ef0b4f2ab86759c4b46735a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133836_public\\cloud_output_v89\\submission.csv",
+          "sha256": "9df9d5676db9e4c9b7e96d34908b5b71a35cac2882e6b282e23248139b868267"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\prvsiyan_0830\\submission.csv",
+          "sha256": "c627963171c10a29624ab8666f3f899543c9051eec4a5c30b5cb355c0249b15b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\public_union_0830.csv",
+          "sha256": "998f506734c46e54d83c9a3766df50261cf2fe8427676d1f2ac37de7dc77df5a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133833_public\\cloud_output_v90\\submission.csv",
+          "sha256": "c4e3f1e80324382abc567f018a2520140910020481fa329ce5095b8e140ad512"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\prvsiyan_0847\\submission.csv",
+          "sha256": "7b652219e833aa2a50605de5b412f7c6f72dc4a89fe96b3e25d81a5e10a1343e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\public_union_0849.csv",
+          "sha256": "44361545c4c45290eec346a8abcc5ab5ad41027847fdaebcc9ec4a28c0a490a5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0841.csv",
+          "sha256": "a3eedf6da5c68dd03d0cbec378400c04f5f8672342c0390eb531a9999038ffad"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\ozer_0841\\best_programs.csv",
+          "sha256": "4f878a59cc5e9d56900241fbf94267f749ed466224c11053a8d3c6ed469d2f08"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\preflight_0851\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "348bdc335cc5f7910c9ff92fc09ba69f2f0f021e8cee36e7811647e63c74d608"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\preflight_0851\\public_union.csv",
+          "sha256": "4fd46c7b91d82f95f17488db7e6a1d35ad3bdb30c5c9fe9f82f3b880f531e4b4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0906.csv",
+          "sha256": "597918597dd03cb3d815d2a0db1115fa161747a81f5a080f18bd185d52047910"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\goodpjw_0906\\our_programs.csv",
+          "sha256": "4fd46c7b91d82f95f17488db7e6a1d35ad3bdb30c5c9fe9f82f3b880f531e4b4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\public_union_0906.csv",
+          "sha256": "e910700f0801821573b2453eaa92317f32665d35b0cf4d0a2101155d9402a325"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0906.csv",
+          "sha256": "ec3af71e776868d31d613606b031314ff3883b9fabe4d7d598fca9b7696e5c70"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133825_public\\cloud_output_v91\\submission.csv",
+          "sha256": "ec3af71e776868d31d613606b031314ff3883b9fabe4d7d598fca9b7696e5c70"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\asterios_public_0922.csv",
+          "sha256": "51fda31a8d3fc49692c1db7aed4211061fca1ae317b6352e9a3bede2c1337736"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\kindasomethin_0935\\submission.csv",
+          "sha256": "963471e8347e5827d62a8422315f900bf82effe432ec601e576cd38a0595868c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\preflight_0930\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "97ccdec97a85c100753a79667a77d2f70fb0aad202e41fbe94071ff7786dd640"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\preflight_0934\\public_union.csv",
+          "sha256": "20f39a59498f7ee16dd3cdfc6b8c269e337afe5872132a357bbf739ca562caa4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_0936.csv",
+          "sha256": "650b46e1627594a692858924196166e90e486ecb1b4f6a53b591b273db0ba114"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1011\\Our_public_v92_133806.csv",
+          "sha256": "650b46e1627594a692858924196166e90e486ecb1b4f6a53b591b273db0ba114"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1011\\GoodPJW_v22_133804.csv",
+          "sha256": "9c2dd34fe120729d2098fbf0e3c74251b0e2a623a80b8b84650807803e16cacd"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1011\\Asterios_v153_plus_CHANGE_133804.csv",
+          "sha256": "3613635505584eb49a0e8a6cfdbf785d0b99bedce9a017e159c951da1409cb4c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1011\\Public_union_1009_133802.csv",
+          "sha256": "f1d99ac08d87298759cf90b4f986cf359cbe902b19e0e1dc51a678f64ce9b472"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1011\\Local_candidate_133794.csv",
+          "sha256": "407999188be23a985d49cd8364bf04575f48bf7538eba560cadc9540cc413736"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1033\\Our_public_v93_133796.csv",
+          "sha256": "5a8eae1a7389ed633c9e2d14ac5cef0e60b3cb90dccca7be314d166d512fd8e2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1033\\GoodPJW_v23_133794.csv",
+          "sha256": "43f1269214624c552e66d0b4630698526cd76d886876dfe6e6f8c26bc582feeb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1033\\Asterios_v154_plus_CHANGE_133802.csv",
+          "sha256": "21875aa2fe39bd97ca9116592acd6bad611fbdccc6c74885e6e21220036b9487"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1033\\Public_union_1030_133793.csv",
+          "sha256": "859b1bde28b1c67f07da4013e2159c29516df729264c649054e1900edcdf0bfc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1033\\Local_candidate_133789.csv",
+          "sha256": "5404fbad74f7b5690b2803d5789a91832a3c31ce70cff9f2be6a033c523f03b3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1045\\Our_public_v94_133788.csv",
+          "sha256": "02ec7f64c86b6605b8082207c1e0d8c1b059d3761cefc257cd0d6fac17091d0a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1045\\Public_union_1043_133788.csv",
+          "sha256": "02ec7f64c86b6605b8082207c1e0d8c1b059d3761cefc257cd0d6fac17091d0a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1045\\Local_candidate_133786.csv",
+          "sha256": "d94504befb6f3431b577606e3b5b444a86de054e36bfc9fc5c5f43028e84a24b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1112\\Our_public_v95_133780.csv",
+          "sha256": "4d6060ee9f113a96231a01b6068a36574cf93f86f0568cd06425269492492da8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1112\\Asterios_v157_plus_CHANGE_133785.csv",
+          "sha256": "794a50d383a224a354a739344529bb6fd3bcb48584558b7485099bed2fe40636"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1112\\GoodPJW_v24_133786.csv",
+          "sha256": "2df9f73915937f120b763ab6b752c7f20a595225025aaf79b9aaa79410c6bd18"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1112\\Public_union_1110_133779.csv",
+          "sha256": "e1e12d18bf70477fcc814ce412b32f29e69e6acb648ff8ea313a1a912bfa1a34"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\donor_inputs_1112\\Local_candidate_133775.csv",
+          "sha256": "feda232c79b65252e20c37f413538e56ba14f04442aabf30b6b4f505f230f68c"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\pardheev_132997_1142\\output\\submission.csv",
+          "sha256": "ff116812770b73ea5516b3e6939fdf495179c6d0d72005f5cb2e3e23b5c80fdc"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1146_top50\\asterios_literal_change.csv",
+          "sha256": "8df92d0eb23c29c5dfe761b6080456e553cd51109e013a505b450686fcd655a3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1146_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "077be7e0ae39ae730c01e4292316222f53b2051a6b6b636f5d9cf9d26ce2f8c9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1146_top50\\public_union.csv",
+          "sha256": "3351acae5835e7140bbb48617a96a061382a244c01e05b4fdda71610092ba6ba"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_133772_public\\cloud_output_v97\\submission.csv",
+          "sha256": "cd9c0f7a95d2ebc3fdb2ab0ab289517074d708fba0fcfa4cc2b37c93280788b9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1221_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "3d50533f37663b9df5c1f6eed02bcbe7fd56811bab1d4455bf8ab8db04e7a572"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1208_top50\\asterios_literal_change.csv",
+          "sha256": "3738b474992a99f60cc4d6eee5cfb9cb1aff09fa4c318eb92351904e1014d489"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1223_top50\\public_union.csv",
+          "sha256": "0ee3a7d5a31e0b069ad171a0a1253b21ee945a1a10b4ad0cbc2df44dee52a8d4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_132952_independent_check\\submission.csv",
+          "sha256": "8015551ed45b6ca141fdb6dec1df12b592173db12fafc659532bb4a2d5e8fe2d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1238_top50\\notebooks\\pardheev_132-948-best-public-score-santa-2026\\submission.csv",
+          "sha256": "a90cddf03b17527aaf98c470dfadd49454a0959fffc3dd7b57a6decf974b6627"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1238_top50\\public_union.csv",
+          "sha256": "174bf88f6277c4457610b022bb22e2f56f3e29f20a0d2a08e1bc542c326af8b7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1252_top50\\notebooks\\pardheev_132-924-best-public-score-santa-2026\\submission.csv",
+          "sha256": "07b1d269559755a00c6b55d60d9bd3569505475bae8dde40bce0e84c0ad99646"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1252_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "65bb7abd087d9b00584c9002a6f88932a55cb66360637be24b4422da00dbe02b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1252_top50\\public_union.csv",
+          "sha256": "91af0b7445305ef96c572f0b4153ee4058f9bf5d60862c2f760da1dec0c87e36"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1300_top50\\asterios_literal_change.csv",
+          "sha256": "f4db6af3a30e8d4a6787f41355c1d0e146ba7b59c26aa8959000247294072835"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1302_top50\\public_union.csv",
+          "sha256": "543d171b700085ae67e419f31ef185b90ed2424b5397e98f8451b52c0779342e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1303.csv",
+          "sha256": "26d630ca794f6d5cfa3135e6d82f2a42a8f30f9d76d1665f9ef6c7cd9dee882e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\pardheev_dataset_1321\\submission.csv",
+          "sha256": "9859b510e805eb45d259d94f2ba5e247d3d353ced4b0da84c0edd832d3b5a5cb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_public_1322.csv",
+          "sha256": "ea78e73aaf0b0047eb6e30c4e9f2c03816adc74af505ed6d2768164571af29fa"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_132918_public\\cloud_output_v99\\submission.csv",
+          "sha256": "26d630ca794f6d5cfa3135e6d82f2a42a8f30f9d76d1665f9ef6c7cd9dee882e"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1324_top50\\asterios_literal_change.csv",
+          "sha256": "f77911fba8eae1c8b4c804c43350410212a9e07b8666fbf533bf8e7782308504"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1327_top50\\public_union.csv",
+          "sha256": "d52afc15b982bd0292a3431b9b3c61728a9a303ae096bf75462945044453a8fb"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1326.csv",
+          "sha256": "9ae56bc8bb0591625b075f367a264fda2d44e9220c9d1f684a2381a447471402"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\pardheev_dataset_1341\\submission.csv",
+          "sha256": "f0495ac6740d8d0502fcc863e56353db0faa60e155ef1b2484477087dd4d301d"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1336_top50\\asterios_literal_change.csv",
+          "sha256": "9ec2e954bebaa923cc97b83ca373f0a4c2958e3e5815582fdc45c8558b58e2ce"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1329_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "812bdcef15bd549e26952c1c96750f72672174848ab7d1f070e376d36bc0281f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1345_top50\\public_union.csv",
+          "sha256": "159458db5646f427cfc854188b0a60fcbb9cf7bf17c4fbdb935cbce7e327fa56"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1354_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "487b6a62a8059f1e84af64e95ef4d325728f9b7c1b6aacad26cd13c83d413596"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1358_top50\\public_union.csv",
+          "sha256": "ebb34fc731a11c593a3b35f718a0eacc664d1c003020c495b662898e153e40a8"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1355.csv",
+          "sha256": "f6398e492682cc8937d857cb5dc2b76b3ceacec94f00be20ce0fe0bb3e2b08c7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1403_top50\\datasets\\pardheev_santa-2026-elf-calculator-132997\\submission.csv",
+          "sha256": "18d36b5c13c3e65c7ad76071348e435bc436e800bab8aa5fa97aaeca7a3002cf"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1404.csv",
+          "sha256": "3e15697e0970e220c98e95c49306846e457eab602e62d41d1f076b81d49082e2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\release_132905_public\\cloud_output_v100\\submission.csv",
+          "sha256": "f6398e492682cc8937d857cb5dc2b76b3ceacec94f00be20ce0fe0bb3e2b08c7"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1407_top50\\public_union.csv",
+          "sha256": "e2f19e11c739686523bb4f7c4208035476b9e1b559009daff821cbb627ec0db0"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1407_top50\\notebooks\\mizeroluckygall_elf-calculator-best-of-public-merge-polish\\submission.csv",
+          "sha256": "dc239f7a6ce2ae938053c010defdaf91fdf99c3e8a5f59ed3ddcd7e39f44abb2"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1422_top50\\public_union.csv",
+          "sha256": "1b25d1229ec0745cc861059cd288ecfed006d3d1f0cf9e2f36cb6fb11d06347a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1422_top50\\asterios_literal_change.csv",
+          "sha256": "52c384b06709d239753c43594d6bd16e08cbe58d48d2905d9d7a54f4ff7c2f54"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1433_top50\\public_union.csv",
+          "sha256": "771aa45c21fdd606dc98a4cf7c485f5a6c1db9e682341b5c18420db56ead9c80"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1433_top50\\datasets\\goodpjw2008_santa-2026-dag-lns-programs\\our_programs.csv",
+          "sha256": "c8be52e2c8e3bafae3faebbff7ba44e8fca0a0a6de6dac592084d63a69f5959a"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1454_top50\\public_union.csv",
+          "sha256": "18cf511de347d16d3c089abf41c6c70e90749d0977f0332a55867ee3d4d668a9"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1452_top50\\asterios_literal_change.csv",
+          "sha256": "68c516847fcfc25fb676f574a56b7b9058e1f2470ce0461eaac582bd3fe134e6"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1503_top50\\public_union.csv",
+          "sha256": "364cb4b547ce5fbb8c0b904b95ffca98745ea0510ad3dd8692040ffeb3376218"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1502_top50\\datasets\\pardheev_santa-2026-elf-calculator-132997\\submission.csv",
+          "sha256": "e63b2bd7c6a41bab8f0c427033a73073303dadff6b08984ecbf9edc04e78f069"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\plateau_harvest_132897_1501\\anneal_diverse_plateau.csv",
+          "sha256": "06438ab59e7095bbe39598d28dcfa112dde1705fa11f7bd99ab501871e3a6411"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\wang_135453_experiment\\plateau_harvest_132897_1501\\incremental_diverse_plateau.csv",
+          "sha256": "0813492dabf58efe9983983eed16b71ab945389c07e278446213374b004d2174"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\current_public_latest\\reconcile_1506_top50\\public_union.csv",
+          "sha256": "d4fca2ca760464db192caa0f28dedc786aa3604acd0ec9a587fb5b6eb59061e3"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\active_run_20261120\\frontier_candidate_1508.csv",
+          "sha256": "f71381a86a191885c13aad16219b02dc4661e79e9796ba0c6d13c783af95e92f"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\code_latest_outputs\\monitor_20261120_0703\\10_prvsiyan\\submission.csv",
+          "sha256": "c3666f63d4f5fb05ad03f433154dbe77714551216580d80e7c37dbad46d94bb4"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\code_latest_outputs\\monitor_20261120_0703\\06_avazaku\\submission.csv",
+          "sha256": "6b8f5f69245aaf76b46bcda25efa897b61e3faef05101dfa10c8627794d19b1b"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\code_latest_outputs\\atakan\\submission.csv",
+          "sha256": "6484b9dda1b1bbabb9e7e253ae99e1d3775bd3abc24284b045ae3ce815fe93f5"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\roman_input_outputs\\rishabhbafnaiiitd\\submission.csv",
+          "sha256": "f3e78f090148debbb19243b2c655cf13a10b8524cbfc263fceb8d72705b2d501"
+        },
+        {
+          "path": "E:\\santa\\notebook_research\\code_latest_outputs\\goodpjw_cp_sat_0233\\submission.csv",
+          "sha256": "b956d33d21c6a8240744ccb8b78106a6224daba5fc8f85e870da60c616567c7e"
+        }
+      ],
+      "seed": 499531,
+      "rounds": 2400,
+      "jobs": 6,
+      "batch_size": 1,
+      "priority_fraction": 0.5,
+      "strategies": {
+        "incremental_diverse": {
+          "source_sha256": "13876df874176ae9434ea4f9f0ad7a0e2b06bdc3d1874df8dc49bcda8716952f",
+          "binary_sha256": "0b735c91aa93f51949b6b5851b24813ad0351d76a3492f3f6aa36a19e4e4d421"
+        }
+      },
+      "attribution": "Wang Jakie's public C++ graph crossover and search; local adaptation initializes its pool from validated historical tapes.",
+      "original_experiment": "E:\\santa\\notebook_research\\wang_135453_experiment\\plateau_enriched_132890_1518\\manifest.json"
+    },
+    "summary": {
+      "baseline": 132890,
+      "cases": 1,
+      "failures": [],
+      "wall_seconds": 20.122501700010616,
+      "arms": {
+        "incremental_diverse": {
+          "score": 132889,
+          "gain": 1,
+          "batch_seconds_sum": 20.122501700010616,
+          "sha256": "47a32beb79c0c38b87907a2b49b3e02a24a2f0bbebe22a5e781ac09449955363",
+          "gains": [
+            {
+              "id": "scored_0516",
+              "before": 159,
+              "after": 158
+            }
+          ]
+        }
+      },
+      "combined": {
+        "score": 132889,
+        "gain": 1,
+        "sha256": "47a32beb79c0c38b87907a2b49b3e02a24a2f0bbebe22a5e781ac09449955363"
+      }
+    }
+  }
+}

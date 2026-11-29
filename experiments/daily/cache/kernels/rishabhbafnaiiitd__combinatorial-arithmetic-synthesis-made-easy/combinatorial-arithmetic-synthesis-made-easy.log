@@ -1,0 +1,59 @@
+[{"stream_name":"stderr","time":10.734548257,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.73460436,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.73461188,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.734616691,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.654083727,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.65412293,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.654143395,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.654148538,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.048672856,"data":"System environment and plotting aesthetics initialized.\n"}
+,{"stream_name":"stdout","time":17.075974324,"data":"Referee engine compiled and active.\n"}
+,{"stream_name":"stdout","time":17.248668088,"data":"Puzzles source identified:  /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":17.248702107,"data":"Programs source identified: /kaggle/input/datasets/rishabhbafnaiiitd/santa-2026-optimal-programs/best_programs.csv\n"}
+,{"stream_name":"stdout","time":17.275274271,"data":"Loaded 1,000 scored puzzles.\n"}
+,{"stream_name":"stdout","time":17.447368818,"data":"Successfully loaded 1,000 verified programs.\n"}
+,{"stream_name":"stdout","time":17.447406608,"data":"Total Program Length across all 1,000 puzzles: 141,204 instructions.\n"}
+,{"stream_name":"stdout","time":17.447412251,"data":"Mean Instructions per Puzzle: 141.204\n"}
+,{"stream_name":"stdout","time":17.595174232,"data":"=================================================================\n"}
+,{"stream_name":"stdout","time":17.595210479,"data":"Validation Audit Summary: 1,000 puzzles evaluated.\n"}
+,{"stream_name":"stdout","time":17.595215347,"data":"Status: ALL PASS (100% VALID)\n"}
+,{"stream_name":"stdout","time":17.595220187,"data":"Total Cumulative Instructions: 141,204\n"}
+,{"stream_name":"stdout","time":17.595224856,"data":"Average Instructions per Target: 5.2488\n"}
+,{"stream_name":"stdout","time":17.595229445,"data":"=================================================================\n"}
+,{"stream_name":"stderr","time":19.854488713,"data":"\u003c\u003e:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854552427,"data":"\u003c\u003e:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854556951,"data":"\u003c\u003e:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854560081,"data":"\u003c\u003e:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854563057,"data":"/tmp/ipykernel_16/2753954482.py:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854566075,"data":"  plt.xlabel('Instruction Sequence Step ($0 \\dots |P|-1$)')\n"}
+,{"stream_name":"stderr","time":19.854569036,"data":"/tmp/ipykernel_16/2753954482.py:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854571807,"data":"  plt.ylabel('Register Bank Index ($R_0 \\dots R_{47}$)')\n"}
+,{"stream_name":"stderr","time":19.854574715,"data":"\n"}
+,{"stream_name":"stderr","time":19.854578518,"data":"\u003c\u003e:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854623531,"data":"\u003c\u003e:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854628398,"data":"\u003c\u003e:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854632603,"data":"\u003c\u003e:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854636692,"data":"/tmp/ipykernel_16/2753954482.py:17: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854640749,"data":"  plt.xlabel('Instruction Sequence Step ($0 \\dots |P|-1$)')\n"}
+,{"stream_name":"stderr","time":19.854644962,"data":"/tmp/ipykernel_16/2753954482.py:18: SyntaxWarning: invalid escape sequence '\\d'\n"}
+,{"stream_name":"stderr","time":19.854655365,"data":"  plt.ylabel('Register Bank Index ($R_0 \\dots R_{47}$)')\n"}
+,{"stream_name":"stdout","time":20.820360458,"data":"Exported verified submission to: /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":20.820397042,"data":"File Size: 2.17 MB\n"}
+,{"stream_name":"stdout","time":20.820402241,"data":"Total Programs Encoded: 1,000\n"}
+,{"stream_name":"stdout","time":20.820406486,"data":"Final Total Score: 141,204 instructions\n"}
+,{"stream_name":"stderr","time":24.928049321,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24.928089352,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.131167921,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.131200345,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26.128601979,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26.246508762,"data":"[NbConvertApp] Writing 906304 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":29.644361352,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":30.41472779,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":30.414764124,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.415191017,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.41550818,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.415728379,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.415926334,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.416152893,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":30.416442317,"data":"[NbConvertApp] Writing 388917 bytes to __results__.html\n"}
+]

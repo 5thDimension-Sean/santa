@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":9.751780691,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.751863285,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.751868691,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.751871921,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.552527329,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.552609554,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.552617557,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.552622983,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.428236554,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":13.428330061,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":13.428338987,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":13.843743554,"data":"/kaggle/input/datasets/chaitanyajamble/santa-2026/final_submission.csv\n"}
+,{"stream_name":"stderr","time":19.145644752,"data":"INFO: EDA: 200 puzzles; targets/puzzle min=1 median=30 max=32; max target bits min=2 median=49 max=60\n"}
+,{"stream_name":"stderr","time":19.145767358,"data":"\n"}
+,{"stream_name":"stderr","time":19.145777929,"data":"INFO: EDA: 200 puzzles; targets/puzzle min=1 median=30 max=32; max target bits min=2 median=49 max=60\n"}
+,{"stream_name":"stderr","time":19.499516552,"data":"INFO: EDA chart saved to eda/puzzle_eda.png\n"}
+,{"stream_name":"stderr","time":19.499560234,"data":"\n"}
+,{"stream_name":"stderr","time":19.499565993,"data":"INFO: EDA chart saved to eda/puzzle_eda.png\n"}
+,{"stream_name":"stderr","time":19.500598421,"data":"INFO: Validated 1000 programs; total instructions=1490379; maximum per program=2873\n"}
+,{"stream_name":"stderr","time":19.500618445,"data":"\n"}
+,{"stream_name":"stderr","time":19.500623694,"data":"INFO: Validated 1000 programs; total instructions=1490379; maximum per program=2873\n"}
+,{"stream_name":"stderr","time":19.501551949,"data":"INFO: Submission written: /kaggle/working/submission.csv (20881317 bytes)\n"}
+,{"stream_name":"stderr","time":19.501576859,"data":"\n"}
+,{"stream_name":"stderr","time":19.501582088,"data":"INFO: Submission written: /kaggle/working/submission.csv (20881317 bytes)\n"}
+,{"stream_name":"stderr","time":19.502649812,"data":"INFO: Baseline uses the supplied sample programs; optimization beyond that reference is not performed.\n"}
+,{"stream_name":"stderr","time":19.502668972,"data":"\n"}
+,{"stream_name":"stderr","time":19.502674639,"data":"INFO: Baseline uses the supplied sample programs; optimization beyond that reference is not performed.\n"}
+,{"stream_name":"stderr","time":23.116397724,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23.116448,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23.308904934,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23.308935875,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":24.277821941,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":24.367492105,"data":"[NbConvertApp] Writing 20173 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":27.589874684,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.250761741,"data":"[NbConvertApp] Writing 344109 bytes to __results__.html\n"}
+]

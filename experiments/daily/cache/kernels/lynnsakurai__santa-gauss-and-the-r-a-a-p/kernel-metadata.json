@@ -1,0 +1,30 @@
+{
+  "id": "lynnsakurai/santa-gauss-and-the-r-a-a-p",
+  "id_no": 145985462,
+  "title": "Santa Gauss and the R.A.A.P",
+  "code_file": "santa-gauss-and-the-r-a-a-p.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "b05204047elias/elf-calculator-verified-best-programs",
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "ishankarnick/santa-2026-frontier-programs",
+    "royalacecat/santa-2026-replay-132712-lean",
+    "royalacecat/santa-2026-retained-graph-search-source",
+    "royalacecat/santa-2026-retained-replay-inputs-134005"
+  ],
+  "kernel_sources": [
+    "royalacecat/santa-2026-public-frontier-score-127-359"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

@@ -1,0 +1,37 @@
+{
+  "experiments": {
+    "0": {
+      "passed": true,
+      "arms": {
+        "bank": {
+          "puzzles": 1000,
+          "saved": 0,
+          "cpu_hours": 0.3125111111111096,
+          "historical_rows_without_cpu": 0,
+          "accepted_sources": [],
+          "selected_recipe_counts": {
+            "bank": 127249
+          },
+          "matched": 1000
+        }
+      }
+    },
+    "1": {
+      "passed": false,
+      "arms": {
+        "control": {
+          "puzzles": 1,
+          "saved": 0,
+          "cpu_hours": 0.2501694444444445,
+          "historical_rows_without_cpu": 0,
+          "accepted_sources": [],
+          "selected_recipe_counts": {
+            "orig": 239
+          },
+          "matched": 0
+        }
+      }
+    }
+  },
+  "ranking": "baseline length minus non-start target count"
+}

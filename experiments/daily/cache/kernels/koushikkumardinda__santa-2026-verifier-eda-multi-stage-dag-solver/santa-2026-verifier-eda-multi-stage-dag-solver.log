@@ -1,0 +1,217 @@
+[{"stream_name":"stderr","time":8.693689499,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.693747373,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.693754418,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.693758619,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.433511398,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.433556599,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.433562839,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.43356699,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.14314946,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":12.143191648,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":12.143197523,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":15.901515298,"data":"Data directory   : /kaggle/input/competitions/santa-2026\n"}
+,{"stream_name":"stdout","time":15.901575619,"data":"Output path      : /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":15.901582049,"data":"CPU workers      : 4 (multiprocessing=True)\n"}
+,{"stream_name":"stdout","time":17.494889308,"data":"Loaded practice puzzles : 200\n"}
+,{"stream_name":"stdout","time":17.494946084,"data":"Loaded scored puzzles   : 1,000\n"}
+,{"stream_name":"stdout","time":17.494954426,"data":"Loaded baseline bank    : 1,000\n"}
+,{"stream_name":"stdout","time":17.927211251,"data":"All verifier unit tests PASSED.\n"}
+,{"stream_name":"stdout","time":19.541774562,"data":"Official sample_submission.csv verified : VALID\n"}
+,{"stream_name":"stdout","time":19.541811569,"data":"Baseline Total Score                    : 1,490,379 instructions\n"}
+,{"stream_name":"stdout","time":19.541817228,"data":"Theoretical Loose Lower Bound           : 26,898 instructions\n"}
+,{"stream_name":"stdout","time":19.541820188,"data":"Baseline min / median / max per puzzle  : 3 / 1593 / 2873\n"}
+,{"stream_name":"stdout","time":20.341784494,"data":"=== Practice Puzzles Summary by Family ===\n"}
+,{"stream_name":"stdout","time":20.34186106,"data":"               n_targets         log10_max_target         mean_smooth        mean_gcd_ratio        close_diff_rate        prefix_match_rate       \n"}
+,{"stream_name":"stdout","time":20.341872912,"data":"                   count    mean            count    mean       count   mean          count   mean           count   mean             count   mean\n"}
+,{"stream_name":"stdout","time":20.341878924,"data":"family                                                                                                                                            \n"}
+,{"stream_name":"stdout","time":20.341884434,"data":"independent           45  29.044               45  15.049          45  0.134             45  0.037              45  0.124                45  0.017\n"}
+,{"stream_name":"stdout","time":20.341889636,"data":"mixed                 48  28.250               48  15.071          48  0.192             48  0.064              48  0.036                48  0.009\n"}
+,{"stream_name":"stdout","time":20.341895452,"data":"multiplicative        40  29.025               40  11.376          40  0.388             40  0.114              40  0.027                40  0.012\n"}
+,{"stream_name":"stdout","time":20.341922017999998,"data":"shared                51  28.000               51  14.634          51  0.291             51  0.083              51  0.056                51  0.022\n"}
+,{"stream_name":"stdout","time":20.341928121,"data":"tiny                  16   2.625               16   0.853          16  1.000             16  0.418              16  0.000                16  0.076\n"}
+,{"stream_name":"stdout","time":20.341933467,"data":"\n"}
+,{"stream_name":"stdout","time":20.341938519,"data":"=== Practice Puzzles Summary by Design Tier ===\n"}
+,{"stream_name":"stdout","time":20.341943538,"data":"             n_targets  log10_max_target  lower_bound\n"}
+,{"stream_name":"stdout","time":20.341956735,"data":"design_tier                                          \n"}
+,{"stream_name":"stdout","time":20.341961799,"data":"easy              2.62              0.85         2.25\n"}
+,{"stream_name":"stdout","time":20.341967003,"data":"hard             30.03             14.69        30.03\n"}
+,{"stream_name":"stdout","time":20.341972016,"data":"medium           10.50              7.48        10.50\n"}
+,{"stream_name":"stdout","time":23.522730458,"data":"\n"}
+,{"stream_name":"stdout","time":23.522775941,"data":"=== Family Classifier (Practice -\u003e Scored) ===\n"}
+,{"stream_name":"stdout","time":23.522780404,"data":"5-Fold Stratified CV Accuracy on practice_puzzles.csv: 93.0% (+/- 2.9%)\n"}
+,{"stream_name":"stdout","time":23.522783268,"data":"\n"}
+,{"stream_name":"stdout","time":23.522785732,"data":"Predicted Family Distribution \u0026 Baseline Instruction Budget on puzzles.csv:\n"}
+,{"stream_name":"stdout","time":23.522789162,"data":"                count  mean_targets  mean_log10_max  total_baseline_ops  mean_baseline_ops  mean_ratio_to_lb\n"}
+,{"stream_name":"stdout","time":23.522793756,"data":"pred_family                                                                                                 \n"}
+,{"stream_name":"stdout","time":23.522797876,"data":"independent       246         27.83           13.90              478995            1947.13             67.81\n"}
+,{"stream_name":"stdout","time":23.522801877,"data":"shared            294         26.51           14.05              408462            1389.33             49.44\n"}
+,{"stream_name":"stdout","time":23.522806278,"data":"mixed             227         27.96           14.74              400344            1763.63             60.63\n"}
+,{"stream_name":"stdout","time":23.522810136,"data":"multiplicative    217         27.04           11.24              202412             932.77             33.58\n"}
+,{"stream_name":"stdout","time":23.5228148,"data":"tiny               16          2.81            0.88                 166              10.38              4.07\n"}
+,{"stream_name":"stdout","time":24.359123745,"data":"DAG Compiler smoke test PASSED: [['/', 0, 0, 1], ['-', 0, 1, 1], ['+', 0, 1, 1], ['+', 0, 1, 1]] (4 ops)\n"}
+,{"stream_name":"stdout","time":24.478167497,"data":"All 4 family-specialized solvers loaded cleanly.\n"}
+,{"stream_name":"stdout","time":24.555922119999998,"data":"Post-pass DAG optimizer \u0026 portfolio orchestrator ready.\n"}
+,{"stream_name":"stdout","time":72.405813741,"data":"[Practice-200] Solved  200/200 puzzles (47.7s)\n"}
+,{"stream_name":"stdout","time":72.405882749,"data":"\n"}
+,{"stream_name":"stdout","time":72.405891891,"data":"Practice Verification : 200/200 VALID (100%)\n"}
+,{"stream_name":"stdout","time":72.40589678,"data":"Practice Total Ops    : 52,171 (Lower Bound: 5,288)\n"}
+,{"stream_name":"stdout","time":72.405902258,"data":"\n"}
+,{"stream_name":"stdout","time":72.405917227,"data":"=== Practice Performance by True Family ===\n"}
+,{"stream_name":"stdout","time":72.405921461,"data":"                puzzles  total_ops  mean_ops  mean_lb  mean_ratio_to_lb\n"}
+,{"stream_name":"stdout","time":72.405925632,"data":"family                                                                 \n"}
+,{"stream_name":"stdout","time":72.405929537,"data":"independent          45      18773    417.18    29.04             14.13\n"}
+,{"stream_name":"stdout","time":72.405933778,"data":"mixed                48      15424    321.33    28.25             11.06\n"}
+,{"stream_name":"stdout","time":72.405937677,"data":"multiplicative       40       6616    165.40    29.02              5.63\n"}
+,{"stream_name":"stdout","time":72.405941643,"data":"shared               51      11308    221.73    28.00              7.66\n"}
+,{"stream_name":"stdout","time":72.40594552,"data":"tiny                 16         50      3.12     2.25              1.49\n"}
+,{"stream_name":"stdout","time":72.405949315,"data":"\n"}
+,{"stream_name":"stdout","time":72.405952862,"data":"=== Practice Winning Strategy Breakdown ===\n"}
+,{"stream_name":"stdout","time":72.405956713,"data":"winner\n"}
+,{"stream_name":"stdout","time":72.405960362,"data":"shared_mst_w5        74\n"}
+,{"stream_name":"stdout","time":72.405964472,"data":"wnaf_w6              49\n"}
+,{"stream_name":"stdout","time":72.405968001,"data":"shared_mst_w6        44\n"}
+,{"stream_name":"stdout","time":72.405971897,"data":"astar_exact          16\n"}
+,{"stream_name":"stdout","time":72.40597558,"data":"multiplicative_w5     9\n"}
+,{"stream_name":"stdout","time":72.405978992,"data":"shared_mst_w4         7\n"}
+,{"stream_name":"stdout","time":72.405983064,"data":"multiplicative_w4     1\n"}
+,{"stream_name":"stdout","time":122.585783834,"data":"[Scored-1000] Solved  200/1000 puzzles (49.8s)\n"}
+,{"stream_name":"stdout","time":175.571517034,"data":"[Scored-1000] Solved  400/1000 puzzles (102.8s)\n"}
+,{"stream_name":"stdout","time":228.752368927,"data":"[Scored-1000] Solved  600/1000 puzzles (155.9s)\n"}
+,{"stream_name":"stdout","time":282.54181202,"data":"[Scored-1000] Solved  800/1000 puzzles (209.7s)\n"}
+,{"stream_name":"stdout","time":331.839832718,"data":"[Scored-1000] Solved 1000/1000 puzzles (258.6s)\n"}
+,{"stream_name":"stdout","time":332.046893245,"data":"\n"}
+,{"stream_name":"stdout","time":332.046941658,"data":"====================================================================\n"}
+,{"stream_name":"stdout","time":332.046947902,"data":"FINAL SUBMISSION VERIFICATION : PASSED (1,000 / 1,000 VALID)\n"}
+,{"stream_name":"stdout","time":332.046952048,"data":"====================================================================\n"}
+,{"stream_name":"stdout","time":332.046956088,"data":"Submission File               : /kaggle/working/submission.csv (3.95 MB)\n"}
+,{"stream_name":"stdout","time":332.046961264,"data":"Baseline Total Instructions   : 1,490,379\n"}
+,{"stream_name":"stdout","time":332.046967949,"data":"Our Final Score               : 252,968\n"}
+,{"stream_name":"stdout","time":332.046974512,"data":"Total Instructions Saved      : 1,237,411 (-83.03%)\n"}
+,{"stream_name":"stdout","time":332.046981287,"data":"Puzzles Strictly Improved     : 1000 / 1,000\n"}
+,{"stream_name":"stdout","time":332.046988151,"data":"Max Instructions (any puzzle) : 551 (cap: 4096)\n"}
+,{"stream_name":"stdout","time":332.047025724,"data":"====================================================================\n"}
+,{"stream_name":"stdout","time":332.047033969,"data":"\n"}
+,{"stream_name":"stdout","time":332.047041303,"data":"=== Improvement Breakdown by Predicted Family ===\n"}
+,{"stream_name":"stdout","time":332.047064186,"data":"                puzzles  baseline_ops  solved_ops  saved_ops  pct_reduction\n"}
+,{"stream_name":"stdout","time":332.04706765,"data":"family                                                                     \n"}
+,{"stream_name":"stdout","time":332.047072205,"data":"independent         246        478995       91044     387951          80.99\n"}
+,{"stream_name":"stdout","time":332.04713446,"data":"shared              294        408462       59035     349427          85.55\n"}
+,{"stream_name":"stdout","time":332.04714464,"data":"mixed               227        400344       69574     330770          82.62\n"}
+,{"stream_name":"stdout","time":332.047149574,"data":"multiplicative      217        202412       33258     169154          83.57\n"}
+,{"stream_name":"stdout","time":332.047154368,"data":"tiny                 16           166          57        109          65.66\n"}
+,{"stream_name":"stdout","time":332.047159014,"data":"\n"}
+,{"stream_name":"stdout","time":332.047163869,"data":"=== Winning Strategy Counts (1,000 Scored Puzzles) ===\n"}
+,{"stream_name":"stdout","time":332.047179938,"data":"winner\n"}
+,{"stream_name":"stdout","time":332.047184951,"data":"shared_mst_w5        449\n"}
+,{"stream_name":"stdout","time":332.047189991,"data":"shared_mst_w6        256\n"}
+,{"stream_name":"stdout","time":332.047194757,"data":"wnaf_w6              180\n"}
+,{"stream_name":"stdout","time":332.047199065,"data":"multiplicative_w5     64\n"}
+,{"stream_name":"stdout","time":332.047203965,"data":"shared_mst_w4         23\n"}
+,{"stream_name":"stdout","time":332.047209156,"data":"baseline_dag_opt      15\n"}
+,{"stream_name":"stdout","time":332.047213948,"data":"multiplicative_w4     10\n"}
+,{"stream_name":"stdout","time":332.047218692,"data":"astar_exact            1\n"}
+,{"stream_name":"stdout","time":332.047223148,"data":"wnaf_w5                1\n"}
+,{"stream_name":"stdout","time":332.047227656,"data":"signed_base_32         1\n"}
+,{"stream_name":"stdout","time":332.961929622,"data":"Current Total Score : 252,968 ops  |  Lower Bound: 26,898  |  Total Excess: 226,070\n"}
+,{"stream_name":"stdout","time":332.961978205,"data":"  Top  50 puzzles hold  24,204 excess ops (10.7% of all excess)\n"}
+,{"stream_name":"stdout","time":332.961984792,"data":"  Top 100 puzzles hold  45,398 excess ops (20.1% of all excess)\n"}
+,{"stream_name":"stdout","time":332.961988908,"data":"  Top 200 puzzles hold  82,782 excess ops (36.6% of all excess)\n"}
+,{"stream_name":"stdout","time":332.961993272,"data":"  Top 400 puzzles hold 141,053 excess ops (62.4% of all excess)\n"}
+,{"stream_name":"stdout","time":332.961997196,"data":"\n"}
+,{"stream_name":"stdout","time":332.96200083,"data":"=== Excess Instructions \u0026 Op-Mix by Predicted Family ===\n"}
+,{"stream_name":"stdout","time":332.962005179,"data":"                puzzles  total_ops  total_excess  mean_ops_per_target  mean_bits  mul_share\n"}
+,{"stream_name":"stdout","time":332.962009438,"data":"family                                                                                     \n"}
+,{"stream_name":"stdout","time":332.962013414,"data":"independent         246      91044         84197               12.926     46.390      0.410\n"}
+,{"stream_name":"stdout","time":332.962017389,"data":"mixed               227      69574         63226               10.585     49.335      0.398\n"}
+,{"stream_name":"stdout","time":332.962021177,"data":"shared              294      59035         51241                7.232     47.143      0.367\n"}
+,{"stream_name":"stdout","time":332.962024689,"data":"multiplicative      217      33258         27390                5.623     37.853      0.404\n"}
+,{"stream_name":"stdout","time":332.962046874,"data":"tiny                 16         57            16                1.516      3.562      0.000\n"}
+,{"stream_name":"stdout","time":332.962050618,"data":"\n"}
+,{"stream_name":"stdout","time":332.962053933,"data":"=== Top 12 Highest-Excess Puzzles ===\n"}
+,{"stream_name":"stdout","time":332.962057543,"data":"         id      family  n_targets  max_bits  solved_len  ops_per_target        winner\n"}
+,{"stream_name":"stdout","time":332.962061486,"data":"scored_0069 independent         32        60         551           17.22       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962065384,"data":"scored_0744 independent         32        60         550           17.19       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962069058,"data":"scored_0129 independent         32        60         549           17.16       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962072841,"data":"scored_0321 independent         32        60         549           17.16       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962076033,"data":"scored_0183 independent         32        60         548           17.12       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962079482,"data":"scored_0729 independent         32        60         544           17.00       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962083099,"data":"scored_0774 independent         32        60         543           16.97 shared_mst_w5\n"}
+,{"stream_name":"stdout","time":332.96208714,"data":"scored_0269 independent         32        60         542           16.94 shared_mst_w5\n"}
+,{"stream_name":"stdout","time":332.962090805,"data":"scored_0255 independent         32        60         541           16.91       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962094605,"data":"scored_0450 independent         32        60         538           16.81       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962100291,"data":"scored_0218 independent         32        60         535           16.72       wnaf_w6\n"}
+,{"stream_name":"stdout","time":332.962103944,"data":"scored_0051 independent         32        60         534           16.69       wnaf_w6\n"}
+,{"stream_name":"stdout","time":337.315977419,"data":"\n"}
+,{"stream_name":"stdout","time":337.316040582,"data":"=== 48-Register Compilation Failure Audit (Top 40 Expensive Puzzles) ===\n"}
+,{"stream_name":"stdout","time":337.316053577,"data":"  wnaf_w6         : failed 48-reg compile on  0/40 puzzles ( 0 were SHORTER than current best!)\n"}
+,{"stream_name":"stdout","time":337.316058013,"data":"  signed_base_64  : failed 48-reg compile on  0/40 puzzles ( 0 were SHORTER than current best!)\n"}
+,{"stream_name":"stdout","time":337.316062149,"data":"  shared_mst_w5   : failed 48-reg compile on 10/40 puzzles ( 4 were SHORTER than current best!)\n"}
+,{"stream_name":"stdout","time":338.071901879,"data":"58-bit Dual-Target Stress Test PASSED: Small-Offset = 57 ops vs. w-NAF = 49 ops!\n"}
+,{"stream_name":"stdout","time":338.171769603,"data":"MITM Solver unit test PASSED: solved [20, 41, 83] from [3, 7] in 6 ops!\n"}
+,{"stream_name":"stdout","time":342.004578258,"data":"C++17 DAG Optimizer compiled cleanly -\u003e /kaggle/working/libdag_opt.so\n"}
+,{"stream_name":"stdout","time":344.473203925,"data":"Benchmark on 10 scored puzzles (60-300 ops):\n"}
+,{"stream_name":"stdout","time":344.473263556,"data":"  Python (3-round cap) :   347.8 ms | saved  38 ops\n"}
+,{"stream_name":"stdout","time":344.473270022,"data":"  C++17  (full 4-pass) :  2349.0 ms | saved 148 ops (0.1x faster + deeper rewrites!)\n"}
+,{"stream_name":"stdout","time":346.590975527,"data":"LNS Smoke Test on scored_0729: 544 ops -\u003e 763 ops (saved -219 ops, VALID!)\n"}
+,{"stream_name":"stdout","time":471.451759044,"data":"[Upgraded-1000]  100/1000 done (124.5s) | Partial saved: 1,764 ops\n"}
+,{"stream_name":"stdout","time":597.409473977,"data":"[Upgraded-1000]  200/1000 done (250.5s) | Partial saved: 3,701 ops\n"}
+,{"stream_name":"stdout","time":720.025747577,"data":"[Upgraded-1000]  300/1000 done (373.1s) | Partial saved: 5,520 ops\n"}
+,{"stream_name":"stdout","time":845.904244198,"data":"[Upgraded-1000]  400/1000 done (499.0s) | Partial saved: 7,364 ops\n"}
+,{"stream_name":"stdout","time":966.903323115,"data":"[Upgraded-1000]  500/1000 done (620.0s) | Partial saved: 9,166 ops\n"}
+,{"stream_name":"stdout","time":1084.575165208,"data":"[Upgraded-1000]  600/1000 done (737.6s) | Partial saved: 11,090 ops\n"}
+,{"stream_name":"stdout","time":1205.748318274,"data":"[Upgraded-1000]  700/1000 done (858.8s) | Partial saved: 12,897 ops\n"}
+,{"stream_name":"stdout","time":1336.82088322,"data":"[Upgraded-1000]  800/1000 done (989.9s) | Partial saved: 14,868 ops\n"}
+,{"stream_name":"stdout","time":1448.449490339,"data":"[Upgraded-1000]  900/1000 done (1101.5s) | Partial saved: 16,643 ops\n"}
+,{"stream_name":"stdout","time":1569.500596711,"data":"[Upgraded-1000] 1000/1000 done (1222.6s) | Partial saved: 18,403 ops\n"}
+,{"stream_name":"stdout","time":1570.13765993,"data":"\n"}
+,{"stream_name":"stdout","time":1570.137714893,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":1570.137721984,"data":"UPGRADED SUBMISSION VERIFICATION : PASSED (1,000 / 1,000 VALID)\n"}
+,{"stream_name":"stdout","time":1570.137727132,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":1570.137732308,"data":"Official Sample Baseline         : 1,490,379\n"}
+,{"stream_name":"stdout","time":1570.137737233,"data":"Previous Notebook Checkpoint     : 252,968\n"}
+,{"stream_name":"stdout","time":1570.137741996,"data":"NEW Upgraded Score               : 234,565\n"}
+,{"stream_name":"stdout","time":1570.137746688,"data":"Saved vs. Previous Checkpoint    : 18,403 (-7.27%)\n"}
+,{"stream_name":"stdout","time":1570.137751477,"data":"Saved vs. Official Baseline      : 1,255,814 (-84.26%)\n"}
+,{"stream_name":"stdout","time":1570.137756239,"data":"Puzzles Improved This Run        : 972 / 1,000\n"}
+,{"stream_name":"stdout","time":1570.137761241,"data":"Total Runtime                    : 1223.2s\n"}
+,{"stream_name":"stdout","time":1570.137765855,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":1570.137770393,"data":"\n"}
+,{"stream_name":"stdout","time":1570.137774476,"data":"=== Upgraded Savings Breakdown by Predicted Family ===\n"}
+,{"stream_name":"stdout","time":1570.137779198,"data":"                puzzles  prev_ops  new_ops  saved_ops  pct_drop\n"}
+,{"stream_name":"stdout","time":1570.137784588,"data":"family                                                         \n"}
+,{"stream_name":"stdout","time":1570.137789314,"data":"multiplicative      217     33258    27783       5475     16.46\n"}
+,{"stream_name":"stdout","time":1570.137794564,"data":"shared              294     59035    53865       5170      8.76\n"}
+,{"stream_name":"stdout","time":1570.13779987,"data":"independent         246     91044    86672       4372      4.80\n"}
+,{"stream_name":"stdout","time":1570.137804757,"data":"mixed               227     69574    66188       3386      4.87\n"}
+,{"stream_name":"stdout","time":1570.137809557,"data":"tiny                 16        57       57          0      0.00\n"}
+,{"stream_name":"stdout","time":1570.137814277,"data":"\n"}
+,{"stream_name":"stdout","time":1570.137818804,"data":"=== Winning Upgrade Stage Counts ===\n"}
+,{"stream_name":"stdout","time":1570.137856517,"data":"winner\n"}
+,{"stream_name":"stdout","time":1570.137863447,"data":"lns_cpp_resynth        456\n"}
+,{"stream_name":"stdout","time":1570.137867778,"data":"cpp_polish_prev        453\n"}
+,{"stream_name":"stdout","time":1570.137871715,"data":"wnaf6_remat_cpp         26\n"}
+,{"stream_name":"stdout","time":1570.137875438,"data":"prev_252k               23\n"}
+,{"stream_name":"stdout","time":1570.137879234,"data":"mitm_exact_beam         14\n"}
+,{"stream_name":"stdout","time":1570.137882936,"data":"bpe_multiplicative      10\n"}
+,{"stream_name":"stdout","time":1570.13788671,"data":"already_optimal          5\n"}
+,{"stream_name":"stdout","time":1570.137890444,"data":"sqrt_lattice_2p20        4\n"}
+,{"stream_name":"stdout","time":1570.137894194,"data":"base64_remat_cpp         3\n"}
+,{"stream_name":"stdout","time":1570.137898159,"data":"sqrt_lattice_2p22        2\n"}
+,{"stream_name":"stdout","time":1570.13790198,"data":"sqrt_lattice_2p15        1\n"}
+,{"stream_name":"stdout","time":1570.137905708,"data":"sqrt_lattice_2p21        1\n"}
+,{"stream_name":"stdout","time":1570.137909439,"data":"small_offset_factor      1\n"}
+,{"stream_name":"stdout","time":1570.137913226,"data":"sqrt_lattice_2p17        1\n"}
+,{"stream_name":"stderr","time":1574.624937553,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1574.624986172,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1574.823909435,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1574.823944662,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1575.830288565,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1575.966337932,"data":"[NbConvertApp] Writing 985326 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1579.206560327,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1580.654700544,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1580.654740509,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1580.655132693,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1580.655392347,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1580.655684063,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1580.655988769,"data":"[NbConvertApp] Writing 1049471 bytes to __results__.html\n"}
+]

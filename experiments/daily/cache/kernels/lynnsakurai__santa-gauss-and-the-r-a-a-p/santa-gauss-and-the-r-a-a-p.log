@@ -1,0 +1,174 @@
+[{"stream_name":"stderr","time":8.335255291,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.335318315,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.335324118,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.335327518,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.073389785,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.073440643,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.073447158,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.073451707,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.06754673,"data":"Puzzles: 1000\n"}
+,{"stream_name":"stdout","time":11.521927337,"data":"Readable implementation: /kaggle/working/elf_source\n"}
+,{"stream_name":"stdout","time":11.521978959,"data":"Independently replayed donor tapes: 700\n"}
+,{"stream_name":"stderr","time":12.028681772,"data":".\n"}
+,{"stream_name":"stderr","time":12.030809515,"data":"..\n"}
+,{"stream_name":"stderr","time":12.030846996,"data":".s\n"}
+,{"stream_name":"stderr","time":12.035598896,"data":"s.\n"}
+,{"stream_name":"stdout","time":12.227418481,"data":"{'puzzles': 1000, 'total_instructions': 132070, 'max_instructions': 277, 'max_program_bytes': 3977, 'all_valid': True}\n"}
+,{"stream_name":"stderr","time":12.244832016,"data":"..\n"}
+,{"stream_name":"stderr","time":12.252834486,"data":"..\n"}
+,{"stream_name":"stderr","time":12.253392626,"data":"..\n"}
+,{"stream_name":"stderr","time":12.258484789,"data":".s\n"}
+,{"stream_name":"stderr","time":12.258557624,"data":"s.\n"}
+,{"stream_name":"stderr","time":12.264806611000001,"data":".s\n"}
+,{"stream_name":"stderr","time":12.26484211,"data":"s.\n"}
+,{"stream_name":"stderr","time":12.265735532,"data":"..\n"}
+,{"stream_name":"stderr","time":13.222852067,"data":"..\n"}
+,{"stream_name":"stderr","time":13.224197208,"data":"..\n"}
+,{"stream_name":"stderr","time":13.2250821,"data":"..\n"}
+,{"stream_name":"stderr","time":13.226058959,"data":".s\n"}
+,{"stream_name":"stderr","time":13.227212275,"data":"s.\n"}
+,{"stream_name":"stderr","time":13.228447559,"data":".\n"}
+,{"stream_name":"stderr","time":13.228464394,"data":"\n"}
+,{"stream_name":"stderr","time":13.228469224,"data":"\n"}
+,{"stream_name":"stderr","time":13.22964501,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":13.229717981,"data":"Ran 17 tests in 1.201s\n"}
+,{"stream_name":"stderr","time":13.229741817,"data":"\n"}
+,{"stream_name":"stderr","time":13.22974744,"data":"OK (skipped=4)\n"}
+,{"stream_name":"stderr","time":13.229751412,"data":"\n"}
+,{"stream_name":"stderr","time":13.229755287,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":13.229759541,"data":"Ran 17 tests in 1.201s\n"}
+,{"stream_name":"stderr","time":13.229764024,"data":"\n"}
+,{"stream_name":"stderr","time":13.229767835,"data":"OK (skipped=4)\n"}
+,{"stream_name":"stdout","time":17.148718199,"data":"Initial verified export: 132070\n"}
+,{"stream_name":"stdout","time":65.938163993,"data":"Jobs: 20 score: 132070\n"}
+,{"stream_name":"stdout","time":83.247608923,"data":"Jobs: 40 score: 132070\n"}
+,{"stream_name":"stdout","time":110.634204601,"data":"Jobs: 60 score: 132070\n"}
+,{"stream_name":"stdout","time":118.443497065,"data":"Jobs: 80 score: 132070\n"}
+,{"stream_name":"stdout","time":131.984584812,"data":"Jobs: 100 score: 132070\n"}
+,{"stream_name":"stdout","time":144.292396147,"data":"Jobs: 120 score: 132070\n"}
+,{"stream_name":"stdout","time":169.540774367,"data":"Jobs: 140 score: 132070\n"}
+,{"stream_name":"stdout","time":189.024327194,"data":"Jobs: 160 score: 132070\n"}
+,{"stream_name":"stdout","time":234.695201039,"data":"Jobs: 180 score: 132070\n"}
+,{"stream_name":"stdout","time":259.876705937,"data":"Jobs: 200 score: 132070\n"}
+,{"stream_name":"stdout","time":286.099168017,"data":"Jobs: 220 score: 132070\n"}
+,{"stream_name":"stdout","time":328.171533338,"data":"Jobs: 240 score: 132070\n"}
+,{"stream_name":"stdout","time":350.867788352,"data":"Jobs: 260 score: 132070\n"}
+,{"stream_name":"stdout","time":373.24896022,"data":"Jobs: 280 score: 132070\n"}
+,{"stream_name":"stdout","time":404.353517161,"data":"Jobs: 300 score: 132070\n"}
+,{"stream_name":"stdout","time":412.355501356,"data":"Jobs: 320 score: 132070\n"}
+,{"stream_name":"stdout","time":420.956183374,"data":"Jobs: 340 score: 132070\n"}
+,{"stream_name":"stdout","time":449.036895538,"data":"Jobs: 360 score: 132070\n"}
+,{"stream_name":"stdout","time":466.436854942,"data":"Jobs: 380 score: 132070\n"}
+,{"stream_name":"stdout","time":484.54709371,"data":"Jobs: 400 score: 132070\n"}
+,{"stream_name":"stdout","time":504.515607632,"data":"Jobs: 420 score: 132070\n"}
+,{"stream_name":"stdout","time":524.767967783,"data":"Jobs: 440 score: 132070\n"}
+,{"stream_name":"stdout","time":533.64924736,"data":"Jobs: 460 score: 132070\n"}
+,{"stream_name":"stdout","time":567.684217261,"data":"Jobs: 480 score: 132070\n"}
+,{"stream_name":"stdout","time":592.249192727,"data":"Jobs: 500 score: 132070\n"}
+,{"stream_name":"stdout","time":625.314653527,"data":"Jobs: 520 score: 132070\n"}
+,{"stream_name":"stdout","time":658.214438581,"data":"Jobs: 540 score: 132070\n"}
+,{"stream_name":"stdout","time":700.118790143,"data":"Jobs: 560 score: 132070\n"}
+,{"stream_name":"stdout","time":744.087484709,"data":"Jobs: 580 score: 132070\n"}
+,{"stream_name":"stdout","time":798.60820547,"data":"Jobs: 600 score: 132070\n"}
+,{"stream_name":"stdout","time":839.813468221,"data":"Jobs: 620 score: 132070\n"}
+,{"stream_name":"stdout","time":884.006320309,"data":"Jobs: 640 score: 132070\n"}
+,{"stream_name":"stdout","time":920.518112919,"data":"Jobs: 660 score: 132070\n"}
+,{"stream_name":"stdout","time":957.959884872,"data":"Jobs: 680 score: 132070\n"}
+,{"stream_name":"stdout","time":986.574297106,"data":"Jobs: 700 score: 132070\n"}
+,{"stream_name":"stdout","time":1014.41979754,"data":"Jobs: 720 score: 132070\n"}
+,{"stream_name":"stdout","time":1047.330593194,"data":"Jobs: 740 score: 132070\n"}
+,{"stream_name":"stdout","time":1078.901307857,"data":"Jobs: 760 score: 132070\n"}
+,{"stream_name":"stdout","time":1106.680538888,"data":"Jobs: 780 score: 132070\n"}
+,{"stream_name":"stdout","time":1137.547835007,"data":"Jobs: 800 score: 132070\n"}
+,{"stream_name":"stdout","time":1169.887287609,"data":"Jobs: 820 score: 132070\n"}
+,{"stream_name":"stdout","time":1203.520926304,"data":"Jobs: 840 score: 132070\n"}
+,{"stream_name":"stdout","time":1251.941840827,"data":"Jobs: 860 score: 132070\n"}
+,{"stream_name":"stdout","time":1280.821119213,"data":"Jobs: 880 score: 132070\n"}
+,{"stream_name":"stdout","time":1329.153293128,"data":"Jobs: 900 score: 132070\n"}
+,{"stream_name":"stdout","time":1350.321614664,"data":"Jobs: 920 score: 132070\n"}
+,{"stream_name":"stdout","time":1376.029956003,"data":"Jobs: 940 score: 132070\n"}
+,{"stream_name":"stdout","time":1399.304546164,"data":"Jobs: 960 score: 132070\n"}
+,{"stream_name":"stdout","time":1416.751179283,"data":"Jobs: 980 score: 132070\n"}
+,{"stream_name":"stdout","time":1454.871891207,"data":"Jobs: 1000 score: 132070\n"}
+,{"stream_name":"stdout","time":1477.683091633,"data":"Jobs: 1020 score: 132070\n"}
+,{"stream_name":"stdout","time":1509.020888283,"data":"Jobs: 1040 score: 132070\n"}
+,{"stream_name":"stdout","time":1542.782836169,"data":"Jobs: 1060 score: 132070\n"}
+,{"stream_name":"stdout","time":1556.650809633,"data":"Jobs: 1080 score: 132070\n"}
+,{"stream_name":"stdout","time":1572.307866447,"data":"Jobs: 1100 score: 132070\n"}
+,{"stream_name":"stdout","time":1586.436220048,"data":"Jobs: 1120 score: 132070\n"}
+,{"stream_name":"stdout","time":1612.697638116,"data":"Jobs: 1140 score: 132070\n"}
+,{"stream_name":"stdout","time":1631.892329529,"data":"Jobs: 1160 score: 132070\n"}
+,{"stream_name":"stdout","time":1648.898577311,"data":"Jobs: 1180 score: 132070\n"}
+,{"stream_name":"stdout","time":1671.790857052,"data":"Jobs: 1200 score: 132070\n"}
+,{"stream_name":"stdout","time":1695.357199661,"data":"Jobs: 1220 score: 132070\n"}
+,{"stream_name":"stdout","time":1712.374081412,"data":"Jobs: 1240 score: 132070\n"}
+,{"stream_name":"stdout","time":1723.792699415,"data":"Jobs: 1260 score: 132070\n"}
+,{"stream_name":"stdout","time":1753.366694049,"data":"Jobs: 1280 score: 132070\n"}
+,{"stream_name":"stdout","time":1772.306858971,"data":"Jobs: 1300 score: 132070\n"}
+,{"stream_name":"stdout","time":1820.619513906,"data":"{\n"}
+,{"stream_name":"stdout","time":1820.619565542,"data":"  \"puzzles\": 1000,\n"}
+,{"stream_name":"stdout","time":1820.619573715,"data":"  \"total_instructions\": 132070,\n"}
+,{"stream_name":"stdout","time":1820.61957964,"data":"  \"max_instructions\": 277,\n"}
+,{"stream_name":"stdout","time":1820.619584821,"data":"  \"max_program_bytes\": 3977,\n"}
+,{"stream_name":"stdout","time":1820.619589777,"data":"  \"all_valid\": true,\n"}
+,{"stream_name":"stdout","time":1820.61963069,"data":"  \"embedded_score\": 132070,\n"}
+,{"stream_name":"stdout","time":1820.619637938,"data":"  \"saved_vs_embedded\": 0,\n"}
+,{"stream_name":"stdout","time":1820.619643232,"data":"  \"supplied_score\": 132071,\n"}
+,{"stream_name":"stdout","time":1820.619648071,"data":"  \"mode\": \"search\",\n"}
+,{"stream_name":"stdout","time":1820.619653124,"data":"  \"saved_vs_supplied\": 1,\n"}
+,{"stream_name":"stdout","time":1820.619658294,"data":"  \"completed_jobs\": 1314,\n"}
+,{"stream_name":"stdout","time":1820.619663712,"data":"  \"errors\": [],\n"}
+,{"stream_name":"stdout","time":1820.619669149,"data":"  \"budget_timeouts\": [\n"}
+,{"stream_name":"stdout","time":1820.619674118,"data":"    {\n"}
+,{"stream_name":"stdout","time":1820.61967941,"data":"      \"id\": \"scored_0692\",\n"}
+,{"stream_name":"stdout","time":1820.619685219,"data":"      \"kind\": \"bridge\"\n"}
+,{"stream_name":"stdout","time":1820.61969052,"data":"    },\n"}
+,{"stream_name":"stdout","time":1820.619736759,"data":"    {\n"}
+,{"stream_name":"stdout","time":1820.6197438,"data":"      \"id\": \"scored_0712\",\n"}
+,{"stream_name":"stdout","time":1820.619749456,"data":"      \"kind\": \"bridge\"\n"}
+,{"stream_name":"stdout","time":1820.619754912,"data":"    }\n"}
+,{"stream_name":"stdout","time":1820.619760213,"data":"  ],\n"}
+,{"stream_name":"stdout","time":1820.619775403,"data":"  \"seconds\": 1803.172,\n"}
+,{"stream_name":"stdout","time":1820.619780088,"data":"  \"compiler\": \"g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\",\n"}
+,{"stream_name":"stdout","time":1820.619784783,"data":"  \"uploaded_to_kaggle\": false\n"}
+,{"stream_name":"stdout","time":1820.619789389,"data":"}\n"}
+,{"stream_name":"stderr","time":1820.960418706,"data":".\n"}
+,{"stream_name":"stderr","time":1820.9616195,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.072901396,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.079790579,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.270424117,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.271661384,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.272945922,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.283579284,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.284545726,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.295195491,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.296774022,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.300481506,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.313638098,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.314950936,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.31593627,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.320226005,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.321247247,"data":"..\n"}
+,{"stream_name":"stderr","time":1821.322204679,"data":".\n"}
+,{"stream_name":"stderr","time":1821.322228619,"data":"\n"}
+,{"stream_name":"stderr","time":1821.322233903,"data":"\n"}
+,{"stream_name":"stderr","time":1821.323614491,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1821.323640923,"data":"Ran 17 tests in 0.363s\n"}
+,{"stream_name":"stderr","time":1821.323646728,"data":"\n"}
+,{"stream_name":"stderr","time":1821.32365122,"data":"OK\n"}
+,{"stream_name":"stderr","time":1821.323656297,"data":"\n"}
+,{"stream_name":"stderr","time":1821.323660917,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1821.323665694,"data":"Ran 17 tests in 0.363s\n"}
+,{"stream_name":"stderr","time":1821.323670354,"data":"\n"}
+,{"stream_name":"stderr","time":1821.323675043,"data":"OK\n"}
+,{"stream_name":"stdout","time":1821.324619231,"data":"Ready to submit: /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":1821.324636306,"data":"Retain for later search: /kaggle/working/frontier_checkpoint.json.gz\n"}
+,{"stream_name":"stderr","time":1824.923756989,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1824.923837537,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1825.107313479,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1825.107344266,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1826.075257332,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1826.203974731,"data":"[NbConvertApp] Writing 968648 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1829.455526701,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1830.375400865,"data":"[NbConvertApp] Writing 1533443 bytes to __results__.html\n"}
+]

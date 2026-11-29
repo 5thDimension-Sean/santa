@@ -1,0 +1,32 @@
+{
+  "id": "romanrozen/santa-2026-icefire-strong-start",
+  "id_no": 145840700,
+  "title": "Santa 2026 | IceFire Strong Start",
+  "code_file": "santa-2026-icefire-strong-start.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hanifnoerrofiq/santa-2026-elf-calculator-verified-portfolio",
+    "ozertuu/santa-2026-multi-engine-frontier-lb-127-305",
+    "kmmmvs/santa-2026-verified-best-of-merge",
+    "bikrambasnet1/santa-2026-arithmetic-graph-rewrites",
+    "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256",
+    "alexchilton/rudolph-the-red-nosed-register-allocator",
+    "kindasomethin/santa-2026-exact-portfolio-frontier-128173",
+    "",
+    "royalacecat/santa-2026-public-frontier-score-127-359",
+    "mizeroluckygall/elf-calculator-best-of-public-merge-polish"
+  ],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

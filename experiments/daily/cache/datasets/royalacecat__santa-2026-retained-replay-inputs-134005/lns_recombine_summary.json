@@ -1,0 +1,45 @@
+{
+  "baseline": 134315,
+  "cases": 12,
+  "failures": [],
+  "wall_seconds": 23.621341199963354,
+  "harvested_recipes": {
+    "scored_0989": 135,
+    "scored_0651": 176,
+    "scored_0011": 152,
+    "scored_0477": 207,
+    "scored_0631": 157,
+    "scored_0284": 196,
+    "scored_0713": 162,
+    "scored_0886": 218,
+    "scored_0259": 156,
+    "scored_0740": 192,
+    "scored_0433": 172,
+    "scored_0772": 248
+  },
+  "arms": {
+    "lns": {
+      "score": 134315,
+      "gain": 0,
+      "sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c",
+      "gains": []
+    },
+    "control": {
+      "score": 134315,
+      "gain": 0,
+      "sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c",
+      "gains": []
+    },
+    "harvested": {
+      "score": 134315,
+      "gain": 0,
+      "sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c",
+      "gains": []
+    }
+  },
+  "combined": {
+    "score": 134315,
+    "gain": 0,
+    "sha256": "abb7321097dea93b0659e1419274cd7334e71a9847b4990ac108c73cada22a1c"
+  }
+}

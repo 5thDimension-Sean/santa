@@ -1,0 +1,23 @@
+{
+  "id": "bikrambasnet1/santa-2026-arithmetic-graph-rewrites",
+  "id_no": 145812282,
+  "title": "Santa 2026 Arithmetic Graph Rewrites",
+  "code_file": "santa-2026-arithmetic-graph-rewrites.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "konbu17/santa-2026-elf-calculator-programs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "santa-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}
